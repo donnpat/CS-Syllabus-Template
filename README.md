@@ -8,22 +8,38 @@ and prose.
 |---|---|---|
 | `osusyllabus.cls` | Layout: header card, outcome box, grading, schedule, AI icons | Changing the design |
 | `instructor.tex` | Name, office, office hours, email, campus | Your details change |
-| `policies.tex` | Communication, expectations, deadlines & late work, incompletes, integrity | A policy changes, for every course |
+| `policies.tex` | Communication (incl. regrade requests), expectations, deadlines & late work, Canvas quizzes, incompletes, integrity | A policy changes, for every course |
 | `ai-policy.tex` | The AI usage policy, five levels (CTL template wording + CS defaults) | Changing AI wording; preview all levels in `pdf/ai-levels.pdf` |
 | `university.tex` | The OSU compulsory statement and the student support statements | OSU updates its wording (check each term) |
+| `calendar.tex` | OSU term dates (first day of classes, holidays) | Once per new term, from the registrar's calendar |
+| `tohtml.py` | Builds the HTML version of each syllabus from the same sources | Changing the HTML look |
+| `check.py` | Build-time checks for stale or missing course facts | Adding a check |
 | `cs271.tex` … `cs434.tex` | One file per course | Each term |
 | `template.tex` | Blank starter with every feature, `[REQ]` marks OSU-required items | Starting a new course |
 
 ## Build
 
 ```bash
-./build.sh            # all courses -> pdf/
+./build.sh            # all courses -> pdf/ and html/, then checks
 ./build.sh cs434      # one course
 ```
 
-The script uses TeX Live 2022 on the OSU HPC, since the system TeX Live 2018 is too old. On Overleaf,
-upload the folder and compile any `csNNN.tex` with pdfLaTeX. Each build needs two passes, because
-the grading table is filled in from the component descriptions.
+The script uses TeX Live 2026, installed on the research share at
+`/nfs/guille/eecs_research/soundbendor/donnellp/texlive/current` (the HPC's own TeX Live is 2018/2022;
+`../../texlive/install-texlive.sbatch` reinstalls it through Slurm). It refuses anything older than
+2024. On Overleaf, upload the folder and compile any `csNNN.tex` with pdfLaTeX. Each build needs two
+passes, because the grading table is filled in from the component descriptions.
+
+**HTML.** `tohtml.py` (run by `build.sh`) writes `html/csNNN.html` from the same course file and
+shared files. It uses real headings, lists, and tables with header cells, so screen readers can
+navigate it, and only inline styles, so it survives Canvas: open the file, copy everything between the
+`CANVAS START` and `CANVAS END` comments, and paste it into the Canvas page's HTML editor. The HTML is
+the accessible version of the syllabus. The PDF is not tagged: LaTeX's tagging support (tested with
+TeX Live 2026) does not yet handle `titlesec` and nested `tcolorbox` content, which this class uses.
+
+**Checks.** After building, `check.py` warns about: the generic Canvas link still in `\coursesite`, a
+term missing from `calendar.tex` or already over, empty required fields, an old revision date, and a
+PDF that isn't 6 pages.
 
 ## Order of a syllabus
 
@@ -34,7 +50,7 @@ What students need most comes first. University boilerplate comes last.
 3. **Learning Outcomes:** a gray box with numbered LO1, LO2, … (`outcomes`). `\abet{1, 6}` (or `\abet[3]{1, 2}` to add a Bloom level) puts the outcome's ABET CAC student outcomes in a right-hand ABET column (and Bloom column), aligned with the outcome's first line, and adds a one-line key under the box. The current tags are a **draft** mapping (2026-11-20), to be checked against the School of EECS's official course map.
 4. **Course Materials:** books badged Required, Recommended, or Optional, then laptops/accounts/software badged Technology, in that order (`materials`, `\required`, `\recommended`, `\optional`, `\technology`).
 5. **Grading:** `\gradingsummary` builds the weights table automatically, with a total and a warning if it isn't 100 %, next to the grading scale.
-6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks.
+6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks. When the course's `\term` is in `calendar.tex`, the Week column shows each week's Monday (week 0 shows the first day of fall classes), weeks with a university holiday get a dagger, and a line under the table lists the holidays. Week 11 is finals week.
 Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materials, grading, schedule) are meant to share one page.
 
 7. **Course Structure** (`\majorsection`, starts a new page): class structure, then one `component` environment per graded item. Each one also adds its row to the grading table. `\profdev{7}` is the shared Professional Development component. `\activelearning` prints the shared description of how class meetings work (discussion, demonstration, collaboration).
@@ -45,13 +61,17 @@ Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materia
 
 ```latex
 \syllabusset{
-  ai = none,                       % none | minor | assignment | encouraged | custom (CTL levels)
+  ai = minor,                      % none | minor | assignment | encouraged | custom (CTL levels)
   ai may = {...}, ai may not = {...},  % fill-ins for ai = minor
   ai instructor materials = false, % disclose that you use AI to prepare course materials
   ai instructor feedback = false,  % disclose first-pass AI feedback/scoring (OSU-approved tools only)
 }
 \aidetails{Optional course-specific AI expectations.}
 ```
+
+Current AI levels: **minor** (AI as a tutor, never writing submitted work) for CS 271, 325, and 381,
+where students build core skills; **assignment** (each assignment states what is allowed, with an AI
+log) for CS 331, 340, and 434, upper-division courses where some AI use fits the work.
 
 Other options: `\documentclass[accent=hightide]{osusyllabus}` sets any OSU color as the accent.
 Any field in `instructor.tex` can be overridden in a course file, e.g. `\officehours{...}`.
@@ -77,3 +97,11 @@ Sources:
 
 These courses are in person, not WIC, not Core Education, and not Ecampus, so none of the extra
 statements for those course types apply.
+
+## Canvas and Gradescope settings that match the policies
+
+- **Canvas late policy** (Gradebook → settings → Late Policies): automatically apply deduction to late
+  submissions, **10 %** per **day**, lowest possible grade **50 %**.
+- **Gradescope** (each assignment → Late submissions): allow late submissions until the last day of
+  finals week, with the same 10 % per day penalty capped at 50 %.
+- **Canvas quizzes:** unlimited attempts, keep highest score; weekly quizzes due Sunday 11:59 pm.

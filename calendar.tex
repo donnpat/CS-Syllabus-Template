@@ -1,0 +1,25 @@
+%% calendar.tex -- OSU term dates, shared by every syllabus (loaded by the class).
+%%
+%% \osuterm{Term name}{first day of classes}{holidays}
+%%   The term name must match \term{...} in a course file exactly. Week 1 starts on the
+%%   first day of classes if that is a Monday, otherwise on the next Monday (in fall, the
+%%   Wed--Fri before week 1 are "week 0"). Week 11 is finals week. The schedule's Week column
+%%   then shows each week's Monday, and the holidays are listed under the schedule.
+%% \holiday{date}[last date]{name}   a no-classes day (or range) within the term
+%%
+%% Source: https://registrar.oregonstate.edu/osu-academic-calendar (checked 2026-11-21).
+%% Add each new term here once; ./build.sh warns about a course whose term is missing.
+
+\osuterm{Spring 2023}{2023-04-03}{% older term, not re-checked against the registrar
+  \holiday{2023-05-29}{Memorial Day}}
+\osuterm{Winter 2025}{2025-01-06}{%
+  \holiday{2025-01-20}{Martin Luther King Jr.\ Day}}
+\osuterm{Winter 2026}{2026-01-05}{%
+  \holiday{2026-01-19}{Martin Luther King Jr.\ Day}}
+\osuterm{Fall 2026}{2026-09-23}{%
+  \holiday{2026-11-11}{Veterans Day}
+  \holiday{2026-11-26}[2026-11-27]{Thanksgiving Break}}
+\osuterm{Winter 2027}{2027-01-04}{%
+  \holiday{2027-01-18}{Martin Luther King Jr.\ Day}}
+\osuterm{Spring 2027}{2027-03-29}{%
+  \holiday{2027-05-31}{Memorial Day}}

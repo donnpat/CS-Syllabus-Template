@@ -409,6 +409,140 @@
     {\footnotesize\color{sylmuted}Scores are percentages of the weighted course total.}
   \end{tcolorbox}}
 
+%% ------------------------------------------------------------------ term dates
+%% calendar.tex defines each term with \osuterm (first day of classes + holidays). When the
+%% course's \term is listed there, the schedule's first column (week numbers) also shows the
+%% Monday of each week, and a line under the schedule lists the term's holidays.
+\ExplSyntaxOn
+\cs_new:Npn \syl_jdn:nnn #1#2#3 % year, month, day -> Julian day number (expandable)
+  {
+    \int_eval:n
+      {
+        #3 + \int_div_truncate:nn { 153 * ( #2 + 12 * \int_div_truncate:nn { 14 - #2 } { 12 } - 3 ) + 2 } { 5 }
+        + 365 * ( #1 + 4800 - \int_div_truncate:nn { 14 - #2 } { 12 } )
+        + \int_div_truncate:nn { #1 + 4800 - \int_div_truncate:nn { 14 - #2 } { 12 } } { 4 }
+        - \int_div_truncate:nn { #1 + 4800 - \int_div_truncate:nn { 14 - #2 } { 12 } } { 100 }
+        + \int_div_truncate:nn { #1 + 4800 - \int_div_truncate:nn { 14 - #2 } { 12 } } { 400 }
+        - 32045
+      }
+  }
+\cs_new:Npn \syl_jdn:w #1-#2-#3 \q_stop { \syl_jdn:nnn {#1} {#2} {#3} }
+\cs_new:Npn \syl_jdn:n #1 { \syl_jdn:w #1 \q_stop }
+\int_new:N \l__syl_a_int \int_new:N \l__syl_b_int \int_new:N \l__syl_c_int
+\int_new:N \l__syl_d_int \int_new:N \l__syl_e_int \int_new:N \l__syl_m_int
+\tl_new:N \l__syl_date_tl
+\clist_const:Nn \c__syl_months_clist {Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec}
+\clist_const:Nn \c__syl_days_clist {Sun,Mon,Tue,Wed,Thu,Fri,Sat}
+\cs_new_protected:Npn \syl_date_set:nN #1 #2 % JDN -> "Mon 5" style text ("Jan 5") in tl #2
+  {
+    \int_set:Nn \l__syl_a_int { #1 + 32044 }
+    \int_set:Nn \l__syl_b_int { \int_div_truncate:nn { 4 * \l__syl_a_int + 3 } { 146097 } }
+    \int_set:Nn \l__syl_c_int { \l__syl_a_int - \int_div_truncate:nn { 146097 * \l__syl_b_int } { 4 } }
+    \int_set:Nn \l__syl_d_int { \int_div_truncate:nn { 4 * \l__syl_c_int + 3 } { 1461 } }
+    \int_set:Nn \l__syl_e_int { \l__syl_c_int - \int_div_truncate:nn { 1461 * \l__syl_d_int } { 4 } }
+    \int_set:Nn \l__syl_m_int { \int_div_truncate:nn { 5 * \l__syl_e_int + 2 } { 153 } }
+    \tl_set:Nx #2
+      {
+        \clist_item:Nn \c__syl_months_clist
+          { \l__syl_m_int + 3 - 12 * \int_div_truncate:nn { \l__syl_m_int } { 10 } }
+        \exp_not:N \nobreakspace
+        \int_eval:n { \l__syl_e_int - \int_div_truncate:nn { 153 * \l__syl_m_int + 2 } { 5 } + 1 }
+      }
+  }
+\cs_new:Npn \syl_weekday:n #1 { \clist_item:Nn \c__syl_days_clist { \int_mod:nn { #1 + 1 } { 7 } + 1 } }
+\prop_new:N \g__syl_termstart_prop   % term -> JDN of the first day of classes
+\prop_new:N \g__syl_termhol_prop     % term -> \holiday list
+\NewDocumentCommand \osuterm { m m +m }
+  {
+    \prop_gput:Nnx \g__syl_termstart_prop {#1} { \syl_jdn:n {#2} }
+    \prop_gput:Nnn \g__syl_termhol_prop {#1} {#3}
+  }
+\bool_new:N \l__syl_dated_bool
+\int_new:N \l__syl_start_int   % first day of classes
+\int_new:N \l__syl_week_int    % Monday of week 1
+\seq_new:N \l__syl_holjdn_seq  % every holiday date (JDN)
+\seq_new:N \l__syl_holtext_seq % "Wed, Nov 11 (Veterans Day)"
+\tl_new:N \l__syl_tmpa_tl \tl_new:N \l__syl_tmpb_tl \tl_new:N \l__syl_term_tl
+\cs_new_protected:Npn \syl_load_term:
+  {
+    \tl_set_eq:NN \l__syl_term_tl \syl@term
+    \prop_get:NVNTF \g__syl_termstart_prop \l__syl_term_tl \l__syl_tmpa_tl
+      {
+        \bool_set_true:N \l__syl_dated_bool
+        \int_set:Nn \l__syl_start_int { \l__syl_tmpa_tl }
+        % weekday: 0 = Mon ... 6 = Sun; week 1 starts on the first Monday on or after day 1
+        \int_set:Nn \l__syl_week_int
+          { \l__syl_start_int + \int_mod:nn { 7 - \int_mod:nn { \l__syl_start_int } { 7 } } { 7 } }
+        \seq_clear:N \l__syl_holjdn_seq \seq_clear:N \l__syl_holtext_seq
+        \prop_get:NVN \g__syl_termhol_prop \l__syl_term_tl \l__syl_tmpb_tl
+        \cs_set_eq:NN \holiday \syl_holiday:
+        \l__syl_tmpb_tl
+      }
+      { \bool_set_false:N \l__syl_dated_bool }
+  }
+\int_new:N \l__syl_hola_int \int_new:N \l__syl_holb_int
+\NewDocumentCommand \syl_holiday: { m o m }
+  {
+    \int_set:Nn \l__syl_hola_int { \syl_jdn:n {#1} }
+    \int_set:Nn \l__syl_holb_int { \IfValueTF {#2} { \syl_jdn:n {#2} } { \l__syl_hola_int } }
+    \int_step_inline:nnn { \l__syl_hola_int } { \l__syl_holb_int } { \seq_put_right:Nn \l__syl_holjdn_seq {##1} }
+    \syl_date_set:nN { \l__syl_hola_int } \l__syl_tmpa_tl
+    \tl_set:Nx \l__syl_tmpa_tl { \syl_weekday:n { \l__syl_hola_int }, \c_space_tl \exp_not:o \l__syl_tmpa_tl }
+    \int_compare:nNnT { \l__syl_holb_int } > { \l__syl_hola_int }
+      {
+        \syl_date_set:nN { \l__syl_holb_int } \l__syl_tmpb_tl
+        \tl_put_right:Nx \l__syl_tmpa_tl
+          { \exp_not:N \,--\exp_not:N \, \syl_weekday:n { \l__syl_holb_int }, \c_space_tl \exp_not:o \l__syl_tmpb_tl }
+      }
+    \seq_put_right:Nx \l__syl_holtext_seq { \exp_not:o \l__syl_tmpa_tl \c_space_tl (\exp_not:n {#3}) }
+  }
+\prg_new_protected_conditional:Npnn \syl_if_week_has_holiday:n #1 { TF }
+  {
+    \bool_set_false:N \l_tmpa_bool
+    \seq_map_inline:Nn \l__syl_holjdn_seq
+      {
+        \bool_lazy_and:nnT { \int_compare_p:nNn {##1} > { #1 - 1 } } { \int_compare_p:nNn {##1} < { #1 + 5 } }
+          { \bool_set_true:N \l_tmpa_bool }
+      }
+    \bool_if:NTF \l_tmpa_bool \prg_return_true: \prg_return_false:
+  }
+%% Week cell: "3  Jan 19" (the date in gray; in orange with a dagger if the week has a holiday).
+%% Week 0 (fall) shows the first day of classes. Other cell text is printed unchanged.
+\int_new:N \l__syl_mon_int
+\cs_new_protected:Npn \syl@weekcell #1
+  {
+    \bool_if:NTF \l__syl_dated_bool
+      { \regex_match:nnTF { \A\s*\d+\s*\Z } {#1}
+      {
+        \int_set:Nn \l__syl_mon_int { \int_compare:nNnTF {#1} = { 0 } { \l__syl_start_int } { \l__syl_week_int + 7 * ( #1 - 1 ) } }
+        \syl_date_set:nN { \l__syl_mon_int } \l__syl_tmpa_tl
+        #1 \enspace
+        \syl_if_week_has_holiday:nTF { \int_compare:nNnTF {#1} = { 0 } { \l__syl_week_int - 7 } { \l__syl_mon_int } }
+          { \makebox[3.2em][l]{ \footnotesize \color{sylaccent} \l__syl_tmpa_tl \textsuperscript{\dag} } }
+          { \makebox[3.2em][l]{ \footnotesize \color{sylmuted} \l__syl_tmpa_tl } }
+      }
+      {#1} }
+      {#1}
+  }
+\cs_new_protected:Npn \syl@schedulenote
+  {
+    \bool_if:NT \l__syl_dated_bool
+      {
+        { \footnotesize \color{sylmuted}
+          \int_compare:nNnF { \l__syl_start_int } = { \l__syl_week_int }
+            { \syl_date_set:nN { \l__syl_start_int } \l__syl_tmpa_tl
+              Classes~begin~\syl_weekday:n { \l__syl_start_int },~\l__syl_tmpa_tl\c_space_tl(week~0).~ }
+          Dates~are~the~Monday~of~each~week;~week~11~is~finals~week.
+          \seq_if_empty:NF \l__syl_holtext_seq
+            { ~ \textcolor{sylaccent}{\dag}\,No~classes:~ \seq_use:Nn \l__syl_holtext_seq { ;~ }. }
+          \par }
+      }
+  }
+\cs_new_eq:NN \syl@loadterm \syl_load_term:
+\ExplSyntaxOff
+\input{calendar.tex}
+\AtBeginDocument{\syl@loadterm}
+
 %% ------------------------------------------------------------------ schedule
 %% \begin{schedule}{colspec}  Week & Topic & ... \\  rows ...  \end{schedule}
 %% The first row is the header. Use \examrow at the start of a row to highlight it.
@@ -420,8 +554,9 @@
 \NewDocumentEnvironment{schedule}{O{} m +b}{% optional [note] prints under the table
   \begin{tcolorbox}[enhanced,colback=white,colframe=sylaccent,boxrule=0.8pt,arc=2pt,
       left=0pt,right=0pt,top=0pt,bottom=0pt,boxsep=0pt,before skip=8pt,after skip=4pt]
-    \small\begin{syl@schedtbl}{colspec={#2}}#3\end{syl@schedtbl}%
+    \small\begin{syl@schedtbl}{colspec={#2},column{1}={cmd=\syl@weekcell},cell{1}{1}={cmd=\@firstofone}}#3\end{syl@schedtbl}%
   \end{tcolorbox}%
+  \syl@schedulenote
   \IfBlankF{#1}{{\footnotesize\itshape\color{sylmuted}#1\par}}}{}
 
 %% ------------------------------------------------------------------ shared parts
