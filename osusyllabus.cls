@@ -12,7 +12,7 @@
 %%   university.tex  OSU-required and support statements  (\universitystatements)
 %%
 %% Build with ./build.sh (TeX Live 2022+), latexmk, or Overleaf (pdfLaTeX).
-%% Two passes are needed: the "Grading at a Glance" table is filled from the
+%% Two passes are needed: the "Graded Components" table is filled from the
 %% component environments through the .aux file.
 %% ============================================================================
 \NeedsTeXFormat{LaTeX2e}
@@ -168,14 +168,24 @@
   \begin{tabular}{@{}ll@{}}#1\end{tabular}}% one line per item: an overlong value gives an overfull warning
 \newcommand\syl@cardhead[1]{{\sffamily\scriptsize\bfseries\color{sylmuted}\MakeUppercase{#1}}\par\vspace{3pt}}
 
+%% Course number + title on one line: 24pt, scaled down (to at least 17pt) when too long.
+\newsavebox\syl@titlebox
+\newcommand\syl@titletext{\textcolor{sylaccent}{\syl@coursenumber}\enspace{\color{sylink}\syl@coursetitle}}
+\newcommand\syl@titleline{%
+  \sbox\syl@titlebox{\sffamily\bfseries\fontsize{24}{28}\selectfont\syl@titletext}%
+  \ifdim\wd\syl@titlebox>\linewidth
+    \edef\syl@tsize{\fpeval{max(17, floor(24*\strip@pt\linewidth/\strip@pt\wd\syl@titlebox, 1))}}%
+  \else\def\syl@tsize{24}\fi
+  {\raggedright\sffamily\bfseries\fontsize{\syl@tsize}{\fpeval{\syl@tsize*1.17}}\selectfont
+    \syl@titletext\par}}
 \newcommand\makesyllabusheader{%
   \thispagestyle{fancy}%
   {\sffamily\footnotesize\color{sylmuted}\MakeUppercase{\syl@campus}%
     \ifx\syl@department\@empty\else\enspace\textperiodcentered\enspace\MakeUppercase{\syl@department}\fi
     \hfill\textcolor{sylaccentdark}{\bfseries\MakeUppercase{\syl@term}}\par}%
   \vspace{6pt}%
-  {\raggedright\sffamily\bfseries\fontsize{24}{28}\selectfont
-    \textcolor{sylaccent}{\syl@coursenumber}\enspace{\color{sylink}\syl@coursetitle}\par}%
+  \syl@titleline
+
   \ifx\syl@tagline\@empty\else
     \vspace{3pt}{\Large\scshape\color{black!65}\textls[40]{\syl@tagline}\par}%
   \fi
@@ -221,15 +231,15 @@
 %% An optional [intro sentence] prints above the list.
 \newtcolorbox{syl@outcomesbox}{enhanced,breakable,colback=sylpanel,colframe=sylpanel,
   borderline west={3pt}{0pt}{sylaccent},arc=0pt,outer arc=0pt,
-  left=12pt,right=10pt,top=8pt,bottom=6pt,before skip=10pt,after skip=10pt}
+  left=12pt,right=10pt,top=8pt,bottom=6pt,before skip=16pt,after skip=10pt}
 \newif\ifsyl@abet          % an \abet was used in the current box (prints the key)
 \newif\ifsyl@abetcol       % this document's outcome boxes have an ABET column (from .aux)
 \newif\ifsyl@bloomcol      % ... and a Bloom column
 \newcommand\syl@usesabet{\global\syl@abetcoltrue}
 \newcommand\syl@usesbloom{\global\syl@bloomcoltrue}
-\newlength\syl@abetw  \setlength\syl@abetw{4.2em}
+\newlength\syl@abetw  \setlength\syl@abetw{3.4em}
 \newlength\syl@bloomw \setlength\syl@bloomw{3.2em}
-\newlength\syl@colgap \setlength\syl@colgap{1em}
+\newlength\syl@colgap \setlength\syl@colgap{0.6em}
 \newlength\syl@cols
 \newcounter{syl@lobox}
 %% Tags are written to the .aux by \abet and placed by the item label, so they sit on the
@@ -257,7 +267,7 @@
   \IfBlankF{#1}{#1\par}%
   \begin{enumerate}[label={\sffamily\bfseries\small\color{sylaccentdark}LO\arabic*}\syl@tagcols,
       ref=LO\arabic*,
-      leftmargin=2.7em,labelsep=0.6em,itemsep=3pt,topsep=2pt,rightmargin=\syl@cols]}
+      leftmargin=2.7em,labelsep=0.6em,itemsep=1.5pt,topsep=2pt,rightmargin=\syl@cols]}
   {\end{enumerate}%
    \ifsyl@abet\par\nopagebreak\vspace{2pt}{\footnotesize\color{sylmuted}\abetkey\par}\fi
    \end{syl@outcomesbox}\global\syl@abetfalse}
@@ -329,7 +339,7 @@
       left=8pt,right=8pt,top=6pt,bottom=6pt,before skip=8pt,after skip=10pt,
       sidebyside,sidebyside align=top seam,lefthand ratio=0.58,sidebyside gap=16pt,
       segmentation style={sylline,line width=0.6pt}]
-    {\sffamily\bfseries\color{sylaccentdark}\faChartPie\enspace Grading at a Glance\par}\vspace{4pt}%
+    {\sffamily\bfseries\color{sylaccentdark}\faChartPie\enspace Graded Components\par}\vspace{4pt}%
     \small\renewcommand\arraystretch{1.15}%
     \ifsyl@haverows
       \rowcolors{2}{}{sylpanel}%
@@ -398,7 +408,7 @@
   \end{tikzpicture}}
 \newtcolorbox{syl@aibox}[1]{enhanced,colback=sylpanel,colframe=sylpanel,arc=2pt,
   left=8pt,right=10pt,top=6pt,bottom=6pt,sidebyside,lefthand width=36pt,sidebyside gap=10pt,
-  sidebyside align=top seam,segmentation hidden,before skip=6pt,after skip=8pt}
+  sidebyside align=top seam,segmentation hidden,before skip=6pt,after skip=14pt}
 \newcommand\syl@aipolicy[3]{% level, name, text
   \begin{syl@aibox}{}
     \syl@aiicon{#1}%
