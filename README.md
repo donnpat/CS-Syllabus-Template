@@ -32,7 +32,7 @@ What students need most comes first. University boilerplate comes last.
 1. **Header card:** course, term, meeting time, room, prerequisites, website, instructor, office hours, email, Discord. The course's key phrase (`\tagline`) sits under the title.
 2. **Course Description:** catalog text (`\catalogdescription`), an optional rationale, and optional big questions (`bigquestions`).
 3. **Learning Outcomes:** a gray box with numbered LO1, LO2, … (`outcomes`). `\abet{1, 6}` (or `\abet[3]{1, 2}` to add a Bloom level) puts the outcome's ABET CAC student outcomes in a right-hand ABET column (and Bloom column), aligned with the outcome's first line, and adds a one-line key under the box. The current tags are a **draft** mapping (2026-11-20), to be checked against the School of EECS's official course map.
-4. **Course Materials:** each item badged Required, Recommended, or Optional, listed in that order (`materials`, `\required`, `\recommended`, `\optional`).
+4. **Course Materials:** books badged Required, Recommended, or Optional, then laptops/accounts/software badged Technology, in that order (`materials`, `\required`, `\recommended`, `\optional`, `\technology`).
 5. **Grading:** `\gradingsummary` builds the weights table automatically, with a total and a warning if it isn't 100 %, next to the grading scale.
 6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks.
 Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materials, grading, schedule) are meant to share one page.
