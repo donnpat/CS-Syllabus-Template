@@ -214,29 +214,66 @@
   left=10pt,top=2pt,bottom=2pt,before skip=6pt,after skip=6pt,fontupper=\itshape\color{black!70}}
 
 %% ------------------------------------------------------------------ outcomes
-%% \begin{outcomes} \item ... \end{outcomes}  -- gray box, numbered LO1, LO2, ...
+%% \begin{outcomes} \item ... \abet{1, 6} ... \end{outcomes}
+%% Gray box, numbered LO1, LO2, ... When any outcome uses \abet, the box gets right-hand
+%% columns ("Bloom" if any \abet[level] is used, then "ABET"); outcome text never runs into
+%% them. Which columns exist is recorded in the .aux file, so it needs the usual two passes.
+%% An optional [intro sentence] prints above the list.
 \newtcolorbox{syl@outcomesbox}{enhanced,breakable,colback=sylpanel,colframe=sylpanel,
   borderline west={3pt}{0pt}{sylaccent},arc=0pt,outer arc=0pt,
   left=12pt,right=10pt,top=8pt,bottom=6pt,before skip=10pt,after skip=10pt}
-\newenvironment{outcomes}[1][At the completion of this course, students will be able to:]{%
+\newif\ifsyl@abet          % an \abet was used in the current box (prints the key)
+\newif\ifsyl@abetcol       % this document's outcome boxes have an ABET column (from .aux)
+\newif\ifsyl@bloomcol      % ... and a Bloom column
+\newcommand\syl@usesabet{\global\syl@abetcoltrue}
+\newcommand\syl@usesbloom{\global\syl@bloomcoltrue}
+\newlength\syl@abetw  \setlength\syl@abetw{4.2em}
+\newlength\syl@bloomw \setlength\syl@bloomw{3.2em}
+\newlength\syl@colgap \setlength\syl@colgap{1em}
+\newlength\syl@cols
+\newcounter{syl@lobox}
+%% Tags are written to the .aux by \abet and placed by the item label, so they sit on the
+%% first line of each outcome even though \abet is written at its end.
+\newcommand\syl@settag[3]{\expandafter\gdef\csname syl@tag@#1\endcsname{#2}%
+  \expandafter\gdef\csname syl@tagb@#1\endcsname{#3}}
+\protected\def\syl@tagcols{% called from the label of item \value{enumi}
+  \edef\syl@key{\arabic{syl@lobox}-\arabic{enumi}}%
+  \rlap{\hspace{\labelsep}\hspace{\linewidth}\hspace{\syl@colgap}%
+    \normalfont\footnotesize\color{sylmuted}%
+    \ifsyl@bloomcol\makebox[\syl@bloomw][c]{\csname syl@tagb@\syl@key\endcsname}\fi
+    \ifsyl@abetcol\makebox[\syl@abetw][c]{\csname syl@tag@\syl@key\endcsname}\fi}}
+\newcommand\syl@colhead[1]{{\sffamily\scriptsize\bfseries\color{sylmuted}\MakeUppercase{#1}}}
+\newenvironment{outcomes}[1][]{%
+  \stepcounter{syl@lobox}%
+  \setlength\syl@cols{0pt}%
+  \ifsyl@abetcol\addtolength\syl@cols{\dimexpr\syl@colgap+\syl@abetw}\fi
+  \ifsyl@bloomcol\addtolength\syl@cols{\syl@bloomw}\fi
   \needspace{6\baselineskip}%
   \phantomsection\pdfbookmark[1]{Learning Outcomes}{outcomes}%
   \begin{syl@outcomesbox}%
-  {\sffamily\Large\bfseries\color{sylaccentdark}\faBullseye\enspace Learning Outcomes\par}\vspace{4pt}%
-  #1%
-  \begin{enumerate}[label={\sffamily\bfseries\small\color{sylaccentdark}LO\arabic*},
-      leftmargin=2.7em,labelsep=0.6em,itemsep=2pt,topsep=4pt]}
+  {\sffamily\Large\bfseries\color{sylaccentdark}\faBullseye\enspace Learning Outcomes\hfill
+    \ifsyl@bloomcol\makebox[\syl@bloomw][c]{\syl@colhead{Bloom}}\fi
+    \ifsyl@abetcol\makebox[\syl@abetw][c]{\syl@colhead{ABET}}\fi\par}\vspace{4pt}%
+  \IfBlankF{#1}{#1\par}%
+  \begin{enumerate}[label={\sffamily\bfseries\small\color{sylaccentdark}LO\arabic*}\syl@tagcols,
+      ref=LO\arabic*,
+      leftmargin=2.7em,labelsep=0.6em,itemsep=3pt,topsep=2pt,rightmargin=\syl@cols]}
   {\end{enumerate}%
    \ifsyl@abet\par\nopagebreak\vspace{2pt}{\footnotesize\color{sylmuted}\abetkey\par}\fi
    \end{syl@outcomesbox}\global\syl@abetfalse}
 
-%% \lotag{ABET 1, 2}  small gray annotation at the end of an outcome
+%% \abet{1, 6}  or  \abet[3]{1, 2}  -- ABET CAC student outcomes an LO supports, and
+%% optionally its Bloom's taxonomy level. Printed in the right-hand columns on the item's
+%% first line; using it adds the \abetkey line at the bottom of the box.
+\NewDocumentCommand\abet{o m}{%
+  \global\syl@abettrue
+  \if@filesw\immediate\write\@auxout{\string\syl@usesabet}%
+    \IfValueT{#1}{\immediate\write\@auxout{\string\syl@usesbloom}}\fi
+  \if@filesw\protected@write\@auxout{}{\string\syl@settag{\arabic{syl@lobox}-\arabic{enumi}}%
+    {\unexpanded{#2}}{\IfValueT{#1}{\unexpanded{#1}}}}\fi
+  \ignorespaces}
+%% \lotag{text}  any other small gray annotation at the end of an outcome
 \newcommand\lotag[1]{\unskip\nobreak\hfill\mbox{\footnotesize\color{sylmuted}(#1)}}
-%% \abet{1, 6}  or  \abet[Level 3]{1, 2}  -- ABET CAC student outcomes an LO supports.
-%% Using it anywhere in an outcomes box adds the \abetkey line at the bottom of the box.
-\newif\ifsyl@abet
-\NewDocumentCommand\abet{o m}{\global\syl@abettrue
-  \lotag{\IfValueT{#1}{#1; }ABET #2}}
 \newcommand\abetkey{ABET student outcomes: 1~analysis\,\textperiodcentered\,2~design \&
   implementation\,\textperiodcentered\,3~communication\,\textperiodcentered\,4~ethics\,\textperiodcentered\,5~teamwork\,\textperiodcentered\,6~CS fundamentals}
 
