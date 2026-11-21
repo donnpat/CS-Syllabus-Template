@@ -176,7 +176,7 @@
   {\raggedright\sffamily\bfseries\fontsize{24}{28}\selectfont
     \textcolor{sylaccent}{\syl@coursenumber}\enspace{\color{sylink}\syl@coursetitle}\par}%
   \ifx\syl@tagline\@empty\else
-    \vspace{2pt}{\large\itshape\color{sylmuted}\syl@tagline\par}%
+    \vspace{3pt}{\Large\scshape\color{black!65}\textls[40]{\syl@tagline}\par}%
   \fi
   \vspace{4pt}{\color{sylaccent}\rule{\linewidth}{1.2pt}}\par\vspace{2pt}%
   \begin{tcolorbox}[enhanced,colback=sylpanel,frame hidden,arc=2pt,
