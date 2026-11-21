@@ -1,0 +1,124 @@
+\documentclass{osusyllabus}
+
+\coursenumber{CS 340}
+\coursetitle{Introduction to Databases}
+\tagline{Modeling, Design, Implementation \& Use}
+\term{Winter 2026}
+\sectionnumber{501}
+\credits{4}
+\meetings{Tue \& Thu, 10:00--11:50\,am}
+\location{Tykeson Hall 207}
+\finalexam{University-assigned final exam slot (see the Registrar's schedule)}
+\prerequisites{CS 261 [C] or CS 261H [C]}
+\revision{2025-12-30}
+
+\syllabusset{ai = none, ai instructor materials = false, ai instructor feedback = false, gradescope = false}
+
+\begin{document}
+\makesyllabusheader
+
+\section{Course Description}
+\catalogdescription{Emphasizes design and implementation of relational databases, including data
+modeling with ER or UML, diagrams, relational schema, SQL queries, relational algebra, user
+interfaces, and administration.}
+
+This course introduces data, data modeling, relational database concepts, and relational database
+management systems. You will write programs that interact with data, gather requirements for
+database schemas, design and implement relational schemas, use relational algebra, and work with SQL
+queries, using the SQLite relational database management system.
+
+\begin{bigquestions}
+What is a database? How do people use databases with applications? What is the history of database
+management systems, and what changes are on the horizon? What do these things have to do with me and
+with the world?
+\end{bigquestions}
+
+\begin{outcomes}
+  \item Describe the difference between a relational database and a flat file.\lotag{Level 1; ABET A, j}
+  \item Model a moderately complex data set by using an ER or UML diagram, and derive a relational
+        schema from that diagram.\lotag{Level 3; ABET A, b, C}
+  \item Create a relational database from a relational schema.\lotag{Level 4; ABET A, K, c}
+  \item Create multiple indices in a relational database, and explain when and why such indices are
+        appropriate.\lotag{Level 5; ABET A, b, C}
+  \item Formulate SQL statements for data manipulation.\lotag{Level 4; ABET A, c}
+  \item Formulate simple queries in relational algebra by using projection, selection, product, and
+        join operations.\lotag{Level 3; ABET A, I}
+  \item Describe the components and interfaces of a Web-based database system.\lotag{Level 1; ABET A, B, I}
+  \item Design and implement a Web-based relational database system, using one or more scripting
+        languages and an open-source database development system.\lotag{Level 4; ABET a, B, C, I, K}
+\end{outcomes}
+
+\section{Course Materials}
+\begin{materials}
+  \required Elmasri, R., \& Navathe, S. (2015). \emph{Fundamentals of Database Systems} (7th ed.).
+    Pearson. ISBN 978-0133970777.
+  \required A laptop with SQLite (free). Bring it to every class.
+\end{materials}
+
+\section{Grading}
+\gradingsummary[\footnotesize\color{sylmuted}You must earn a C or better on the final exam to pass
+the course.]
+
+\section{Course Schedule}
+\begin{schedule}{Q[c] X[l]}
+  Week & Topics \\
+  1  & Introduction to Database Systems \\
+  2  & Entity-Relationship Model (ER) \\
+  3  & Extended Entity-Relationship Model (EER) \\
+  4  & Basic SQL \\
+  5  & Advanced SQL \\
+  \examrow 6 & Midterm Exam \\
+  7  & Relational Algebra and Calculus \\
+  8  & Mapping ER and EER to Relational Models \\
+  9  & Database-Backed Web Applications \\
+  10 & Relational Algebra and Calculus \\
+  \examrow 11 & Final Exam \\
+\end{schedule}
+
+\section{How the Course Works}
+The course schedule, lecture notes, quizzes, and assignments are in Canvas; you are responsible for
+checking it regularly and tracking deadlines. Before the Tuesday of each module, review the PDF
+lecture slides. Class time focuses on the most important topics and on your questions, so we may not
+cover every slide. This course is not based on passive learning: expect to be present, engaged, and
+participating. Besides lecture, class meetings combine:
+\begin{itemize}
+  \item \textbf{Discussion:} we discuss the important concepts for the day.
+  \item \textbf{Demonstration:} I demonstrate the concepts and work for the day.
+  \item \textbf{Collaboration:} you work together to investigate and implement solutions.
+\end{itemize}
+
+\begin{component}{Homework}[--]{30}
+Individual programming projects focus on SQL and database development. Expect to spend significant
+time on them; you may be asked to demonstrate your results to me or the TA. If you do not submit the
+programming projects, you will fail the course.
+\end{component}
+
+\begin{component}{Weekly Quizzes}[10]{20}
+At the end of each week, a timed quiz on Canvas, due Sunday. Quizzes also unlock later Canvas
+modules, so complete each one to keep moving through the course.
+\end{component}
+
+\begin{component}{Reading Quizzes}[10]{10}
+Complete each week's reading as early in the week as possible. Before Tuesday's class, take the short,
+timed Reading Check in Canvas to confirm you completed the reading. You may take each one twice.
+\end{component}
+
+\begin{component}{Class Exercises}[--]{8}
+At random times during the term we do in-class exercises: collaborative mini-projects or worksheets,
+graded for participation. They cannot be made up, so attend every class for the full session.
+\end{component}
+
+\begin{component}{Midterm Exam}[1]{10}
+A written exam in week 6.
+\end{component}
+
+\begin{component}{Final Exam}[1]{15}
+The final exam is an important assessment of your learning in this course: you must earn a C or
+better on it to pass the course.
+\end{component}
+
+\profdev{7}
+
+\coursepolicies
+\universitystatements
+\end{document}

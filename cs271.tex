@@ -1,0 +1,111 @@
+\documentclass{osusyllabus}
+
+\coursenumber{CS 271}
+\coursetitle{Computer Architecture \& Assembly Language}
+\tagline{Code, Machines \& Architectures}
+\term{Fall 2026}
+\sectionnumber{501}
+\credits{4}
+\meetings{Tue \& Thu, 10:00--11:50\,am}
+\location{Tykeson Hall 207}
+\prerequisites{CS 151, CS 161, CS 165, ENGR 103, or ENGR 103H (each with C or better)}
+\revision{2026-09-22}
+
+\syllabusset{ai = none, ai instructor materials = false, ai instructor feedback = false, gradescope = false}
+
+\begin{document}
+\makesyllabusheader
+
+\section{Course Description}
+\catalogdescription{Introduces functional organization and operation of digital computers. Coverage
+of assembly language; addressing, stacks, argument passing, arithmetic operations, decisions,
+macros, modularization, linkers, and debuggers.}
+
+This course explores the hardware abstraction stack of a modern computer by building a computer from
+the ground up, and the hardware/software interface through assembly language and an instruction set
+architecture, using a fun, constructionist approach.
+
+\begin{bigquestions}
+What is a computer, really? How does a computer work? What happens when you compile and run a
+program? How do high-level languages become machine instructions that drive the hardware?
+\end{bigquestions}
+
+\begin{outcomes}
+  \item Identify the major components of a computer architecture, and explain their purposes and
+        interactions.
+  \item Simulate the internal representation of data, and show how data is stored and accessed in
+        memory.
+  \item Explain the relationships between a hardware architecture and its instruction set, and
+        simulate micro-programs.
+  \item Create and simplify circuits that produce specified output for given inputs (e.g., adders,
+        multiplexers).
+  \item Explain the Instruction Execution Cycle.
+  \item Explain the differences and relationships among high-level, assembly, and machine languages.
+  \item Write well-modularized computer programs in an assembly language, implementing decision,
+        repetition, and procedure structures.
+  \item Use a debugger, and explain register contents.
+  \item Simulate the system stack as it is used for procedure calls and parameter passing.
+  \item Explain how editors, assemblers, linkers, and operating systems enable computer programming.
+  \item Explain various mechanisms for implementing parallelism in hardware/software.
+\end{outcomes}
+
+\section{Course Materials}
+\begin{materials}
+  \required Nisan, N., \& Schocken, S. (2021). \emph{The Elements of Computing Systems: Building a
+    Modern Computer from First Principles} (2nd ed.). MIT Press. ISBN 0262539802.
+  \required Petzold, C. (2022). \emph{Code: The Hidden Language of Computer Hardware and Software}
+    (2nd ed.). Microsoft Press. ISBN 0137909101.
+  \required A laptop with the free nand2tetris software suite and a C compiler.
+\end{materials}
+
+\section{Grading}
+\gradingsummary[\footnotesize\color{sylmuted}There is no midterm or final exam in this course.]
+
+\section{Course Schedule}
+\begin{schedule}{Q[c] X[l] Q[l] Q[l]}
+  Week & Topics & Project & C Mini-Project \\
+  0  & Unit 0: Introduction, Codes              & Project 0 & C-ploration 0 \\
+  1  & Unit 1a: Fundamentals, Binary, Circuits  &           & C-ploration 1 \\
+  2  & Unit 1b: Logic Gates                     & Project 1 & C-ploration 2 \\
+  3  & Unit 2: Binary/Boolean Arithmetic        & Project 2 & C-ploration 3 \\
+  4  & Unit 3: Sequential Logic                 & Project 3 & C-ploration 4 \\
+  5  & Unit 4a: Machine Language                &           & C-ploration 5 \\
+  6  & Unit 4b: Machine Language                & Project 4 & C-ploration 6 \\
+  7  & Unit 5a: Computer Architecture           &           & C-ploration 7 \\
+  8  & Unit 5b: Computer Architecture           & Project 5 & C-ploration 8 \\
+  9  & Unit 6a: Assemblers                      &           & C-ploration 9 \\
+  10 & Unit 6b: Assemblers                      & Project 6 & C-ploration 10 \\
+\end{schedule}
+
+\section{How the Course Works}
+This course is not based on passive lecture. Before each new unit, watch the lecture videos and read
+the PDF slides, and complete the readings as early in the week as possible. Class meetings combine:
+\begin{itemize}
+  \item \textbf{Discussion:} we discuss the important concepts for the day.
+  \item \textbf{Demonstration:} I demonstrate the concepts and work for the day.
+  \item \textbf{Collaboration:} you work together to investigate and implement solutions.
+\end{itemize}
+
+\begin{component}{Projects (nand2tetris)}[7]{28}
+Most of your work in this course is building an entire computer from the ground up using a hardware
+simulator, then writing an assembler (in C) and assembly programs in Hack. By the end of the term you
+will have a working computer you built yourself. You will discuss and demonstrate your projects in
+one-on-one code reviews during class; if you cannot explain your submission, you receive no credit.
+\end{component}
+
+\begin{component}{C Mini-Projects}[11]{25}
+A series of C-ploration mini-projects in the C programming language builds toward Project 6, an
+assembler written in C. We begin them in class (usually Thursday), and you finish small portions at
+home. They are graded on Gradescope with automatic tests.
+\end{component}
+
+\begin{component}{Weekly Assessments}[11]{40}
+At the end of each week, a quiz on Canvas assesses the week's material. Each quiz may be taken twice
+(questions may change) and your highest score is kept.
+\end{component}
+
+\profdev{7}
+
+\coursepolicies
+\universitystatements
+\end{document}

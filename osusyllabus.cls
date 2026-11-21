@@ -1,0 +1,360 @@
+%% ============================================================================
+%% osusyllabus.cls -- one look, one set of policies, for every CS syllabus
+%%
+%%   \documentclass{osusyllabus}               % see README.md and template.tex
+%%   \documentclass[accent=hightide]{osusyllabus}
+%%
+%% Course files hold only course facts and course-specific prose. Everything
+%% that is the same in every course lives in four shared files next to this
+%% class, so it is edited once:
+%%   instructor.tex  your name, office, email ...      (loaded automatically)
+%%   policies.tex    communication, late work, integrity, AI   (\coursepolicies)
+%%   university.tex  OSU-required and support statements  (\universitystatements)
+%%
+%% Build with ./build.sh (TeX Live 2022+), latexmk, or Overleaf (pdfLaTeX).
+%% Two passes are needed: the "Grading at a Glance" table is filled from the
+%% component environments through the .aux file.
+%% ============================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesClass{osusyllabus}[2026/11/20 v1.0 OSU course syllabus]
+
+%% ------------------------------------------------------------------ options
+\RequirePackage{pgfkeys,etoolbox}
+\def\syl@accentname{beaver}
+\DeclareOption*{%
+  \def\syl@opt{\CurrentOption}%
+  \expandafter\syl@parseopt\CurrentOption=\relax=\@nil}
+\def\syl@parseopt#1=#2=#3\@nil{%
+  \def\syl@tmp{#1}\def\syl@acc{accent}%
+  \ifx\syl@tmp\syl@acc \def\syl@accentname{#2}%
+  \else\PassOptionsToClass{#1}{article}\fi}
+\ProcessOptions\relax
+\LoadClass[11pt,letterpaper]{article}
+
+%% ------------------------------------------------------------------ packages
+\RequirePackage[letterpaper,margin=0.85in,top=0.8in,bottom=0.9in,headheight=14pt]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{libertinus}
+\RequirePackage[dvipsnames,svgnames,table]{xcolor}
+\RequirePackage{tikz}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{tabularx,array,tabularray,enumitem,needspace}
+\RequirePackage{xfp}
+\RequirePackage{fontawesome5}
+\RequirePackage{titlesec}
+\RequirePackage{fancyhdr,lastpage}
+\RequirePackage{microtype}
+\RequirePackage{hyperref}
+\RequirePackage{bookmark}
+
+%% ------------------------------------------------------------------ colors
+%% OSU brand palette (same values as Soundbendor-Lab-Template/osucolors.sty)
+\definecolor{beaver}      {HTML}{D73F09}
+\definecolor{paddletail}  {HTML}{000000}
+\definecolor{pinestand}   {HTML}{4A773C}
+\definecolor{hightide}    {HTML}{00859B}
+\definecolor{stratosphere}{HTML}{006A8E}
+\definecolor{roguewave}   {HTML}{0D5257}
+\definecolor{starcanvas}  {HTML}{003B5C}
+\definecolor{crater}      {HTML}{8E9089}
+\colorlet{sylaccent}{\syl@accentname}          % headings, rules, badges
+\colorlet{sylaccentdark}{sylaccent!80!black}   % links, small text on white
+\colorlet{sylink}{black!85}                    % body text
+\colorlet{sylmuted}{black!55}                  % labels, footers
+\colorlet{sylpanel}{black!4}                   % shaded boxes
+\colorlet{sylline}{black!18}                   % hairlines
+\color{sylink}
+
+\hypersetup{colorlinks=true,linkcolor=sylaccentdark,urlcolor=sylaccentdark,
+  pdfcreator={osusyllabus.cls},bookmarksopen=true}
+
+%% ------------------------------------------------------------------ fields
+%% \syl@field{name} makes \name{value} store into \syl@name (empty by default).
+\newcommand\syl@field[1]{%
+  \expandafter\def\csname syl@#1\endcsname{}%
+  \expandafter\newcommand\csname #1\endcsname[1]{\expandafter\def\csname syl@#1\endcsname{##1}}}
+\syl@field{coursenumber}   % CS 434
+\syl@field{coursetitle}    % Machine Learning & Data Mining
+\syl@field{tagline}        % Data, Algorithms & Modeling
+\syl@field{term}           % Winter 2026
+\syl@field{sectionnumber}  % 501
+\syl@field{credits}        % 4
+\syl@field{meetings}       % Tue & Thu 9:00--9:50 am
+\syl@field{location}       % Tykeson Hall 207
+\syl@field{finalexam}      % optional: final exam date/time
+\syl@field{instructor}
+\syl@field{pronouns}
+\syl@field{office}
+\syl@field{officehours}
+\syl@field{email}
+\syl@field{altemail}
+\syl@field{discussion}     % Discord
+\syl@field{campus}
+\syl@field{department}
+\syl@field{revision}
+\def\syl@prerequisites{None}
+\newcommand\prerequisites[1]{\def\syl@prerequisites{#1}}
+\def\syl@sitename{Canvas}\def\syl@siteurl{https://canvas.oregonstate.edu}
+\newcommand\coursesite[2]{\def\syl@sitename{#1}\def\syl@siteurl{#2}}
+\newcommand\revisiontoday{\the\year-\two@digits{\the\month}-\two@digits{\the\day}}
+\def\syl@revision{\revisiontoday}
+
+%% Public read-only accessors, handy inside prose and the shared files.
+\newcommand\thecoursenumber{\syl@coursenumber}
+\newcommand\thecoursetitle{\syl@coursetitle}
+\newcommand\theterm{\syl@term}
+\newcommand\thediscussion{\syl@discussion}
+\newcommand\thecoursesite{\href{\syl@siteurl}{\syl@sitename}}
+
+%% ------------------------------------------------------------------ switches
+%% \syllabusset{key=value, ...}  -- course-level choices used by policies.tex
+\newif\ifsyl@gradescope
+\newif\ifsyl@aimaterials
+\newif\ifsyl@aifeedback
+\def\syl@ailevel{none}
+\def\syl@aimay{}\def\syl@aimaynot{}
+\long\def\syl@aidetails{}
+\pgfkeys{/syl/.is family,/syl,
+  gradescope/.is if=syl@gradescope,
+  ai/.store in=\syl@ailevel,                 % none | minor | assignment | encouraged | custom
+  ai may/.store in=\syl@aimay,               % minor: what AI may be used for
+  ai may not/.store in=\syl@aimaynot,        % minor: what AI may not be used for
+  ai instructor materials/.is if=syl@aimaterials,
+  ai instructor feedback/.is if=syl@aifeedback,
+}
+\newcommand\syllabusset[1]{\pgfkeys{/syl,#1}}
+\newcommand\aidetails[1]{\long\def\syl@aidetails{#1}}
+\input{instructor.tex}% shared instructor facts; a course file may override any of them
+
+%% ------------------------------------------------------------------ headings
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\needspace{5\baselineskip}\sffamily\Large\bfseries\color{sylaccentdark}}{}{0pt}{}
+  [{\vspace{-4pt}\color{sylaccent}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{16pt}{8pt}
+\titleformat{\subsection}{\needspace{3\baselineskip}\sffamily\large\bfseries\color{sylink}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\titleformat{\subsubsection}[runin]{\sffamily\bfseries\color{sylink}}{}{0pt}{}[.]
+\titlespacing*{\subsubsection}{0pt}{6pt}{0.6em}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlist{itemsep=1pt,topsep=2pt,parsep=1pt}
+\setlist[itemize]{label=\textcolor{sylaccent}{\small\textbullet}}
+\renewcommand\UrlFont{\normalfont}
+
+%% ------------------------------------------------------------------ page style
+\pagestyle{fancy}\fancyhf{}
+\renewcommand\headrulewidth{0pt}
+\fancyfoot[L]{\sffamily\footnotesize\color{sylmuted}\syl@coursenumber\enspace\textperiodcentered\enspace
+  \syl@coursetitle\enspace\textperiodcentered\enspace\syl@term}
+\fancyfoot[R]{\sffamily\footnotesize\color{sylmuted}{\color{black!35}rev.\ \syl@revision}\quad Page \thepage\ of \pageref*{LastPage}}
+
+\AtBeginDocument{\hypersetup{pdftitle={\syl@coursenumber\space\syl@coursetitle\space Syllabus (\syl@term)},
+  pdfauthor={\syl@instructor}}}
+
+%% ------------------------------------------------------------------ header
+\newcommand\syl@row[4]{% icon, label, value, field macro that must be non-empty
+  \ifx#4\@empty\expandafter\@gobble\else\expandafter\@firstofone\fi
+  {\makebox[1.1em][c]{\color{sylaccent}\footnotesize#1}\enspace
+   {\sffamily\small\bfseries #2}\quad & #3\\[1.5pt]}}
+\newcommand\syl@emails{%
+  \href{mailto:\syl@email}{\nolinkurl{\syl@email}}%
+  \ifx\syl@altemail\@empty\else\newline\href{mailto:\syl@altemail}{\nolinkurl{\syl@altemail}}\fi}
+\newcommand\syl@infotable[1]{%
+  \small\renewcommand\arraystretch{1.05}%
+  \begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}#1\end{tabularx}}
+\newcommand\syl@cardhead[1]{{\sffamily\scriptsize\bfseries\color{sylmuted}\MakeUppercase{#1}}\par\vspace{3pt}}
+
+\newcommand\makesyllabusheader{%
+  \thispagestyle{fancy}%
+  {\sffamily\footnotesize\color{sylmuted}\MakeUppercase{\syl@campus}%
+    \ifx\syl@department\@empty\else\enspace\textperiodcentered\enspace\MakeUppercase{\syl@department}\fi
+    \hfill\textcolor{sylaccentdark}{\bfseries\MakeUppercase{\syl@term}}\par}%
+  \vspace{6pt}%
+  {\raggedright\sffamily\bfseries\fontsize{24}{28}\selectfont
+    \textcolor{sylaccent}{\syl@coursenumber}\enspace{\color{sylink}\syl@coursetitle}\par}%
+  \ifx\syl@tagline\@empty\else
+    \vspace{2pt}{\large\itshape\color{sylmuted}\syl@tagline\par}%
+  \fi
+  \vspace{4pt}{\color{sylaccent}\rule{\linewidth}{1.2pt}}\par\vspace{2pt}%
+  \begin{tcolorbox}[enhanced,colback=sylpanel,frame hidden,arc=2pt,
+      left=8pt,right=8pt,top=6pt,bottom=4pt,sidebyside,sidebyside gap=18pt,lefthand ratio=0.5,
+      sidebyside align=top seam,
+      segmentation hidden]
+    \syl@cardhead{Course}%
+    \syl@infotable{%
+      \syl@row{\faHashtag}{Section}{\syl@sectionnumber\ifx\syl@credits\@empty\else\enspace\textperiodcentered\enspace\syl@credits\ credits\fi}\syl@sectionnumber
+      \syl@row{\faCalendar*[regular]}{Meets}{\syl@meetings}\syl@meetings
+      \syl@row{\faMapMarker*}{Where}{\syl@location}\syl@location
+      \syl@row{\faClipboardList}{Final exam}{\syl@finalexam}\syl@finalexam
+      \syl@row{\faLayerGroup}{Prereqs}{\syl@prerequisites}\syl@prerequisites
+      \syl@row{\faLaptop}{Website}{\href{\syl@siteurl}{\syl@sitename}}\syl@sitename
+    }%
+    \tcblower
+    \syl@cardhead{Instructor}%
+    \syl@infotable{%
+      \syl@row{\faUser*}{Name}{\syl@instructor\ifx\syl@pronouns\@empty\else\ {\color{sylmuted}(\syl@pronouns)}\fi}\syl@instructor
+      \syl@row{\faDoorOpen}{Office}{\syl@office}\syl@office
+      \syl@row{\faClock[regular]}{Hours}{\syl@officehours}\syl@officehours
+      \syl@row{\faEnvelope[regular]}{Email}{\syl@emails}\syl@email
+      \syl@row{\faComments[regular]}{Questions}{\syl@discussion}\syl@discussion
+    }%
+  \end{tcolorbox}%
+  \vspace{2pt}}
+
+%% ------------------------------------------------------------------ description
+%% \catalogdescription{...}  official catalog text (required by OSU policy)
+\newcommand\catalogdescription[1]{%
+  #1\enspace\mbox{\sffamily\footnotesize\color{sylmuted}(OSU Catalog)}\par}
+
+%% \begin{bigquestions} ... \end{bigquestions}  the questions the course answers
+\newtcolorbox{bigquestions}{enhanced,blanker,borderline west={2pt}{0pt}{sylaccent},
+  left=10pt,top=2pt,bottom=2pt,before skip=6pt,after skip=6pt,fontupper=\itshape\color{black!70}}
+
+%% ------------------------------------------------------------------ outcomes
+%% \begin{outcomes} \item ... \end{outcomes}  -- gray box, numbered LO1, LO2, ...
+\newtcolorbox{syl@outcomesbox}{enhanced,breakable,colback=sylpanel,colframe=sylpanel,
+  borderline west={3pt}{0pt}{sylaccent},arc=0pt,outer arc=0pt,
+  left=12pt,right=10pt,top=8pt,bottom=6pt,before skip=10pt,after skip=10pt}
+\newenvironment{outcomes}[1][At the completion of this course, students will be able to:]{%
+  \needspace{6\baselineskip}%
+  \phantomsection\pdfbookmark[1]{Learning Outcomes}{outcomes}%
+  \begin{syl@outcomesbox}%
+  {\sffamily\Large\bfseries\color{sylaccentdark}\faBullseye\enspace Learning Outcomes\par}\vspace{4pt}%
+  #1%
+  \begin{enumerate}[label={\sffamily\bfseries\small\color{sylaccentdark}LO\arabic*},
+      leftmargin=2.7em,labelsep=0.6em,itemsep=2pt,topsep=4pt]}
+  {\end{enumerate}\end{syl@outcomesbox}}
+
+%% \lotag{ABET 1, 2}  small gray annotation at the end of an outcome
+\newcommand\lotag[1]{\unskip\nobreak\hfill\mbox{\footnotesize\color{sylmuted}(#1)}}
+
+%% ------------------------------------------------------------------ materials
+%% \begin{materials} \required ... \optional ... \end{materials}
+\newcommand\syl@badge[2]{% fill style, text
+  \tcbox[on line,boxsep=0pt,left=3pt,right=3pt,top=1.5pt,bottom=1pt,arc=1.5pt,boxrule=0.5pt,#1]%
+    {\sffamily\scriptsize\bfseries\MakeUppercase{#2}}}
+\newcommand\requiredbadge{\syl@badge{colback=sylaccent,colframe=sylaccent,colupper=white}{Required}}
+\newcommand\optionalbadge{\syl@badge{colback=white,colframe=sylmuted,colupper=sylmuted}{Optional}}
+\newenvironment{materials}{%
+  \begin{list}{}{\setlength\leftmargin{5.4em}\setlength\labelwidth{5em}\setlength\labelsep{0.4em}
+    \setlength\itemsep{3pt}\setlength\topsep{3pt}\setlength\parsep{2pt}}%
+  \def\required{\item[\requiredbadge\hfill]}%
+  \def\optional{\item[\optionalbadge\hfill]}}
+  {\end{list}}
+
+%% ------------------------------------------------------------------ grading
+%% \begin{component}{Name}[count]{weight}  description  \end{component}
+%% Each component prints its description where it is written and adds a row to
+%% \gradingsummary (via the .aux file, so it can appear earlier in the document).
+\def\syl@rows{}\def\syl@wsum{0}\newif\ifsyl@haverows
+\newcommand\syl@addrow[3]{%
+  \global\syl@haverowstrue
+  \gappto\syl@rows{#1 & \ifx\relax#2\relax\textcolor{sylmuted}{--}\else#2\fi & #3\,\%\\}%
+  \xdef\syl@wsum{\fpeval{\syl@wsum+(#3)}}}
+\NewDocumentEnvironment{component}{m O{} m}{%
+  \protected@write\@auxout{}{\string\syl@addrow{\unexpanded{#1}}{\unexpanded{#2}}{#3}}%
+  \subsection[#1]{#1\hfill{\normalsize\color{sylaccentdark}#3\,\%}}}{\par}
+\AtEndDocument{\let\syl@addrow\@gobblethree}% the aux file is read again at the end
+
+%% Standard component every course shares.
+\newcommand\profdev[1]{%
+  \begin{component}{Professional Development}[--]{#1}
+  To support your success after graduating from the computer science program, the curriculum
+  includes professional development opportunities each term. These opportunities directly
+  contribute to gaining work experience before graduation and further distinguish you as a
+  graduate of the program. See Canvas for the requirements and rubric.
+  \end{component}}
+
+%% The grading scale used by every course; redefine \gradingscale to change it.
+\newcommand\gradingscale{%
+  93--100 & A  & 73--76 & C  \\
+  90--92  & A$-$ & 70--72 & C$-$ \\
+  87--89  & B+ & 67--69 & D+ \\
+  83--86  & B  & 63--66 & D  \\
+  80--82  & B$-$ & 60--62 & D$-$ \\
+  77--79  & C+ & 0--59  & F  \\}
+
+\newcommand\syl@th[1]{\leavevmode{\sffamily\footnotesize\bfseries\color{sylmuted}\MakeUppercase{#1}}}
+\newcommand\gradingsummary[1][]{%
+  \begin{tcolorbox}[enhanced,colback=white,colframe=sylline,boxrule=0.6pt,arc=2pt,
+      left=8pt,right=8pt,top=6pt,bottom=6pt,before skip=8pt,after skip=10pt,
+      sidebyside,sidebyside align=top seam,lefthand ratio=0.58,sidebyside gap=16pt,
+      segmentation style={sylline,line width=0.6pt}]
+    {\sffamily\bfseries\color{sylaccentdark}\faChartPie\enspace Grading at a Glance\par}\vspace{4pt}%
+    \small\renewcommand\arraystretch{1.15}%
+    \ifsyl@haverows
+      \rowcolors{2}{}{sylpanel}%
+      \begin{tabularx}{\linewidth}{@{}X c r@{}}
+        \syl@th{Component} & \syl@th{Count} & \syl@th{Weight}\\\hline
+        \syl@rows\hline
+        \hiderowcolors\textbf{Total} & & \textbf{\syl@wsum\,\%}\\
+      \end{tabularx}%
+      \ifdim\fpeval{\syl@wsum}pt=100pt\else
+        \par\textcolor{red}{\faExclamationTriangle\ Weights add up to \syl@wsum\,\%, not 100\,\%.}%
+        \ClassWarningNoLine{osusyllabus}{Grading weights add up to \syl@wsum\%}%
+      \fi
+    \else
+      \textcolor{sylmuted}{(Run LaTeX again to fill in the grading table.)}%
+    \fi
+    \par #1%
+    \tcblower
+    {\sffamily\bfseries\color{sylaccentdark}\faGraduationCap\enspace Grading Scale\par}\vspace{4pt}%
+    \small\renewcommand\arraystretch{1.15}%
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}r l r l@{}}
+      \syl@th{Score} & \syl@th{Grade} & \syl@th{Score} & \syl@th{Grade}\\\hline
+      \gradingscale
+    \end{tabular*}\par\vspace{3pt}
+    {\footnotesize\color{sylmuted}Scores are percentages of the weighted course total.}
+  \end{tcolorbox}}
+
+%% ------------------------------------------------------------------ schedule
+%% \begin{schedule}{colspec}  Week & Topic & ... \\  rows ...  \end{schedule}
+%% The first row is the header. Use \examrow at the start of a row to highlight it.
+\NewTblrEnviron{syl@schedtbl}
+\SetTblrInner[syl@schedtbl]{width=\linewidth,rowsep=2.5pt,colsep=5pt,
+  row{1}={bg=sylaccent,fg=white,font=\sffamily\bfseries\small},
+  row{even}={bg=sylpanel},rowhead=1}
+\NewTableCommand\examrow{\SetRow{bg=sylaccent!14,font=\bfseries}}
+\NewDocumentEnvironment{schedule}{O{This schedule is an estimate and is subject to change according to the progress of the course.} m +b}{%
+  \begin{tcolorbox}[enhanced,colback=white,colframe=sylaccent,boxrule=0.8pt,arc=2pt,
+      left=0pt,right=0pt,top=0pt,bottom=0pt,boxsep=0pt,before skip=8pt,after skip=4pt]
+    \small\begin{syl@schedtbl}{colspec={#2}}#3\end{syl@schedtbl}%
+  \end{tcolorbox}%
+  {\footnotesize\itshape\color{sylmuted}#1\par}}{}
+
+%% ------------------------------------------------------------------ shared parts
+%% \coursepolicies       Course Policies section (policies.tex)
+%% \universitystatements Student Support & University Policies section (university.tex)
+\newcommand\coursepolicies{\makeatletter\input{policies.tex}\makeatother}
+\newcommand\universitystatements{\makeatletter\input{university.tex}\makeatother}
+
+%% AI policy icons, after the CTL AI syllabus statement icons:
+%% none = slashed circle; minor = quarter; assignment = half; encouraged = full; custom = "!".
+\newcommand\syl@aiicon[1]{%
+  \begin{tikzpicture}[baseline=(c.center),line width=1.4pt]
+    \node[circle,minimum size=30pt,inner sep=0pt] (c) at (0,0) {};
+    \ifstrequal{#1}{none}{%
+      \draw[BrickRed] (0,0) circle (13pt); \draw[BrickRed] (-9.2pt,9.2pt) -- (9.2pt,-9.2pt);}{}%
+    \ifstrequal{#1}{minor}{%
+      \fill[sylaccent] (0,0) -- (0,13pt) arc (90:0:13pt) -- cycle; \draw[sylaccent] (0,0) circle (13pt);}{}%
+    \ifstrequal{#1}{assignment}{%
+      \fill[sylaccent] (0,13pt) arc (90:-90:13pt) -- cycle; \draw[sylaccent] (0,0) circle (13pt);}{}%
+    \ifstrequal{#1}{encouraged}{%
+      \fill[sylaccent] (0,0) circle (13pt);}{}%
+    \ifstrequal{#1}{custom}{%
+      \draw[sylaccent] (0,0) circle (13pt);
+      \node[sylaccent,font=\sffamily\bfseries\Large] at (0,0) {!};}{}%
+  \end{tikzpicture}}
+\newtcolorbox{syl@aibox}[1]{enhanced,colback=sylpanel,colframe=sylpanel,arc=2pt,
+  left=8pt,right=10pt,top=6pt,bottom=6pt,sidebyside,lefthand width=36pt,sidebyside gap=10pt,
+  sidebyside align=top seam,segmentation hidden,before skip=6pt,after skip=8pt}
+\newcommand\syl@aipolicy[3]{% level, name, text
+  \begin{syl@aibox}{}
+    \syl@aiicon{#1}%
+    \tcblower
+    {\sffamily\bfseries #2\par}\vspace{2pt}#3%
+  \end{syl@aibox}}
+
+\endinput

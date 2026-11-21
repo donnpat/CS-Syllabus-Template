@@ -1,0 +1,111 @@
+\documentclass{osusyllabus}
+
+\coursenumber{CS 331}
+\coursetitle{Introduction to Artificial Intelligence}
+\tagline{Agents, Search \& Learning}
+\term{Fall 2026}
+\sectionnumber{501}
+\credits{4}
+\meetings{Tue \& Thu, 8:00--9:50\,am}
+\location{Tykeson Hall 207}
+\finalexam{University-assigned final exam slot (see the Registrar's schedule)}
+\prerequisites{CS 325 [C] or CS 325H [C]}
+\revision{2026-09-22}
+
+\syllabusset{ai = none, ai instructor materials = false, ai instructor feedback = false, gradescope = false}
+
+\begin{document}
+\makesyllabusheader
+
+\section{Course Description}
+\catalogdescription{Fundamental concepts in artificial intelligence using the unifying theme of an
+intelligent agent. Topics include agent architectures, search, games, logic and reasoning, and
+Bayesian networks.}
+
+This course introduces the fundamental concepts and methods of artificial intelligence through the
+unifying theme of an intelligent agent: agent architectures, search, games, logic and reasoning,
+Bayesian networks, and reinforcement learning.
+
+\begin{bigquestions}
+What does it mean for a system to act intelligently, and how can we formalize that behavior? How can
+search algorithms solve complex problems efficiently? How can machines represent knowledge and
+reason about the world? How can uncertainty and incomplete information be handled in
+decision-making?
+\end{bigquestions}
+
+\begin{outcomes}
+  \item Analyze the dimensions along which agents and environments vary, along with key functions
+        that must be implemented in a general agent.
+  \item Implement agents using search algorithms such as uninformed search, informed search, or
+        local search.
+  \item Develop strategies for agents in games of perfect and imperfect information.
+  \item Represent knowledge of the world using logic and infer new facts from that knowledge.
+  \item Use a Bayesian network to make quantitative (probabilistic) and qualitative inferences.
+  \item Implement a Bayesian network that solves a simple version of a problem such as text
+        categorization or object recognition.
+\end{outcomes}
+
+\section{Course Materials}
+\begin{materials}
+  \required Russell, S., \& Norvig, P. (2020). \emph{Artificial Intelligence: A Modern Approach}
+    (4th ed.). Pearson. ISBN 978-0134610993. The 3rd edition (2009, ISBN 978-0136042594) also works.
+  \required A laptop with Python 3.
+\end{materials}
+
+\section{Grading}
+\gradingsummary
+
+\section{Course Schedule}
+\begin{schedule}{Q[c] X[l] Q[l] Q[l]}
+  Week & Topics & Deliverable & Quiz \\
+  0  & Introduction              &            & Syllabus Quiz \\
+  1  & Intelligent Agents        & Homework 1 & Quiz 1 \\
+  2  & Basic and Advanced Search & Lab 1      & Quiz 2 \\
+  3  & Game Playing              & Homework 2 & Quiz 3 \\
+  4  & Constraint Satisfaction   & Lab 2      & Quiz 4 \\
+  5  & Logical Agents            & Homework 3 & Quiz 5 \\
+  \examrow 6 & Midterm Exam      &            &        \\
+  7  & First-Order Logic         & Homework 4 & Quiz 7 \\
+  8  & Probabilistic Reasoning   & Lab 3      & Quiz 8 \\
+  9  & Bayesian Networks         & Homework 5 & Quiz 9 \\
+  10 & Reinforcement Learning    & Lab 4      & Quiz 10 \\
+  \examrow 11 & Final Exam       &            &        \\
+\end{schedule}
+
+\section{How the Course Works}
+Complete each reading before class. Students who skip the readings tend to struggle with the
+homework and labs and under-perform on assessments.
+
+\begin{component}{Written Homework}[5]{20}
+Five written homework assignments on Canvas, assigned every other week, practice the concepts and
+topics of the course.
+\end{component}
+
+\begin{component}{Programming Labs}[4]{20}
+Four programming labs, implemented in Python 3, apply your knowledge to several of the most
+important algorithms in the course. Labs may be followed by a code review (see Course Policies).
+\end{component}
+
+\begin{component}{In-Class Exercises}[10]{10}
+Each week, typically on Thursday, an in-class exercise practices the current lesson. Exercises may
+be completed individually or in pairs.
+\end{component}
+
+\begin{component}{Weekly Quizzes}[10]{18}
+At the end of each week, a quiz on Canvas assesses the week's material. Quizzes may be repeated as
+many times as you like; your highest score is kept.
+\end{component}
+
+\begin{component}{Midterm Exam}[1]{10}
+A written exam given in class in week 6.
+\end{component}
+
+\begin{component}{Final Exam}[1]{15}
+A written exam given during the university-assigned final exam time slot.
+\end{component}
+
+\profdev{7}
+
+\coursepolicies
+\universitystatements
+\end{document}

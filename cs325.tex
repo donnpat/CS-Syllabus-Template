@@ -1,0 +1,113 @@
+\documentclass{osusyllabus}
+
+\coursenumber{CS 325}
+\coursetitle{Analysis of Algorithms}
+\tagline{Complexity, Analysis \& Understanding}
+\term{Spring 2023}
+\sectionnumber{501}
+\credits{4}
+\meetings{Tue \& Thu, 8:00--9:50\,am}
+\location{Graduate \& Research Center 110}
+\finalexam{University-assigned final exam slot (see the Registrar's schedule)}
+\prerequisites{CS 261 [C] or CS 261H [C], and CS 225 [C], MTH 231 [C], or MTH 231H [C]}
+\office{Graduate \& Research Center 239}
+\revision{2023-04-01}
+
+\syllabusset{ai = none, ai instructor materials = false, ai instructor feedback = false, gradescope = false}
+
+\begin{document}
+\makesyllabusheader
+
+\section{Course Description}
+\catalogdescription{Recurrence relations, combinatorics, recursive algorithms, proofs of
+correctness.}
+
+This course introduces the basic methods for designing and analyzing efficient algorithms, while
+emphasizing the relationship between algorithms and programming. Common algorithms and algorithmic
+paradigms are used to solve computational problems and are evaluated with basic performance measures
+and analysis techniques. Topics include sorting, search, recurrence relations, complexity classes,
+dynamic programming, greedy algorithms, graph algorithms (tree traversal, shortest path, spanning
+trees), string matching, and NP-completeness.
+
+\begin{outcomes}
+  \item Use $O$, $\Omega$, $\Theta$ and simple recurrences to analyze the time complexity of
+        recursive algorithms.
+  \item Prove the correctness of algorithms.
+  \item Implement recursive, iterative, and heuristic algorithms.
+  \item Prove that a problem is NP-complete using reductions.
+\end{outcomes}
+
+\section{Course Materials}
+\begin{materials}
+  \required Erickson, J. (2019). \emph{Algorithms}. ISBN 978-1792644832.
+    \href{https://jeffe.cs.illinois.edu/teaching/algorithms/}{Free online}, or about \$28 in print.
+  \optional Cormen, T., Leiserson, C., Rivest, R., \& Stein, C. (2009). \emph{Introduction to
+    Algorithms} (3rd ed.). MIT Press. ISBN 978-0262033848. About \$70 used.
+  \optional Bhargava, A. (2016). \emph{Grokking Algorithms}. Manning. ISBN 978-1617292231.
+  \required A Google account for Colab notebooks (Python 3). Free.
+\end{materials}
+
+\section{Grading}
+\gradingsummary[\footnotesize\color{sylmuted}You must earn a C or better on the final exam to pass
+the course.]
+
+\section{Course Schedule}
+\begin{schedule}{Q[c] X[l] Q[l]}
+  Week & Topics & Deliverable \\
+  1  & Role of Algorithms           & Homework 1 \\
+  2  & Recursion                    & Lab 1 \\
+  3  & Backtracking                 & Homework 2 \\
+  4  & Dynamic Programming          & Lab 2 \\
+  5  & Greedy Algorithms            & Homework 3 \\
+  6  & Graph Algorithms and Search  & Lab 3 \\
+  7  & Minimum Spanning Trees       & Homework 4 \\
+  8  & Shortest Path                & Lab 4 \\
+  9  & NP-Completeness              & Homework 5 \\
+  10 & AlgoIRL Presentations        & Lab 5, Presentation \\
+  \examrow 11 & Final Exam          & \\
+\end{schedule}
+
+\section{How the Course Works}
+The course schedule, lecture notes, quizzes, and assignments are in Canvas; you are responsible for
+checking it regularly and tracking deadlines. Before the Tuesday of each module, review the PDF
+lecture slides. Class time reviews the highlights and focuses on your questions, so we may not cover
+every slide. Additional class time combines discussion, demonstration, and collaboration.
+
+\begin{component}{Written Homework}[5]{20}
+Five typeset homework assignments in which you solve recurrences, write proofs, and analyze
+pseudocode. They are completed in Canvas using the equation editor.
+\end{component}
+
+\begin{component}{Programming Labs}[5]{20}
+Five programming exercises in which you implement common algorithms and empirically analyze their
+time and space complexity, in Python 3 as Jupyter notebooks on Google Colab. A starter notebook with
+instructions is provided for each; submit through Canvas.
+\end{component}
+
+\begin{component}{Weekly Quizzes}[10]{20}
+At the end of each week, a quiz on Canvas, due Sunday.
+\end{component}
+
+\begin{component}{Reading Checks}[10]{5}
+Complete each week's reading as early as possible. Before Tuesday's class, take the short Reading
+Check quiz in Canvas to confirm you completed the reading.
+\end{component}
+
+\begin{component}{AlgoIRL Presentation}[1]{10}
+In pairs, present an Algorithm in Real Life: one with historical importance or widespread modern
+application. Introduce why it matters, explain how it works (with pseudocode), analyze its time and
+space complexity (with asymptotic notation), show real-world applications (images, videos,
+diagrams), and point to an external demonstration (e.g., a video or research paper). Presentations
+last 10 minutes and take place in class in week 10.
+\end{component}
+
+\begin{component}{Final Exam}[1]{18}
+The final exam is an important assessment of your learning in this course: you must earn a C or
+better on it to pass the course.
+\end{component}
+
+\profdev{7}
+
+\coursepolicies
+\universitystatements
+\end{document}

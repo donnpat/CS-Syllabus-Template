@@ -1,0 +1,107 @@
+\documentclass{osusyllabus}
+
+\coursenumber{CS 381}
+\coursetitle{Programming Language Fundamentals}
+\tagline{Syntax, Semantics \& Paradigms}
+\term{Winter 2025}
+\sectionnumber{501}
+\credits{4}
+\meetings{Friday, 10:00--11:50\,am}
+\location{Graduate \& Research Center 212}
+\prerequisites{CS 261 [C] or CS 261H [C], and CS 225 [C], MTH 231 [C], or MTH 231H [C]}
+\office{Zoom}
+\revision{2024-01-05}
+
+\syllabusset{ai = none, ai instructor materials = false, ai instructor feedback = false, gradescope = true}
+
+\begin{document}
+\makesyllabusheader
+
+\section{Course Description}
+\catalogdescription{An introduction to the concepts found in a variety of programming languages.
+Programming languages as tools for problem solving. A brief introduction to languages from a number
+of different paradigms.}
+
+This course examines the constructs of programming languages, the four major programming paradigms
+(imperative, object-oriented, functional, and logical), and several languages, including their
+applications and underlying execution models. You will gain experience with Raku, Ruby, Racket, and
+Prolog; other languages are discussed in context.
+
+\begin{outcomes}
+  \item Produce an abstract syntax for a language given its concrete syntax.
+  \item Create functional programs using algebraic data types and recursive functions.
+  \item Produce and explain the type and result of an expression in the context of functional
+        programming.
+  \item Create a denotational semantics for a language given its abstract syntax and an informal
+        specification of its behavior.
+  \item Produce and explain the behavior of a program under static vs.\ dynamic typing, and discuss
+        the benefits and drawbacks of each approach.
+  \item Produce and explain a program's output under different parameter passing schemes, such as
+        call-by-value vs.\ call-by-name vs.\ call-by-need.
+  \item Produce and explain a program's output under static vs.\ dynamic scoping of names.
+  \item Create logic programs and express queries using predicates.
+\end{outcomes}
+
+\section{Course Materials}
+The primary learning content of this course is the explorations in Canvas; there is no required
+textbook.
+\begin{materials}
+  \optional Sebesta, R.\,W. (2019). \emph{Concepts of Programming Languages} (12th ed.). Pearson.
+    Highly recommended for exploring topics in depth. The 12th edition is e-text only and expensive;
+    a used 10th (2012), 11th (2015), or Global (2016) edition works as well.
+  \required A laptop or phone to take part in in-class drills.
+\end{materials}
+
+\section{Grading}
+\gradingsummary[\footnotesize\color{sylmuted}There are no exams in this course.]
+
+\section{Course Schedule}
+\begin{schedule}{Q[c] X[l] Q[c] Q[c] Q[c] Q[c]}
+  Module & Topic & Chapters & Lab & Homework & Quiz \\
+  1  & Language                  & 1, 2        &       & HW 1  & Q1  \\
+  2  & History                   & 2           & Lab 1 & HW 2  & Q2  \\
+  3  & Grammar                   & 3           &       & HW 3  & Q3  \\
+  4  & Syntax \& Semantics       & 3, 5        & Lab 2 & HW 4  & Q4  \\
+  5  & Types \& OOP              & 6, 11, 12   &       & HW 5  & Q5  \\
+  6  & Expressions \& Statements & 7, 8        & Lab 3 & HW 6  & Q6  \\
+  7  & Functions                 & 9, 10       &       & HW 7  & Q7  \\
+  8  & Functional Programming    & 15          & Lab 4 & HW 8  & Q8  \\
+  9  & Logic Programming         & 16          &       & HW 9  & Q9  \\
+  10 & Special Topics            & 13, 14      & Lab 5 & HW 10 & Q10 \\
+\end{schedule}
+
+\section{How the Course Works}
+
+\begin{component}{Programming Labs}[5]{40}
+Five programming assignments, each with a suite of tests: a lab on regular expressions (Raku) and one
+for each paradigm: imperative (Raku), object-oriented (Ruby), functional (Racket), and logical
+(Prolog). Labs are assessed on clear code formatting, informative comments, and the number of tests
+passed; rubrics are provided. You are expected to use online tutorials, documentation, and examples
+to learn these languages. Failing to submit two or more labs may result in failing the course.
+\end{component}
+
+\begin{component}{Module Quizzes}[10]{24}
+A 10-question Canvas quiz concludes each module (true/false, multiple choice, multiple answer,
+numeric, ordering, and matching). You have two attempts; the questions change and your highest
+score is kept. Quizzes are not proctored.
+\end{component}
+
+\begin{component}{Homework}[10]{22}
+Each module has a 10-question homework, given as a Canvas quiz, that drills the content and prepares
+you for the module quiz. You have three attempts; the questions change between attempts and your
+highest score is kept, so use all three to practice.
+\end{component}
+
+\begin{component}{Class Drills}[10]{7}
+In class we practice with drills in Socrative. Bring a laptop or phone, and finish the week's modules
+before Friday's class.
+\end{component}
+
+\profdev{7}
+
+\subsection{Exams}
+There are no exams in this course, and no proctoring is required.
+
+\coursepolicies
+\universitystatements
+\end{document}

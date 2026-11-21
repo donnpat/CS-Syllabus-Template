@@ -1,0 +1,81 @@
+%% template.tex -- copy to csNNN.tex and fill in. Order of sections follows
+%% what students need first; the shared policies and university statements come last.
+%% OSU Syllabus Minimum Requirements are marked [REQ].
+\documentclass{osusyllabus}          % [accent=hightide] etc. to change the accent color
+
+%% ---------------------------------------------------------------- course facts
+\coursenumber{CS 000}                  % [REQ] course number
+\coursetitle{Course Title}             % [REQ] course name
+\tagline{Key, Phrase \& Here}          % short phrase that captures the course
+\term{Fall 2027}
+\sectionnumber{501}
+\credits{4}                            % [REQ] credits
+\meetings{Tue \& Thu, 10:00--11:50\,am}% [REQ] weekly meeting times
+\location{Tykeson Hall 207}
+\finalexam{}                           % optional; leave empty to hide the row
+\prerequisites{None}                   % [REQ] write None if there are none
+% \officehours{...}                    % overrides instructor.tex; so can \office, \email ...
+\revision{\revisiontoday}
+
+%% ---------------------------------------------------------------- course switches
+\syllabusset{
+  ai = none,                       % [REQ] none | minor | assignment | encouraged | custom
+  % ai may = {brainstorm ideas and check grammar},    % for ai = minor
+  % ai may not = {write code or solve problems},       % for ai = minor
+  ai instructor materials = false, % say that you use AI to help prepare course materials
+  ai instructor feedback = false,  % say that approved AI tools give first-pass feedback/scoring
+  gradescope = false,              % add the Gradescope code-similarity statement
+}
+% \aidetails{Course-specific AI expectations, printed after the AI policy box.}
+
+\begin{document}
+\makesyllabusheader
+
+\section{Course Description}
+\catalogdescription{The catalog description, verbatim from catalog.oregonstate.edu.} % [REQ]
+
+Optional: a paragraph on why the course matters and how it is approached.
+
+\begin{bigquestions}
+Optional: the questions this course answers.
+\end{bigquestions}
+
+\begin{outcomes}                        % [REQ] measurable verbs (Bloom's), not "understand"
+  \item First measurable outcome.
+  \item Second measurable outcome.\lotag{ABET 1}   % optional small annotation
+\end{outcomes}
+
+\section{Course Materials}              % [REQ] mark each resource required or optional
+\begin{materials}
+  \required Author, A. (Year). \emph{Title} (ed.). Publisher. ISBN.
+  \optional A supplemental resource.
+\end{materials}
+
+\section{Grading}                       % [REQ] breakdown and grading scale
+\gradingsummary[\footnotesize\color{sylmuted}Optional note under the table.]
+
+\section{Course Schedule}               % [REQ] weekly schedule
+\begin{schedule}{Q[c] X[l] Q[l]}         % column spec; first row is the header
+  Week & Topics & Due \\
+  1 & First topic & Homework 1 \\
+  2 & Second topic & Lab 1 \\
+  \examrow 6 & Midterm Exam & \\
+\end{schedule}
+
+\section{How the Course Works}
+How class meetings, videos, and readings fit together. Then one component per graded item;
+each adds a row to the Grading at a Glance table automatically.
+
+\begin{component}{Homework}[5]{43}
+Describe the component: what it is, how it is submitted, attempts, rubrics.
+\end{component}
+
+\begin{component}{Exams}[2]{50}
+Describe the exams.
+\end{component}
+
+\profdev{7}
+
+\coursepolicies                         % shared: communication, late work, integrity, AI
+\universitystatements                   % shared: OSU compulsory statement and support
+\end{document}
