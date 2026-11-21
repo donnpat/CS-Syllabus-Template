@@ -83,7 +83,6 @@
 \syl@field{credits}        % 4
 \syl@field{meetings}       % Tue & Thu 9:00--9:50 am
 \syl@field{location}       % Tykeson Hall 207
-\syl@field{finalexam}      % optional: final exam date/time
 \syl@field{instructor}
 \syl@field{pronouns}
 \syl@field{office}
@@ -107,6 +106,8 @@
 \newcommand\theterm{\syl@term}
 \newcommand\thediscussion{\syl@discussion}
 \newcommand\thecoursesite{\href{\syl@siteurl}{\syl@sitename}}
+\newcommand\finalexamschedule[1][final exam schedule]{%
+  \href{https://registrar.oregonstate.edu/exams/final-examination-schedule}{#1}}
 
 %% ------------------------------------------------------------------ switches
 %% \syllabusset{key=value, ...}  -- course-level choices used by policies.tex
@@ -134,7 +135,7 @@
   [{\vspace{-4pt}\color{sylaccent}\titlerule[0.8pt]}]
 \titlespacing*{\section}{0pt}{16pt}{8pt}
 \titleformat{\subsection}{\needspace{3\baselineskip}\sffamily\large\bfseries\color{sylink}}{}{0pt}{}
-\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\titlespacing*{\subsection}{0pt}{10pt}{-2pt}
 \titleformat{\subsubsection}[runin]{\sffamily\bfseries\color{sylink}}{}{0pt}{}[.]
 \titlespacing*{\subsubsection}{0pt}{6pt}{0.6em}
 
@@ -158,13 +159,13 @@
 \newcommand\syl@row[4]{% icon, label, value, field macro that must be non-empty
   \ifx#4\@empty\expandafter\@gobble\else\expandafter\@firstofone\fi
   {\makebox[1.1em][c]{\color{sylaccent}\footnotesize#1}\enspace
-   {\sffamily\small\bfseries #2}\quad & #3\\[1.5pt]}}
+   {\sffamily\small\bfseries #2}\enspace & #3\\[1.5pt]}}
 \newcommand\syl@emails{%
   \href{mailto:\syl@email}{\nolinkurl{\syl@email}}%
   \ifx\syl@altemail\@empty\else\newline\href{mailto:\syl@altemail}{\nolinkurl{\syl@altemail}}\fi}
 \newcommand\syl@infotable[1]{%
   \small\renewcommand\arraystretch{1.05}%
-  \begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}#1\end{tabularx}}
+  \begin{tabular}{@{}ll@{}}#1\end{tabular}}% one line per item: an overlong value gives an overfull warning
 \newcommand\syl@cardhead[1]{{\sffamily\scriptsize\bfseries\color{sylmuted}\MakeUppercase{#1}}\par\vspace{3pt}}
 
 \newcommand\makesyllabusheader{%
@@ -180,7 +181,7 @@
   \fi
   \vspace{-3pt}{\color{sylaccent}\rule{\linewidth}{1.2pt}}\par\vspace{2pt}%
   \begin{tcolorbox}[enhanced,colback=sylpanel,frame hidden,arc=2pt,
-      left=8pt,right=8pt,top=6pt,bottom=4pt,sidebyside,sidebyside gap=18pt,lefthand ratio=0.5,
+      left=6pt,right=4pt,top=6pt,bottom=4pt,sidebyside,sidebyside gap=6pt,lefthand ratio=0.5,
       sidebyside align=top seam,
       segmentation hidden]
     \syl@cardhead{Course}%
@@ -188,7 +189,6 @@
       \syl@row{\faHashtag}{Section}{\syl@sectionnumber\ifx\syl@credits\@empty\else\enspace\textperiodcentered\enspace\syl@credits\ credits\fi}\syl@sectionnumber
       \syl@row{\faCalendar*[regular]}{Meets}{\syl@meetings}\syl@meetings
       \syl@row{\faMapMarker*}{Where}{\syl@location}\syl@location
-      \syl@row{\faClipboardList}{Final exam}{\syl@finalexam}\syl@finalexam
       \syl@row{\faLayerGroup}{Prereqs}{\syl@prerequisites}\syl@prerequisites
       \syl@row{\faLaptop}{Website}{\href{\syl@siteurl}{\syl@sitename}}\syl@sitename
     }%
@@ -327,12 +327,12 @@
   row{1}={bg=sylaccent,fg=white,font=\sffamily\bfseries\small},
   row{even}={bg=sylpanel},rowhead=1}
 \NewTableCommand\examrow{\SetRow{bg=sylaccent!14,font=\bfseries}}
-\NewDocumentEnvironment{schedule}{O{This schedule is an estimate and is subject to change according to the progress of the course.} m +b}{%
+\NewDocumentEnvironment{schedule}{O{} m +b}{% optional [note] prints under the table
   \begin{tcolorbox}[enhanced,colback=white,colframe=sylaccent,boxrule=0.8pt,arc=2pt,
       left=0pt,right=0pt,top=0pt,bottom=0pt,boxsep=0pt,before skip=8pt,after skip=4pt]
     \small\begin{syl@schedtbl}{colspec={#2}}#3\end{syl@schedtbl}%
   \end{tcolorbox}%
-  {\footnotesize\itshape\color{sylmuted}#1\par}}{}
+  \IfBlankF{#1}{{\footnotesize\itshape\color{sylmuted}#1\par}}}{}
 
 %% ------------------------------------------------------------------ shared parts
 %% \coursepolicies       Course Policies section (policies.tex)
