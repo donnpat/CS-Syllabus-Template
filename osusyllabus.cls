@@ -337,8 +337,10 @@
 %% ------------------------------------------------------------------ shared parts
 %% \coursepolicies       Course Policies section (policies.tex)
 %% \universitystatements Student Support & University Policies section (university.tex)
-\newcommand\coursepolicies{\makeatletter\input{policies.tex}\makeatother}
-\newcommand\universitystatements{\makeatletter\input{university.tex}\makeatother}
+\newcommand\coursepolicies{\clearpage\makeatletter\input{policies.tex}\makeatother}
+\newcommand\universitystatements{\clearpage\makeatletter\input{university.tex}\makeatother}
+%% \majorsection{Title}  a \section that starts on a new page (used for the later, longer sections)
+\newcommand\majorsection[1]{\clearpage\section{#1}}
 
 %% AI policy icons, after the CTL AI syllabus statement icons:
 %% none = slashed circle; minor = quarter; assignment = half; encouraged = full; custom = "!".

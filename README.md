@@ -34,7 +34,9 @@ What students need most comes first. University boilerplate comes last.
 4. **Course Materials:** each item badged Required or Optional (`materials`, `\required`, `\optional`).
 5. **Grading:** `\gradingsummary` builds the weights table automatically, with a total and a warning if it isn't 100 %, next to the grading scale.
 6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks.
-7. **How the Course Works:** class structure, then one `component` environment per graded item. Each one also adds its row to the grading table. `\profdev{7}` is the shared Professional Development component.
+Sections 7–9 each start on a new page; 1–6 flow together.
+
+7. **How the Course Works** (`\majorsection`, starts a new page): class structure, then one `component` environment per graded item. Each one also adds its row to the grading table. `\profdev{7}` is the shared Professional Development component.
 8. **Course Policies:** `\coursepolicies` (shared).
 9. **Student Support & University Policies:** `\universitystatements` (shared).
 
