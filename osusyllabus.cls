@@ -302,17 +302,28 @@
   implementation\,\textperiodcentered\,3~communication\,\textperiodcentered\,4~ethics\,\textperiodcentered\,5~teamwork\,\textperiodcentered\,6~CS fundamentals}
 
 %% ------------------------------------------------------------------ materials
-%% \begin{materials} \required ... \optional ... \end{materials}
+%% \begin{materials} \required ... \recommended ... \optional ... \end{materials}
+%% Three tiers, listed in that order. OSU requires each resource to be marked required or
+%% not; "recommended" and "optional" are both not required.
+%% All three badges have the same width (that of the longest word) so the text lines up.
+\newlength\syl@badgew
+\newcommand\syl@badgefont{\sffamily\scriptsize\bfseries}
 \newcommand\syl@badge[2]{% fill style, text
   \tcbox[on line,boxsep=0pt,left=3pt,right=3pt,top=1.5pt,bottom=1pt,arc=1.5pt,boxrule=0.5pt,#1]%
-    {\sffamily\scriptsize\bfseries\MakeUppercase{#2}}}
+    {\makebox[\syl@badgew][c]{\syl@badgefont\MakeUppercase{#2}}}}
 \newcommand\requiredbadge{\syl@badge{colback=sylaccent,colframe=sylaccent,colupper=white}{Required}}
+\newcommand\recommendedbadge{\syl@badge{colback=sylaccent!12,colframe=sylaccent!70,colupper=sylaccentdark}{Recommended}}
 \newcommand\optionalbadge{\syl@badge{colback=white,colframe=sylmuted,colupper=sylmuted}{Optional}}
+\newlength\syl@badgebox
 \newenvironment{materials}{%
-  \begin{list}{}{\setlength\leftmargin{5.4em}\setlength\labelwidth{5em}\setlength\labelsep{0.4em}
+  \settowidth\syl@badgew{\syl@badgefont RECOMMENDED}%
+  \settowidth\syl@badgebox{\requiredbadge}%
+  \begin{list}{}{\setlength\labelwidth{\syl@badgebox}\setlength\labelsep{0.6em}%
+    \setlength\leftmargin{\dimexpr\syl@badgebox+0.6em\relax}%
     \setlength\itemsep{3pt}\setlength\topsep{3pt}\setlength\parsep{2pt}}%
-  \def\required{\item[\requiredbadge\hfill]}%
-  \def\optional{\item[\optionalbadge\hfill]}}
+  \def\required{\item[\requiredbadge]}%
+  \def\recommended{\item[\recommendedbadge]}%
+  \def\optional{\item[\optionalbadge]}}
   {\end{list}}
 
 %% ------------------------------------------------------------------ grading
