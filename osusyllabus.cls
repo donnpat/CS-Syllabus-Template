@@ -225,10 +225,19 @@
   #1%
   \begin{enumerate}[label={\sffamily\bfseries\small\color{sylaccentdark}LO\arabic*},
       leftmargin=2.7em,labelsep=0.6em,itemsep=2pt,topsep=4pt]}
-  {\end{enumerate}\end{syl@outcomesbox}}
+  {\end{enumerate}%
+   \ifsyl@abet\par\nopagebreak\vspace{2pt}{\footnotesize\color{sylmuted}\abetkey\par}\fi
+   \end{syl@outcomesbox}\global\syl@abetfalse}
 
 %% \lotag{ABET 1, 2}  small gray annotation at the end of an outcome
 \newcommand\lotag[1]{\unskip\nobreak\hfill\mbox{\footnotesize\color{sylmuted}(#1)}}
+%% \abet{1, 6}  or  \abet[Level 3]{1, 2}  -- ABET CAC student outcomes an LO supports.
+%% Using it anywhere in an outcomes box adds the \abetkey line at the bottom of the box.
+\newif\ifsyl@abet
+\NewDocumentCommand\abet{o m}{\global\syl@abettrue
+  \lotag{\IfValueT{#1}{#1; }ABET #2}}
+\newcommand\abetkey{ABET student outcomes: 1~analysis\,\textperiodcentered\,2~design \&
+  implementation\,\textperiodcentered\,3~communication\,\textperiodcentered\,4~ethics\,\textperiodcentered\,5~teamwork\,\textperiodcentered\,6~CS fundamentals}
 
 %% ------------------------------------------------------------------ materials
 %% \begin{materials} \required ... \optional ... \end{materials}

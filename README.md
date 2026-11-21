@@ -30,7 +30,7 @@ What students need most comes first. University boilerplate comes last.
 
 1. **Header card:** course, term, meeting time, room, prerequisites, website, instructor, office hours, email, Discord. The course's key phrase (`\tagline`) sits under the title.
 2. **Course Description:** catalog text (`\catalogdescription`), an optional rationale, and optional big questions (`bigquestions`).
-3. **Learning Outcomes:** a gray box with numbered LO1, LO2, … (`outcomes`). `\lotag{...}` adds a small annotation such as ABET mapping.
+3. **Learning Outcomes:** a gray box with numbered LO1, LO2, … (`outcomes`). `\abet{1, 6}` (or `\abet[Level 3]{1, 2}`) tags an outcome with the ABET CAC student outcomes 1–6 it supports and adds a one-line key under the box; `\lotag{...}` adds any other small annotation. The current tags are a **draft** mapping (2026-11-20), to be checked against the School of EECS's official course map.
 4. **Course Materials:** each item badged Required or Optional (`materials`, `\required`, `\optional`).
 5. **Grading:** `\gradingsummary` builds the weights table automatically, with a total and a warning if it isn't 100 %, next to the grading scale.
 6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks.
