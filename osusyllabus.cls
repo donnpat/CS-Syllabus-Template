@@ -58,8 +58,9 @@
 \definecolor{roguewave}   {HTML}{0D5257}
 \definecolor{starcanvas}  {HTML}{003B5C}
 \definecolor{crater}      {HTML}{8E9089}
+\colorlet{beaversoft}{beaver!85!white}         % softened Beaver Orange (#DD5C2E)
 \colorlet{sylaccent}{\syl@accentname}          % headings, rules, badges
-\colorlet{sylaccentdark}{sylaccent!80!black}   % links, small text on white
+\colorlet{sylaccentdark}{sylaccent}           % one orange everywhere (kept as a name for tweaks)
 \colorlet{sylink}{black!85}                    % body text
 \colorlet{sylmuted}{black!55}                  % labels, footers
 \colorlet{sylpanel}{black!4}                   % shaded boxes
