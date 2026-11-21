@@ -426,6 +426,12 @@
       \draw[sylaccent] (0,0) circle (13pt);
       \node[sylaccent,font=\sffamily\bfseries\Large] at (0,0) {!};}{}%
   \end{tikzpicture}}
+%% \begin{graybox}[icon]{Title} ... \end{graybox}  shaded panel matching the AI policy box
+\NewDocumentEnvironment{graybox}{O{} m}{%
+  \begin{tcolorbox}[enhanced,breakable,colback=sylpanel,colframe=sylpanel,arc=2pt,
+      left=10pt,right=10pt,top=6pt,bottom=6pt,before skip=6pt,after skip=10pt]
+  {\sffamily\bfseries\IfBlankF{#1}{\textcolor{sylaccent}{#1}\enspace}#2\par}\vspace{2pt}}
+  {\end{tcolorbox}}
 \newtcolorbox{syl@aibox}[1]{enhanced,colback=sylpanel,colframe=sylpanel,arc=2pt,
   left=8pt,right=10pt,top=6pt,bottom=6pt,sidebyside,lefthand width=36pt,sidebyside gap=10pt,
   sidebyside align=top seam,segmentation hidden,before skip=6pt,after skip=14pt}
