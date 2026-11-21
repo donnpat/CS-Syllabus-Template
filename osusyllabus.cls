@@ -178,7 +178,7 @@
   \ifx\syl@tagline\@empty\else
     \vspace{3pt}{\Large\scshape\color{black!65}\textls[40]{\syl@tagline}\par}%
   \fi
-  \vspace{4pt}{\color{sylaccent}\rule{\linewidth}{1.2pt}}\par\vspace{2pt}%
+  \vspace{-3pt}{\color{sylaccent}\rule{\linewidth}{1.2pt}}\par\vspace{2pt}%
   \begin{tcolorbox}[enhanced,colback=sylpanel,frame hidden,arc=2pt,
       left=8pt,right=8pt,top=6pt,bottom=4pt,sidebyside,sidebyside gap=18pt,lefthand ratio=0.5,
       sidebyside align=top seam,
