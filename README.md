@@ -36,7 +36,7 @@ What students need most comes first. University boilerplate comes last.
 6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks.
 Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materials, grading, schedule) are meant to share one page.
 
-7. **How the Course Works** (`\majorsection`, starts a new page): class structure, then one `component` environment per graded item. Each one also adds its row to the grading table. `\profdev{7}` is the shared Professional Development component.
+7. **Course Structure** (`\majorsection`, starts a new page): class structure, then one `component` environment per graded item. Each one also adds its row to the grading table. `\profdev{7}` is the shared Professional Development component.
 8. **Course Policies:** `\coursepolicies` (shared).
 9. **Student Support & University Policies:** `\universitystatements` (shared).
 

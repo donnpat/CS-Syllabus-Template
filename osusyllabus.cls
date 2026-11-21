@@ -324,9 +324,15 @@
   \global\syl@haverowstrue
   \gappto\syl@rows{#1 & \ifx\relax#2\relax\textcolor{sylmuted}{--}\else#2\fi & #3\,\%\\}%
   \xdef\syl@wsum{\fpeval{\syl@wsum+(#3)}}}
+%% The weight sits in a right-hand column; the description is kept out of that column.
+\newlength\syl@pctcol \setlength\syl@pctcol{4em}
 \NewDocumentEnvironment{component}{m O{} m}{%
   \protected@write\@auxout{}{\string\syl@addrow{\unexpanded{#1}}{\unexpanded{#2}}{#3}}%
-  \subsection[#1]{#1\hfill{\normalsize\color{sylaccentdark}#3\,\%}}}{\par}
+  \subsection[#1]{#1\hfill\makebox[\syl@pctcol][r]{\normalsize\color{sylaccentdark}#3\,\%}}%
+  \begin{list}{}{\setlength\leftmargin{0pt}\setlength\rightmargin{\syl@pctcol}%
+    \setlength\topsep{0pt}\setlength\partopsep{0pt}\setlength\parsep{\parskip}%
+    \setlength\listparindent{0pt}\setlength\itemindent{0pt}}\item\relax}
+  {\end{list}}
 \AtEndDocument{\let\syl@addrow\@gobblethree}% the aux file is read again at the end
 
 %% Standard component every course shares.
