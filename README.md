@@ -37,7 +37,7 @@ What students need most comes first. University boilerplate comes last.
 6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks.
 Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materials, grading, schedule) are meant to share one page.
 
-7. **Course Structure** (`\majorsection`, starts a new page): class structure, then one `component` environment per graded item. Each one also adds its row to the grading table. `\profdev{7}` is the shared Professional Development component.
+7. **Course Structure** (`\majorsection`, starts a new page): class structure, then one `component` environment per graded item. Each one also adds its row to the grading table. `\profdev{7}` is the shared Professional Development component. `\activelearning` prints the shared description of how class meetings work (discussion, demonstration, collaboration).
 8. **Course Policies:** `\coursepolicies` (shared).
 9. **Student Support & University Policies:** `\universitystatements` (shared).
 
@@ -49,7 +49,6 @@ Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materia
   ai may = {...}, ai may not = {...},  % fill-ins for ai = minor
   ai instructor materials = false, % disclose that you use AI to prepare course materials
   ai instructor feedback = false,  % disclose first-pass AI feedback/scoring (OSU-approved tools only)
-  gradescope = false,              % Gradescope code-similarity statement
 }
 \aidetails{Optional course-specific AI expectations.}
 ```

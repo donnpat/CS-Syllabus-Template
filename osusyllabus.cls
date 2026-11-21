@@ -111,14 +111,12 @@
 
 %% ------------------------------------------------------------------ switches
 %% \syllabusset{key=value, ...}  -- course-level choices used by policies.tex
-\newif\ifsyl@gradescope
 \newif\ifsyl@aimaterials
 \newif\ifsyl@aifeedback
 \def\syl@ailevel{none}
 \def\syl@aimay{}\def\syl@aimaynot{}
 \long\def\syl@aidetails{}
 \pgfkeys{/syl/.is family,/syl,
-  gradescope/.is if=syl@gradescope,
   ai/.store in=\syl@ailevel,                 % none | minor | assignment | encouraged | custom
   ai may/.store in=\syl@aimay,               % minor: what AI may be used for
   ai may not/.store in=\syl@aimaynot,        % minor: what AI may not be used for
@@ -349,6 +347,16 @@
     \setlength\listparindent{0pt}\setlength\itemindent{0pt}}\item\relax}
   {\end{list}}
 \AtEndDocument{\let\syl@addrow\@gobblethree}% the aux file is read again at the end
+
+%% \activelearning  the shared description of how class meetings work.
+\newcommand\activelearning{%
+  This course is not based on passive lecture; expect to be present, engaged, and participating.
+  Class meetings combine:
+  \begin{itemize}
+    \item \textbf{Discussion:} we discuss the important concepts for the day.
+    \item \textbf{Demonstration:} I demonstrate the concepts and work for the day.
+    \item \textbf{Collaboration:} you work together to investigate and implement solutions.
+  \end{itemize}}
 
 %% Standard component every course shares.
 \newcommand\profdev[1]{%
