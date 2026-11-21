@@ -150,7 +150,9 @@
 \renewcommand\headrulewidth{0pt}
 \fancyfoot[L]{\sffamily\footnotesize\color{sylmuted}\syl@coursenumber\enspace\textperiodcentered\enspace
   \syl@coursetitle\enspace\textperiodcentered\enspace\syl@term}
-\fancyfoot[R]{\sffamily\footnotesize\color{sylmuted}{\color{black!35}rev.\ \syl@revision}\quad Page \thepage\ of \pageref*{LastPage}}
+\fancyfoot[R]{\sffamily\footnotesize\color{sylmuted}Page \thepage\ of \pageref*{LastPage}}
+%% The revision date is for the instructor's records: a tiny gray line after the last section.
+\newcommand\syl@revline{\par\nopagebreak\vspace{14pt}\hfill{\sffamily\tiny\color{black!30}rev.\ \syl@revision}\par}
 
 \AtBeginDocument{\hypersetup{pdftitle={\syl@coursenumber\space\syl@coursetitle\space Syllabus (\syl@term)},
   pdfauthor={\syl@instructor}}}
@@ -220,8 +222,20 @@
   #1\enspace\mbox{\sffamily\footnotesize\color{sylmuted}(OSU Catalog)}\par}
 
 %% \begin{bigquestions} ... \end{bigquestions}  the questions the course answers
-\newtcolorbox{bigquestions}{enhanced,blanker,borderline west={2pt}{0pt}{sylaccent},
-  left=10pt,top=2pt,bottom=2pt,before skip=6pt,after skip=6pt,fontupper=\itshape\color{black!70}}
+%% \begin{bigquestions} One high-level question. \end{bigquestions}
+%% Centered, one size up, in italics, between two short orange rules on the same line.
+%% A question too long for one line becomes a centered paragraph without the rules.
+\newsavebox\syl@qbox
+\newcommand\syl@qrule{{\color{sylaccent}\rule[0.55ex]{2em}{0.8pt}}}
+\NewDocumentEnvironment{bigquestions}{+b}{%
+  \par\vspace{4pt}%
+  \sbox\syl@qbox{\large\itshape\color{black!72}\ignorespaces#1\unskip}%
+  \ifdim\dimexpr\wd\syl@qbox+6em\relax<\linewidth
+    \noindent\makebox[\linewidth][c]{\syl@qrule\hspace{1em}\usebox\syl@qbox\hspace{1em}\syl@qrule}\par
+  \else
+    {\centering\large\itshape\color{black!72}#1\par}%
+  \fi
+  \vspace{2pt}}{}
 
 %% ------------------------------------------------------------------ outcomes
 %% \begin{outcomes} \item ... \abet{1, 6} ... \end{outcomes}
@@ -385,7 +399,7 @@
 %% \coursepolicies       Course Policies section (policies.tex)
 %% \universitystatements Student Support & University Policies section (university.tex)
 \newcommand\coursepolicies{\clearpage\makeatletter\input{policies.tex}\makeatother}
-\newcommand\universitystatements{\clearpage\makeatletter\input{university.tex}\makeatother}
+\newcommand\universitystatements{\clearpage\makeatletter\input{university.tex}\makeatother\syl@revline}
 %% \majorsection{Title}  a \section that starts on a new page (used for the later, longer sections)
 \newcommand\majorsection[1]{\clearpage\section{#1}}
 
