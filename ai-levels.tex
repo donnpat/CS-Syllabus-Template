@@ -1,0 +1,44 @@
+%% ai-levels.tex -- preview of the five AI policy levels in ai-policy.tex.
+%% Not a syllabus: build it (./build.sh ai-levels) to compare the levels side by side,
+%% then pick one per course with  \syllabusset{ai = ...}.
+\documentclass{osusyllabus}
+\coursenumber{CS 000}
+\coursetitle{AI Policy Levels}
+\tagline{Preview of the five levels in ai-policy.tex}
+\term{Preview}
+\makeatletter
+\newcommand\showlevel[3]{% key, heading, note
+  \clearpage
+  \section{#2}
+  {\sffamily\small\color{sylmuted}Course file: \texttt{\string\syllabusset\{ai = #1\}}. #3\par}
+  \syllabusset{ai=#1}\makeatletter\input{ai-policy.tex}\makeatother}
+\makeatother
+\begin{document}
+{\sffamily\bfseries\fontsize{22}{26}\selectfont\textcolor{sylaccent}{AI Policy Levels}\par}
+\vspace{4pt}{\Large\scshape\color{black!65}\textls[40]{Preview of ai-policy.tex}\par}
+\vspace{6pt}{\color{sylaccent}\rule{\linewidth}{1.2pt}}\par
+Each course chooses one of the five levels from OSU's Center for Teaching and Learning (CTL) AI
+syllabus statement template with \texttt{ai = ...} in its \texttt{\string\syllabusset}. The sentences
+in each box are the CTL template wording; its blanks are filled with CS-specific defaults. A course
+can change the ``minor'' examples with \texttt{ai may = \{...\}} and \texttt{ai may not = \{...\}},
+and add course-specific notes at any level with \texttt{\string\aidetails\{...\}}. The closing
+paragraph (quizzes and exams, misrepresentation, personal data) is shared by every level.
+
+\begin{itemize}
+  \item \texttt{none}: Do Not Use (current default for all six courses)
+  \item \texttt{minor}: Minor Uses Permitted for AI Tools
+  \item \texttt{assignment}: AI Tools Integrated by Assignment
+  \item \texttt{encouraged}: AI Use Encouraged and Fully Permitted
+  \item \texttt{custom}: Specific Expectations and Notes for AI Use
+\end{itemize}
+
+\showlevel{none}{Level 1: Do Not Use}{The default.}
+\showlevel{minor}{Level 2: Minor Uses Permitted}{Examples shown are the defaults;
+  override with \texttt{ai may} / \texttt{ai may not}.}
+\showlevel{assignment}{Level 3: Integrated by Assignment}{Each assignment states what is allowed.}
+\showlevel{encouraged}{Level 4: Encouraged and Fully Permitted}{}
+\aidetails{For example: You may use AI coding assistants such as GitHub Copilot in your editor for
+the programming labs. Written homework and the final project report must be your own writing.}
+\showlevel{custom}{Level 5: Custom}{The expectations come from \texttt{\string\aidetails\{...\}};
+  the text in the box below is an example.}
+\end{document}

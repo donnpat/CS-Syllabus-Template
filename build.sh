@@ -10,7 +10,7 @@ for d in /usr/local/apps/latex/2022/bin/x86_64-linux; do
 done
 mkdir -p build pdf
 names=("$@")
-[ ${#names[@]} -eq 0 ] && names=($(ls cs*.tex template.tex 2>/dev/null | sed 's/\.tex$//'))
+[ ${#names[@]} -eq 0 ] && names=($(ls cs*.tex template.tex ai-levels.tex 2>/dev/null | sed "s/\.tex$//"))
 status=0
 for n in "${names[@]}"; do
   n=${n%.tex}

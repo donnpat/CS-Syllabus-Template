@@ -8,7 +8,8 @@ and prose.
 |---|---|---|
 | `osusyllabus.cls` | Layout: header card, outcome box, grading, schedule, AI icons | Changing the design |
 | `instructor.tex` | Name, office, office hours, email, campus | Your details change |
-| `policies.tex` | Communication, expectations, deadlines & late work, incompletes, integrity, AI policy | A policy changes, for every course |
+| `policies.tex` | Communication, expectations, deadlines & late work, incompletes, integrity | A policy changes, for every course |
+| `ai-policy.tex` | The AI usage policy, five levels (CTL template wording + CS defaults) | Changing AI wording; preview all levels in `pdf/ai-levels.pdf` |
 | `university.tex` | The OSU compulsory statement and the student support statements | OSU updates its wording (check each term) |
 | `cs271.tex` … `cs434.tex` | One file per course | Each term |
 | `template.tex` | Blank starter with every feature, `[REQ]` marks OSU-required items | Starting a new course |
@@ -72,7 +73,7 @@ Sources:
 | Measurable learning outcomes | `outcomes` |
 | Assessment breakdown and grading scale | `component` + `\gradingsummary` |
 | Learning resources marked required/optional | `materials` |
-| AI usage policy | `policies.tex` (CTL wording, icon + description) |
+| AI usage policy | `ai-policy.tex` (CTL wording, icon + description; level set per course) |
 | Compulsory university-wide statement (verbatim) | `university.tex` |
 
 These courses are in person, not WIC, not Core Education, and not Ecampus, so none of the extra
