@@ -3,14 +3,14 @@
 \coursenumber{CS 340}
 \coursetitle{Introduction to Databases}
 \tagline{Modeling, Design, Implementation \& Use}
-\term{Winter 2026}
+\term{Winter 2027}
 \sectionnumber{501}
 \credits{4}
-\meetings{Tue \& Thu, 10:00--11:50\,am}
-\location{Tykeson Hall 207}
+\meetings{Tue \& Thu, 10:00--11:50\,am}   % confirm against the Winter 2027 schedule of classes
+\location{Tykeson Hall 207}                % confirm against the Winter 2027 schedule of classes
 \prerequisites{CS 261/261H}
 \coursesite{Canvas}{https://canvas.oregonstate.edu}  % paste this offering's Canvas course URL
-\revision{2025-12-30}
+\revision{2026-11-23}
 
 \syllabusset{ai = assignment, ai instructor materials = false, ai instructor feedback = false}
 
@@ -22,10 +22,13 @@
 modeling with ER or UML, diagrams, relational schema, SQL queries, relational algebra, user
 interfaces, and administration.}
 
-This course introduces data, data modeling, relational database concepts, and relational database
-management systems. You will write programs that interact with data, gather requirements for
-database schemas, design and implement relational schemas, use relational algebra, and work with SQL
-queries, using the SQLite relational database management system.
+This course takes you from a messy spreadsheet to a working, database-backed web application. You will
+model data with entity-relationship diagrams, map them to relations and normalize them, build them in
+SQLite with every key and rule enforced, and query them in SQL and relational algebra. You will see how
+a database runs a query and when an index helps, change data safely inside transactions, and build a
+Flask web app that keeps out SQL injection. The term ends with a look at what changes when a language
+model writes the SQL, and at NoSQL documents. Across the term, you and a partner design and build your
+own database application, one weekly step at a time, and present it in Week 10.
 
 \begin{bigquestions}
 How do we organize data so that applications can store it, find it, and trust it?
@@ -48,64 +51,72 @@ How do we organize data so that applications can store it, find it, and trust it
 
 \majorsection{Course Materials}
 \begin{materials}
-  \required Elmasri, R., \& Navathe, S. (2015). \emph{Fundamentals of Database Systems} (7th ed.).
-    Pearson. ISBN 978-0133970777.
-  \technology You need a laptop with SQLite (free); bring it to every class.
+  \optional Elmasri, R., \& Navathe, S. (2015). \emph{Fundamentals of Database Systems} (7th ed.).
+    Pearson. ISBN 978-0133970777. Each week's Canvas page lists the matching chapters; the slides,
+    activities and homework stand on their own.
+  \technology Bring a laptop to every class, with DB Browser for SQLite and Python 3 (SQLite comes with
+    it); from Week 8, Flask and pytest (free). Homework and project tasks are submitted and autograded on
+    Gradescope, linked from Canvas.
 \end{materials}
 
 \section{Grading}
 \gradingsummary
 
 \section{Course Schedule}
-\begin{schedule}{Q[c] X[l]}
-  Week & Topics \\
-  1  & Introduction to Database Systems \\
-  2  & Entity-Relationship Model (ER) \\
-  3  & Extended Entity-Relationship Model (EER) \\
-  4  & Basic SQL \\
-  5  & Advanced SQL \\
-  \examrow 6 & Midterm Exam \\
-  7  & Relational Algebra and Calculus \\
-  8  & Mapping ER and EER to Relational Models \\
-  9  & Database-Backed Web Applications \\
-  10 & Relational Algebra and Calculus \\
-  \examrow 11 & Final Exam \\
+\begin{schedule}{Q[c] X[l] Q[l] Q[l] Q[l]}
+  Week & Topics & Homework & Project & Quiz \\
+  1  & Database Fundamentals (no SQL yet)              & Homework 1 & P1 & Quiz 1 \\
+  2  & ER Modeling and Mapping to Relations            & Homework 2 & P2 & Quiz 2 \\
+  3  & Normalization                                   & Homework 3 & P3 & Quiz 3 \\
+  4  & SQL I: Building and Querying                    & Homework 4 & P4 & Quiz 4 \\
+  \examrow 5 & Practice Midterm (Tue), Midterm (Thu)   &            & P5 &        \\
+  6  & Relational Algebra, Query Plans and Indexes     & Homework 5 & P6 & Quiz 6 \\
+  7  & SQL II: Aggregation, Views and Changing Data    & Homework 6 & P7 & Quiz 7 \\
+  8  & Database-Backed Web Apps and SQL Injection      & Homework 7 & P8 & Quiz 8 \\
+  9  & LLMs and SQL, NoSQL; Project Lab                & Homework 8 & P9 & Quiz 9 \\
+  10 & Project Presentations and Peer Review           &            & Final project & \\
+  \examrow 11 & Final Exam and Code Walkthroughs       &            &    &        \\
 \end{schedule}
 
 \majorsection{Course Structure}
-Before the Tuesday of each module, review the PDF
-lecture slides. Class time focuses on the most important topics and on your questions, so we may not
-cover every slide.
+Every class is a short lecture, then an activity. Each week has one homework, one project step and one
+review quiz, all due Sunday at 11:59\,pm. Weeks 1--3 build design skills with no SQL; SQL starts in Week 4.
 
 \activelearning
 
-\begin{component}{Homework}[--]{30}
-Individual programming projects focus on SQL and database development. Expect to spend significant
-time on them; you may be asked to demonstrate your results to me or the TA.
+\begin{component}{Homework}[8]{25}
+Eight individual assignments on one running case, the Juniper Yard food-cart pod, fully autograded on
+Gradescope. Run the visible tests yourself and resubmit as often as you like; more checks, on different
+data, run after the due date.
 \end{component}
 
-\begin{component}{Weekly Quizzes}[10]{20}
-At the end of each week, a timed quiz on Canvas. Quizzes also unlock later Canvas
-modules, so complete each one to keep moving through the course.
+\begin{component}{Project Tasks}[9]{15}
+With a partner, you build your own database application in weekly steps, P1 to P9 (idea, ERD, schema,
+data, queries, indexes, reports, web pages), each autograded against that week's requirements.
 \end{component}
 
-\begin{component}{Reading Quizzes}[10]{10}
-Complete each week's reading as early in the week as possible. Before Tuesday's class, take the short,
-timed Reading Check in Canvas to confirm you completed the reading.
+\begin{component}{Project Final}[1]{15}
+The finished app and README, your team's Week 10 presentation and live demo, and an individual
+five-minute code walkthrough in finals week.
 \end{component}
 
-\begin{component}{Class Exercises}[--]{8}
-At random times during the term we do in-class exercises: collaborative mini-projects or worksheets,
-graded for participation.
+\begin{component}{Review Quizzes}[8]{10}
+A Canvas quiz each teaching week. Retake it as often as you like before the deadline; your highest
+score counts.
+\end{component}
+
+\begin{component}{In-Class Activities}[19]{8}
+Each class's activity, graded for taking part. The Week 5 practice midterm and the two Week 10 peer
+reviews (one randomly assigned team each day) count as activities.
 \end{component}
 
 \begin{component}{Midterm Exam}[1]{10}
-A written exam in week 6.
+In class on Thursday of Week 5, on Weeks 1--4. One letter-size sheet of notes, both sides.
 \end{component}
 
-\begin{component}{Final Exam}[1]{15}
-The final exam is given during finals week, at the time set by the university's
-\finalexamschedule.
+\begin{component}{Final Exam}[1]{10}
+Cumulative, weighted toward Weeks 6--9, at the time set by the university's \finalexamschedule. One
+letter-size sheet of notes, both sides.
 \end{component}
 
 \profdev{7}
