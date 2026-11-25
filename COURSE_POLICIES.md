@@ -43,7 +43,10 @@ From `policies.tex`:
   project steps) is due **Sunday**.
 - **Late work loses 10 % per day, and the penalty stops at 50 %**: late work always earns at least half credit.
   Canvas or Gradescope applies it automatically. Late work is **accepted until the last day of finals week**.
-- **In-class work and exams can't be submitted late.**
+- **Everything submitted on Canvas or Gradescope can be late** under that policy, including drills and other
+  Canvas quizzes (decided 2026-11-25: Patrick is moving toward more flexible policies).
+- **Only two things can't be made up:** in-class activities (graded only for taking part while class meets) and
+  exams (taken at their scheduled time; emergencies get a makeup plan).
 - Emergencies, illness and accommodations: students contact the instructor and a plan is worked out.
 - **Regrade requests within one week** of the grade being posted, by Discord DM, saying which part and why.
 - Incompletes only in emergencies, and only with at least 80 % of the work done.
@@ -62,9 +65,12 @@ is allowed) for CS 331, 340 and 434. Instructor-AI disclosure switches are off b
 
 ## 3. Drill (weekly Canvas quizzes)
 
-Decided 2026-11-23 (global): **unlimited attempts before the due date, highest score kept.**
+Decided 2026-11-23 (global): **unlimited attempts before the due date, highest score kept.** Decided 2026-11-25:
+drill can be submitted late, like all Canvas work.
 
-- Call them **drill** in folders and plans (`drill/`). Student-facing pages may still say "review quiz".
+- Call them **drill** everywhere: in folders and plans (`drill/`) and in what students see (syllabus, Canvas).
+- **Exception, CS 381 only:** CS 381 has both drills (as above) and **assessment quizzes**, also Canvas quizzes but
+  limited to **3 attempts**. Both can be submitted late. Every other course uses drills only.
 - Every attempt draws new versions: build each quiz from **question groups that pick 1 of N variants**
   (CS 340: 10 slots × 4 variants, 20 minutes).
 - Settings: `allowed_attempts = -1`, `scoring_policy = keep_highest`; correct/incorrect feedback after each attempt,
@@ -152,6 +158,7 @@ it). The rules Patrick set:
 
 ## Open questions
 
-- `policies.tex` says in-class work "(in-class exercises, drills)" can't be submitted late. That was written
-  when "drill" meant an in-class exercise; `drill/` now means the weekly Canvas quizzes, due Sunday. Decide
-  whether drill can be submitted late, then fix the wording in `policies.tex` and §2–3 here.
+- CS 340 still calls its drills "Review Quizzes" in the syllabus, on Canvas ("Week N Review Quiz", the "Review
+  Quizzes" grade group) and in the slides; rename them to "Drill" there.
+- CS 381's syllabus calls its in-class Socrative exercises "Class Drills" and gives homework as Canvas quizzes;
+  restructure it into drills + assessment quizzes (3 attempts) + in-class activities.
