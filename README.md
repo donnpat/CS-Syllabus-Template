@@ -71,7 +71,7 @@ Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materia
 \aidetails{Optional course-specific AI expectations.}
 ```
 
-Current AI levels: **minor** (AI as a tutor, never writing submitted work) for CS 271, 325, and 381,
+Current AI levels: **minor** (AI as a tutor, never writing submitted work) for CS 271 and 381,
 where students build core skills; **assignment** (each assignment states what is allowed, with an AI
 log) for CS 331, 340, and 434, upper-division courses where some AI use fits the work.
 
