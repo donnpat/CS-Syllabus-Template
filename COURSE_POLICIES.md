@@ -69,8 +69,11 @@ Decided 2026-11-23 (global): **unlimited attempts before the due date, highest s
 drill can be submitted late, like all Canvas work.
 
 - Call them **drill** everywhere: in folders and plans (`drill/`) and in what students see (syllabus, Canvas).
-- **Exception, CS 381 only:** CS 381 has both drills (as above) and **assessment quizzes**, also Canvas quizzes but
-  limited to **3 attempts**. Both can be submitted late. Every other course uses drills only.
+- **Exception, CS 381 only:** CS 381 has both drills (as above) and **assessment quizzes** (its Module Quizzes),
+  also Canvas quizzes but limited to **3 attempts**. Both can be submitted late. Every other course uses drills
+  only. CS 381's folders: `drill/` (practice quizzes), `quiz/` (assessment quizzes), `activity/` (in class).
+- **In-class work is an activity, never a drill**: folder `activity/`, "In-Class Activities" in the syllabus,
+  graded for taking part, not made up later.
 - Every attempt draws new versions: build each quiz from **question groups that pick 1 of N variants**
   (CS 340: 10 slots × 4 variants, 20 minutes).
 - Settings: `allowed_attempts = -1`, `scoring_policy = keep_highest`; correct/incorrect feedback after each attempt,
@@ -160,5 +163,3 @@ it). The rules Patrick set:
 
 - CS 340 still calls its drills "Review Quizzes" in the syllabus, on Canvas ("Week N Review Quiz", the "Review
   Quizzes" grade group) and in the slides; rename them to "Drill" there.
-- CS 381's syllabus calls its in-class Socrative exercises "Class Drills" and gives homework as Canvas quizzes;
-  restructure it into drills + assessment quizzes (3 attempts) + in-class activities.
