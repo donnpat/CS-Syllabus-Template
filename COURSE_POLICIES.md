@@ -71,7 +71,11 @@ drill can be submitted late, like all Canvas work.
 - Call them **drill** everywhere: in folders and plans (`drill/`) and in what students see (syllabus, Canvas).
 - **Exception, CS 381 only:** CS 381 has both drills (as above) and **assessment quizzes** (its Module Quizzes),
   also Canvas quizzes but limited to **3 attempts**. Both can be submitted late. Every other course uses drills
-  only. CS 381's folders: `drill/` (practice quizzes), `quiz/` (assessment quizzes), `activity/` (in class).
+  only. CS 381's folders: `drill/` (practice quizzes: the old "Homework"), `quiz/` (assessment quizzes: the
+  Module Quizzes, now 3 attempts), `activity/` (in class). The old Socrative "Class Drills" are retired; the new
+  in-class format (worksheets like CS 331, or another interactive activity) isn't chosen yet, and `activity` is the
+  placeholder name until it is.
+- Canvas kit: `pages.quiz()` takes `kind` ("drill", the default, or "quiz") so a page says which one it is.
 - **In-class work is an activity, never a drill**: folder `activity/`, "In-Class Activities" in the syllabus,
   graded for taking part, not made up later.
 - Every attempt draws new versions: build each quiz from **question groups that pick 1 of N variants**
@@ -161,5 +165,5 @@ it). The rules Patrick set:
 
 ## Open questions
 
-- CS 340 still calls its drills "Review Quizzes" in the syllabus, on Canvas ("Week N Review Quiz", the "Review
-  Quizzes" grade group) and in the slides; rename them to "Drill" there.
+None right now.
+
