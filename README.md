@@ -1,5 +1,7 @@
 # CS Syllabus Template
 
+**Policies and conventions shared by all courses** (for anyone building course materials): [COURSE_POLICIES.md](COURSE_POLICIES.md). Student-facing policy text lives in `policies.tex`; keep the two in step.
+
 One LaTeX class for every CS course syllabus taught by Patrick Donnelly at OSU-Cascades. Every
 syllabus gets the same look and the same policies. Each course file holds only that course's facts
 and prose.

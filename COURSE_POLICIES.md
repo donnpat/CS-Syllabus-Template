@@ -1,0 +1,157 @@
+# Course policies and conventions (all of Patrick Donnelly's courses)
+
+The decisions that apply to every course, for anyone (person or agent) building or changing a course or one of its
+parts. Course-specific choices live in each course's `PLAN.md`; when a course plan and this file disagree, ask
+before changing either.
+
+**Student-facing policy has one source:** `policies.tex` (in this folder), printed into every syllabus. Change a
+policy there, never in a course file, then rebuild all syllabi (`./build.sh`). The summaries below must match it;
+if you change `policies.tex`, update this file in the same commit.
+
+Last updated 2026-11-25. Decisions are dated where we know when they were made.
+
+---
+
+## 1. Where things live
+
+All course work is in `claude/courses/` (reorganized 2026-11-24):
+
+| Path | What it is |
+|---|---|
+| `courses/<CSnnn>/` | One folder per course. Its `PLAN.md` (or `HANDOFF.md`) is that course's source of truth |
+| `courses/syllabus/` | This repo (GitHub `donnpat/CS-Syllabus-Template`, private): `osusyllabus.cls`, shared `policies.tex`, `ai-policy.tex`, `university.tex`, `instructor.tex`, `calendar.tex`, one `csNNN.tex` per course |
+| `courses/canvas/` | The Canvas Course Kit (`donnpat/Canvas-Course-Kit`, private): one Canvas look for every course, page builders, `.imscc` packager, Canvas API client |
+| `claude/lab/templates/slides/` | The slide style (`Soundbendor/Soundbendor-Lab-Template`, public): `sty/osu.sty` |
+
+Every course folder uses the same layout (decided 2026-11-24):
+
+| Folder | Holds |
+|---|---|
+| `canvas/` | The course's Canvas content and build scripts. `canvas/exports/` holds old `.imscc` exports (never committed) |
+| `drill/` | **The weekly Canvas quizzes** (see §3). The name is deliberate: with unlimited attempts they are practice |
+| `gradescope/` | The autograder harness and packager, and `gradescope/homework/` |
+| components | The course's own parts, e.g. `lecture/`, `project/`, `activity/`, `exam/`, `worksheet/`, `lab/` |
+
+Exams are a separate private repo per course, kept inside the course folder as `exam/` and listed in the course
+repo's `.gitignore` (CS 331: `donnpat/CS-331-Exams`; CS 340: `donnpat/CS-340-Exams`).
+
+## 2. Deadlines, late work and grades
+
+From `policies.tex`:
+
+- Everything is due at **11:59 pm Pacific** on the date in the Canvas calendar. Weekly work (homework, drill,
+  project steps) is due **Sunday**.
+- **Late work loses 10 % per day, and the penalty stops at 50 %**: late work always earns at least half credit.
+  Canvas or Gradescope applies it automatically. Late work is **accepted until the last day of finals week**.
+- **In-class work and exams can't be submitted late.**
+- Emergencies, illness and accommodations: students contact the instructor and a plan is worked out.
+- **Regrade requests within one week** of the grade being posted, by Discord DM, saying which part and why.
+- Incompletes only in emergencies, and only with at least 80 % of the work done.
+- No "C or better on the final" rule (decided for CS 340, 2026-11-21).
+
+Communication: questions in the course's channel on the campus CS Discord; personal matters by Discord DM.
+Replies within 24 hours on weekdays; grades and feedback back within one week. Office hours by appointment,
+usually Monday or Friday (`instructor.tex`).
+
+Integrity: OSU Code of Student Conduct; "collaborate, but no hands"; code reviews (a student who can't explain
+their work may get no credit); no public repositories of course work; Gradescope code similarity.
+
+**AI use** follows OSU's CTL levels, set per course with `\syllabusset{ai = ...}` (decided 2026-11-21): **minor**
+(AI as a tutor, never writing submitted work) for CS 271, 325 and 381; **assignment** (each assignment says what
+is allowed) for CS 331, 340 and 434. Instructor-AI disclosure switches are off by default.
+
+## 3. Drill (weekly Canvas quizzes)
+
+Decided 2026-11-23 (global): **unlimited attempts before the due date, highest score kept.**
+
+- Call them **drill** in folders and plans (`drill/`). Student-facing pages may still say "review quiz".
+- Every attempt draws new versions: build each quiz from **question groups that pick 1 of N variants**
+  (CS 340: 10 slots × 4 variants, 20 minutes).
+- Settings: `allowed_attempts = -1`, `scoring_policy = keep_highest`; correct/incorrect feedback after each attempt,
+  **answers shown only after the due date**. In QTI exports, `cc_maxattempts = unlimited`.
+- Items are applied (a scenario, a table, a query), not definitions to recall or vendor trivia.
+- Compute every key you can (run the SQL, the algorithm), and check the bank before exporting.
+
+## 4. Homework: fully autograded
+
+Decided 2026-11-21: **every homework is 100 % autograded on Gradescope.**
+
+- No natural-language answers and no hand-graded reflections. Questions about the student's own results go in a
+  `debrief.txt` of multiple-choice or numeric answers, scored after the due date.
+- Visible tests the student can run (`check.py`), plus hidden tests on **different data** after the due date.
+- The student zip never contains answers: hashed expected results only; hidden data and grader-only tools go only
+  in `autograder.zip`.
+- Before shipping, check that **the solution scores 100, the blank starter scores 0** (no vacuous passes), and a
+  simulated Gradescope run (`run_autograder` in a scratch folder) matches.
+- Projects: weekly milestones are machine-checkable artifacts graded for meeting the requirements; quality
+  belongs in the project's final grade.
+
+## 5. Exams
+
+Follow `courses/CS331/exam/docs/EXAM_DESIGN_BEST_PRACTICES.md` (owned by the CS 331 chat: read it, don't edit
+it). The rules Patrick set:
+
+- Five versions per exam (A, B, C, practice, makeup); **no question reused** across any version or exam.
+- Each question starts on its own page; 100 points by part; extra credit shown as "–"; even page count with the
+  name block on the back page; red answer markings in the solutions; a one-page grading key.
+- True/False rows test general knowledge, no trick edge cases, even topic coverage, about half true.
+- No ragged instruction paragraphs; no ties in anything that must be ordered or searched.
+- Generate questions from data and **compute every key** (run it); a `check_all.py` regenerates and verifies.
+- Practice and makeup versions may run a little harder. Record finish times after each administration.
+- CS 340 (2026-11-21): one letter-size note sheet, both sides, on both exams.
+
+## 6. Class meetings, activities and worksheets
+
+- CS 340 (2026-11-21): every class day is a short lecture, then an activity; activities are graded for taking part.
+- Worksheets (CS 331, 2026-11-21): **at most 5 questions per part**, and plan for students taking **1.5× the
+  planned time**.
+- Peer review of presentations (CS 340 Week 10): each student is randomly assigned other teams (never their own),
+  and the review is graded for completeness and specificity, never for what it says.
+
+## 7. Slides
+
+- The Soundbendor beamer style (`sty/osu.sty`), with `blockskip=12pt` for space between blocks.
+- More images: **openly licensed only** (Wikimedia Commons, open textbooks), cited with the hidden-number citation
+  style and listed on an Image Credits slide.
+- Commit the compiled PDFs (`lecture/pdf/`) so decks can be previewed on GitHub.
+- Run every example you show and copy its real output; check the build log for overfull boxes and look at the pages.
+- TeX Live 2022 or newer (the syllabus uses TeX Live 2026 at `donnellp/texlive/current`).
+
+## 8. Canvas
+
+- **One look for every course**, from the Canvas Course Kit (approved 2026-11-20). Weekly module "Week N: Topic"
+  with pages "Week N - Overview", "Week N - Learning Materials", "Week N - Review"; **no module gating**;
+  Gradescope through its Canvas integration.
+- Build pages as `.imscc` packages from code; **import into a sandbox first** (CS 340: "CS 340 Master",
+  Canvas id 2097934). Change a real offering only with Patrick's explicit OK.
+- **Never write to the department's shared courses** ("CS NNN Template", "CS 0 Template", anything `ORG_*`). The
+  Professional Development module is department-shared: restyle only Patrick's own copies.
+- The API token is in `~/.config/canvas/token` (chmod 600). Never print, paste or commit it.
+- Due dates in a package's `<due_at>` are read as **UTC** (a local 23:59 shows as 3:59 pm): convert from Pacific.
+- Media: verify every xkcd (its `info.0.json` and transcript) and TED-Ed link before using it; write real alt text;
+  skip anything crude.
+
+## 9. Data and examples
+
+- Fictional, Central-Oregon flavored scenarios (Bend, OSU-Cascades, the outdoors, music); give each exam version
+  its own new domain.
+- **Round, even counts** in datasets; when a filter drops items, generate more to keep the planned count.
+- Reproducible: fixed seeds, a generator script, and a hidden variant (another seed) for autograding.
+- No real people's data; emails on `example.com`/`example.org`, phones in the 555-01xx range.
+
+## 10. Working rules for agents
+
+- Read this file, then the course's `PLAN.md` (or `HANDOFF.md`), before changing anything.
+- **No heavy compute on the submit node**: builds, LaTeX, WeasyPrint and anything long go through Slurm
+  (`srun`/`sbatch -p soundbendor -A soundbendor`, with job script files, since `sbatch --wrap` is broken).
+- Commit and push only when Patrick asks (some course chats have standing approval for their own repo; say so in
+  the course plan). Course repos are private under `donnpat`; use the GitHub noreply identity.
+- Stay in your lane: a course chat edits its own course folder and its own exam repo; shared repos (this one, the
+  Canvas kit, the slide style) take small, general changes, recorded here or in their README.
+- Student-facing wording: plain, short sentences; say exactly what is due, when, and how it is graded.
+
+## Open questions
+
+- `policies.tex` says in-class work "(in-class exercises, drills)" can't be submitted late. That was written
+  when "drill" meant an in-class exercise; `drill/` now means the weekly Canvas quizzes, due Sunday. Decide
+  whether drill can be submitted late, then fix the wording in `policies.tex` and §2–3 here.
