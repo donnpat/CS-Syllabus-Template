@@ -1,0 +1,2385 @@
+{
+ "cs101": {
+  "code": "CS 101",
+  "title": "COMPUTERS: APPLICATIONS AND IMPLICATIONS",
+  "catalog": "The varieties of computer hardware and software. The effects, positive and negative, of computers on human lives. Ethical implications of information technology. Hands-on experience with a variety of computer applications. Lec/lab.",
+  "credits": "4",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-11-06",
+  "outcomes": [
+   {
+    "text": "Create projects using a variety of computer software applications",
+    "abet": "5, 6"
+   },
+   {
+    "text": "Explain the positive and negative effects of computers on human lives",
+    "abet": "3, 4, 5"
+   },
+   {
+    "text": "Explain the ethical implications of information technologies",
+    "abet": "3, 4, 5"
+   }
+  ]
+ },
+ "cs160": {
+  "code": "CS 160",
+  "title": "Computer Science Orientation",
+  "catalog": "Introduction to the computer science field and profession.  Team problem solving. Introduction to writing computer programs.  Approach to teaching course topics vary across sections.",
+  "credits": "3",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Gain experience writing computer programs, for those who have not been experienced to programming, i.e. at the completion of the course, students will be able to demonstrate an ability to create simple computer programs. (2, 6, h)",
+    "abet": ""
+   },
+   {
+    "text": "Explain what computer science is and what computer scientists do (2, 3, 4, e, h)",
+    "abet": ""
+   },
+   {
+    "text": "Use computers for communication, research, productivity, etc. (2, 3, a, f, i)",
+    "abet": ""
+   },
+   {
+    "text": "Discover/cite sources of current computer science information (3, h)",
+    "abet": ""
+   },
+   {
+    "text": "Produce a course of study leading to a B.S. degree at Oregon State University (4, h)",
+    "abet": ""
+   },
+   {
+    "text": "Solve problems using abstraction and modularization (1, 6, b)",
+    "abet": ""
+   },
+   {
+    "text": "Identify basic computer hardware components and explain their purposes (2, 3, a)",
+    "abet": ""
+   },
+   {
+    "text": "Differentiate among types of software (open-source/proprietary, system/application, etc.) (2, a)",
+    "abet": ""
+   },
+   {
+    "text": "Install/uninstall software systems (1, a, i)",
+    "abet": ""
+   },
+   {
+    "text": "Use some basic tools required for success in subsequent OSU Computer Science coursework (4, 4, a, i)",
+    "abet": ""
+   },
+   {
+    "text": "Work in a team to design a simple software system (3, 5, 6, d)",
+    "abet": ""
+   }
+  ]
+ },
+ "cs161": {
+  "code": "CS 161",
+  "title": "Introduction to Computer Science I",
+  "catalog": "Overview of the fundamental concepts of computer science. Introduction to problem solving, software engineering, and object-oriented programming.  Includes algorithm design and program development.",
+  "credits": "4",
+  "prerequisites": "Unenforced: CS Double Degree students: BA/BS and (MTH 111 or MPT>=24 or MPAL>=061), (MTH 112 or (MPT >=33) or (MPAL >=61))",
+  "source_date": "2025-11-07",
+  "outcomes": [
+   {
+    "text": "Create a computer program to solve a problem using universal design.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Demonstrate the use of software to perform engineering problem solving.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Use critical thinking to identify computational solutions and articulate limitations related to social or structural inequities such as: racial, cultural, gender, socioeconomic and accessibility.",
+    "abet": "2, 3, 4, 5, 6"
+   },
+   {
+    "text": "Describe the separate roles of modeling and analysis in engineering practice.",
+    "abet": "3, 4"
+   },
+   {
+    "text": "Apply new knowledge from external sources in engineering computation.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs165": {
+  "code": "CS 165",
+  "title": "ACCELERATED INTRODUCTION TO COMPUTER SCIENCE",
+  "catalog": "Overview of the fundamental concepts of Computer Science. Introduction to problem solving, algorithm development, data types, and basic data structures. Introduction to analysis of algorithms and principles of software engineering.  System development and computer programming using imperative / object-oriented paradigms.  (Note: Students may take either the CS 161/162 sequence or CS 165, but cannot receive credit for both.)",
+  "credits": "8",
+  "prerequisites": "Unenforced: CS Double Degree students: BA/BS and prior programming coursework or practicing coding., (MTH 112 or MPAL >= 75 )",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Classify moderately complicated algorithms in these complexity classes:  \t\tO(1), O(log n), O(n), O(n log n), and O(n2)",
+    "abet": ""
+   },
+   {
+    "text": "Describe the relationship between the software engineering design principles and software quality",
+    "abet": ""
+   },
+   {
+    "text": "Develop test-data sets and testing plans for programming projects",
+    "abet": ""
+   },
+   {
+    "text": "Produce recursive algorithms, and choose appropriately between iterative and recursive algorithms.",
+    "abet": ""
+   },
+   {
+    "text": "Design and implement programs that require  a.  multiple classes, structures, and control mechanisms b.  hierarchies of classes that use inheritance and polymorphism c.  an understanding of abstraction, modularity, separation of concerns, and exception handling",
+    "abet": ""
+   },
+   {
+    "text": "Construct and use basic linear data structures in programs, and be able to describe instances appropriate for their use.",
+    "abet": ""
+   },
+   {
+    "text": "Translate natural language expressions into appropriate arithmetic, relational, and logic expressions",
+    "abet": ""
+   }
+  ]
+ },
+ "cs175": {
+  "code": "CS 175",
+  "title": "SECURITY AND SOCIAL MOVEMENTS",
+  "catalog": "Equipping students with the theory and practice of communications security, this course explores how social movements can remain effective in the context of mass surveillance and state repression.",
+  "credits": "3",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Explain how difference is socially constructed.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Describe how perceived differences result in discrimination by using historical and contemporary examples, combined with unequal distribution of power across economic, social, and political institutions.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Analyze ways in which the interactions of social categories, such as race, ethnicity, social class, gender, religion, sexual orientation, disability, and age, are related to difference, power, and discrimination in the United States.",
+    "abet": "5"
+   },
+   {
+    "text": "Explain concepts of communication security and basic encryption.",
+    "abet": "3"
+   },
+   {
+    "text": "Effectively use and explain to others secure online communication tools.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Describe and contextualize uses of surveillance to suppress social movements both historically and currently.",
+    "abet": "3, 4"
+   },
+   {
+    "text": "Identify existing and potential uses of secure online communication tools to enhance the effectiveness of social movements.",
+    "abet": "4"
+   }
+  ]
+ },
+ "cs195": {
+  "code": "CS 195",
+  "title": "WEBSITE DESIGN",
+  "catalog": "How to design and publish a static website using an existing publishing platform: Techniques and tools for designing and publishing on the World Wide Web; hypertext and HTML; site and page design; media integration; issues raised by Internet publishing.",
+  "credits": "4",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Demonstrate the development process.",
+    "abet": ""
+   },
+   {
+    "text": "Understand and discuss the language of the Internet and web page authoring.",
+    "abet": ""
+   },
+   {
+    "text": "Envision, design, prototype, produce, and test a web site with consistent and meaningful navigation, accessibility, quick-loading images, and compliant HTML and CSS.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate best practices.",
+    "abet": ""
+   },
+   {
+    "text": "Recognize good navigation and compliant code.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs201": {
+  "code": "CS 201",
+  "title": "COMPUTER PROGRAMMING FOR NON-CS MAJORS",
+  "catalog": "This course covers a variety of fundamental topics in computer programming which will be relevant to anyone who wants to write or work with computer code in their work or studies. The course will teach basic computational thinking and programming skills which will allow students to solve a variety of real world problems. In addition, students will learn more advanced topics such as how some basic algorithms work and can be written in computer code.",
+  "credits": "3",
+  "prerequisites": "This course may not be used to count towards the CS major or minor., MTH111",
+  "source_date": "2025-11-10",
+  "outcomes": [
+   {
+    "text": "Translate a problem statement into an appropriate coding solution containing arithmetic,  relational, and logical expressions.",
+    "abet": ""
+   },
+   {
+    "text": "Develop a program that reads data from a local data file and from the web.",
+    "abet": ""
+   },
+   {
+    "text": "Develop a program that uses dynamic memory allocation.",
+    "abet": ""
+   },
+   {
+    "text": "Develop a program that uses a List data structure.",
+    "abet": ""
+   },
+   {
+    "text": "Develop a program that uses a Dictionary data structure.",
+    "abet": ""
+   },
+   {
+    "text": "Develop a program that uses a 3rd party library.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs225": {
+  "code": "CS 225",
+  "title": "Discrete Structures in Computer Science",
+  "catalog": "Catalog Description: An introduction to the discrete mathematics of computer science, including logic, set and set operations, methods of proof, recursive definitions, combinatorics, and graph theory. (Note: Students may take either the MTH 231/232 sequence or CS 225, but cannot receive credit for both.)",
+  "credits": "4",
+  "prerequisites": "For CS Double Degree students: BA/BS and (MTH111 or MPT >=24 or MPAL >=61) , (MTH 111 or (MPT >=24 or MPAL >=61)), MTH112(Corequisite),",
+  "source_date": "2025-11-10",
+  "outcomes": [
+   {
+    "text": "Construct and interpret propositions expressed using logic expressions.",
+    "abet": ""
+   },
+   {
+    "text": "Produce predicate calculus expressions that describe relationships between objects.",
+    "abet": ""
+   },
+   {
+    "text": "Determine the correctness of and construct non-inductive proofs.",
+    "abet": ""
+   },
+   {
+    "text": "Determine the correctness of and construct inductive proofs.",
+    "abet": ""
+   },
+   {
+    "text": "Define properties of and operations on sets and sequences.",
+    "abet": "3"
+   },
+   {
+    "text": "Construct recursive definitions of functions, sets, and strings.",
+    "abet": ""
+   },
+   {
+    "text": "Apply basic counting arguments on combinatorial objects.",
+    "abet": ""
+   },
+   {
+    "text": "Define and prove properties of graphs.",
+    "abet": "3"
+   },
+   {
+    "text": "Use at least one algorithm for finding the shortest distance between any two points on the graph.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs261": {
+  "code": "CS 261",
+  "title": "Data Structures",
+  "catalog": "Abstract Data Types, Dynamic Arrays, Linked Lists, Trees and Graphs. Binary Search Trees.  Hash Tables. Storage Management. Complexity Analysis of Data Structures.",
+  "credits": "4",
+  "prerequisites": "(MTH 231 or CS 225), (CS 162 or CS 165)",
+  "source_date": "2025-11-10",
+  "outcomes": [
+   {
+    "text": "Describe the properties, interfaces, and behaviors of basic abstract data types, such as collection, bag, indexed collection, sorted collection, stack, and queue",
+    "abet": "3"
+   },
+   {
+    "text": "Analyze the asymptotic time complexity of the algorithm or program code segment with iterative constructs.",
+    "abet": "1"
+   },
+   {
+    "text": "State the asymptotic time complexity of the fundamental operations associated with a variety of data structures, such as vector, linked list, tree, and heap.",
+    "abet": "1"
+   },
+   {
+    "text": "Recall the space utilization of common data structures in terms of the long-term storage needed to maintain the structure, as well as the short-term memory requirements of fundamental operations, such as sorting.",
+    "abet": "2"
+   },
+   {
+    "text": "Design and implement general-purpose, reusable data structures that implement one or more abstractions.",
+    "abet": "1, 6"
+   },
+   {
+    "text": "Compare and contrast the operation of common data structures (such as linear structures, priority queues, tree structures, hash tables, maps, and graphs) in terms of time complexity, space utilization, and the abstract data types they implement.",
+    "abet": ""
+   },
+   {
+    "text": "Apply data structures to efficiently solve a programming, data management, or algorithmic problem.",
+    "abet": "2, 6"
+   }
+  ]
+ },
+ "cs271": {
+  "code": "CS 271",
+  "title": "Computer Architecture and Assembly Language",
+  "catalog": "Introduction to functional organization and operation of digital computers. Coverage of assembly language; addressing, stacks, argument passing, arithmetic operations, decisions, macros, modularization, linkers and debuggers.",
+  "credits": "4",
+  "prerequisites": "(CS 161 or CS 165)",
+  "source_date": "2025-11-10",
+  "outcomes": [
+   {
+    "text": "Identify the major components of computer architecture, and explain their purposes and interactions.",
+    "abet": ""
+   },
+   {
+    "text": "Simulate the internal representation of data, and show how data is stored and accessed in memory.",
+    "abet": "1"
+   },
+   {
+    "text": "Explain the relationships between hardware architecture, its instruction set, and simulate micro-programs.",
+    "abet": "3"
+   },
+   {
+    "text": "Explain the Instruction Execution Cycle.",
+    "abet": "3"
+   },
+   {
+    "text": "Explain the differences and relationships among high-level, assembly, and machine languages.",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Write well-modularized computer programs in an assembly language, implementing decision, repetition, and procedure structures.",
+    "abet": "1, 6"
+   },
+   {
+    "text": "Use a debugger, and explain register contents.",
+    "abet": ""
+   },
+   {
+    "text": "Simulate the system stack as it is used for procedure calls and parameter passing.",
+    "abet": ""
+   },
+   {
+    "text": "Explain how editors, assemblers, linkers, and operating systems enable computer programming.",
+    "abet": "3"
+   },
+   {
+    "text": "Explain various mechanisms for implementing parallelism in hardware/software.",
+    "abet": "3"
+   },
+   {
+    "text": "Create and simplify circuits that produce specified output for given inputs (e.g., adders, multiplexers, etc.).",
+    "abet": "2, 6"
+   }
+  ]
+ },
+ "cs274": {
+  "code": "CS 274",
+  "title": "INTRODUCTION TO SYSTEMS PROGRAMMING",
+  "catalog": "Explores systems-level programming using compiled languages such as C and C++. Explores terminals, shells, C and C++ syntax, pointers, memory models, and more. Learn to design and implement C and C++ programs, navigate language build pipelines, use terminals and shells, solve problems with different memory models, and manage dynamic memory. Gains practical skills for real-world coding challenges.",
+  "credits": "4",
+  "prerequisites": "CS162",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Design and implement robust systems software programs in a compiled language, such as C and C++.",
+    "abet": "6"
+   },
+   {
+    "text": "Navigate and apply the build pipeline of a compiled language implementation.",
+    "abet": ""
+   },
+   {
+    "text": "Interact with a computational environment through a terminal and shell.",
+    "abet": ""
+   },
+   {
+    "text": "Apply different memory models to solve various kinds of computational problems.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Manage dynamic memory in a programming language without a garbage collector, automatic reference counter, or other form of automatic memory management.",
+    "abet": "6"
+   }
+  ]
+ },
+ "cs290": {
+  "code": "CS 290",
+  "title": "Web Development",
+  "catalog": "How to design and implement a multi-tier application using web technologies: Creation of extensive custom client- and server-side code, consistent with achieving a high-quality software architecture.",
+  "credits": "4",
+  "prerequisites": "(CS 162 or CS 165)",
+  "source_date": "2025-11-13",
+  "outcomes": [
+   {
+    "text": "Describe the architectural elements of effective web applications, as well as key threats to relevant architectural quality attributes.",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Demonstrate implementation of extensive custom functionality across multiple tiers",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Evaluate which architectural strategies to apply, and in what manner, to address a given set of quality requirements, with particular emphasis on… 1) Scalability, 2) Usability, 3) Security.",
+    "abet": "1, 2, 5, 6"
+   }
+  ]
+ },
+ "cs312": {
+  "code": "CS 312",
+  "title": "System Administration",
+  "catalog": "Introduction to system administration. Network administration and routing. Security issues. Computer, server, and network hardware.",
+  "credits": "4",
+  "prerequisites": "CS344, CS372",
+  "source_date": "2025-11-13",
+  "outcomes": [
+   {
+    "text": "Build a functioning general-purpose computer from scratch.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate how to plan, install, and troubleshoot a Local Area Network, connecting it to a Wide Area Network.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate how to manage a server for the purposes of providing specific services to a collection of users and devices, including manipulation of user accounts, resource management, and security.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate how to maintain a collection of devices using remote management tools in both centralized locations and across de-centralized organizations.",
+    "abet": ""
+   },
+   {
+    "text": "Describe how to plan major and minor tasks and time so that services are stable and effective, and meet a Service Level Agreement.",
+    "abet": ""
+   },
+   {
+    "text": "Produce written documentation of system problems, solutions, processes, and procedures.",
+    "abet": ""
+   },
+   {
+    "text": "Create programs and demonstrate facility in programs and tools that automate system administration tasks.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate interpersonal and collaborative skills to participate effectively in a team environment.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs321": {
+  "code": "CS 321",
+  "title": "Introduction to Theory of Computation",
+  "catalog": "Survey of models of computation including finite automata, formal grammars, and Turing machines.",
+  "credits": "3",
+  "prerequisites": "CS261, (MTH 231 or CS 225)",
+  "source_date": "2025-11-13",
+  "outcomes": [
+   {
+    "text": "Convert between finite automata, regular grammars, and regular expression representationsof regular languages",
+    "abet": "1"
+   },
+   {
+    "text": "Apply the pumping lemma for regular languages to determine if a language is regular.",
+    "abet": "1"
+   },
+   {
+    "text": "Convert between grammars and push-down automata for context-free languages.",
+    "abet": "1"
+   },
+   {
+    "text": "Determine if a language is regular or context-free.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate that a grammar is ambiguous",
+    "abet": ""
+   },
+   {
+    "text": "Translate a context-free grammar from one form to another",
+    "abet": "1"
+   },
+   {
+    "text": "Produce simple programs for a Turing Machine",
+    "abet": "1, 6"
+   },
+   {
+    "text": "Explain the concept of undecidability",
+    "abet": "3"
+   },
+   {
+    "text": "List examples of undecidable problems",
+    "abet": ""
+   }
+  ]
+ },
+ "cs325": {
+  "code": "CS 325",
+  "title": "Analysis of Algorithms",
+  "catalog": "Recurrence relations, combinatorics, recursive algorithms, proofs of correctness.",
+  "credits": "4",
+  "prerequisites": "CS261, (MTH 231 or CS 225)",
+  "source_date": "2025-11-13",
+  "outcomes": [
+   {
+    "text": "Prove the correctness of algorithms using induction",
+    "abet": "1"
+   },
+   {
+    "text": "Define O, Ω, and θ as complexity classes of functions, in terms of asymptotic bounds of time and space complexity.",
+    "abet": "1"
+   },
+   {
+    "text": "Solve simple recurrence relations",
+    "abet": "1"
+   },
+   {
+    "text": "Implement a recursive algorithm to solve a simple problem",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Implement a divide-and-conquer algorithm to solve a problem of intermediate difficulty",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Implement a polynomial-time heuristic algorithm to solve an NP-hard problem",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Explain how a problem is shown to be NP-complete",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Compute the time complexity of polynomial-time and exponential-time iterative and recursive algorithms",
+    "abet": "1, 2"
+   },
+   {
+    "text": "Design dynamic programming algorithms and analyze their running time",
+    "abet": "2, 6"
+   }
+  ]
+ },
+ "cs331": {
+  "code": "CS 331",
+  "title": "Introduction to Artificial Intelligence",
+  "catalog": "Fundamental concepts in artificial intelligence using the unifying theme of an intelligent agent. Topics include agent architectures, search, games, logic and reasoning, and Bayesian networks.",
+  "credits": "4",
+  "prerequisites": "CS325",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Analyze the dimensions along which agents and environments vary, along with key functions that must be implemented in a general agent.",
+    "abet": "1, 2"
+   },
+   {
+    "text": "Implement agents using search algorithms such as uninformed search, informed search or local search.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Develop strategies for agents in games of perfect and imperfect information.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Represent knowledge of the world using logic and infer new facts from that knowledge.",
+    "abet": "1, 2"
+   },
+   {
+    "text": "Use a Bayesian network to make quantitative (probabilistic) and qualitative inferences.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Implement a Bayesian network that solves a simple version of a problem such as text categorization or object recognition.",
+    "abet": "1, 2, 6"
+   }
+  ]
+ },
+ "cs332": {
+  "code": "CS 332",
+  "title": "INTRO TO APPLIED DATA SCIENCE WITH PROGRAMMING",
+  "catalog": "Explores the data science life cycle using appropriate Python libraries. Topics include current data science areas, data gathering, cleaning, formatting, and types, an introduction to supervised (decision trees) and unsupervised (clustering) learning, exploratory data analysis, data communication, decision science methodologies, storytelling, and narratives in data science.",
+  "credits": "4",
+  "prerequisites": "CS261",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Distinguish and discuss data science and analytics terminologies, the data science lifecycle, ethics in data science, and data types and formats.",
+    "abet": "1, 3, 4"
+   },
+   {
+    "text": "Build and illustrate data gathering, cleaning, preparation, visual exploration, and transformation using Python Programming, visual elements, and discussion.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Distinguish and discuss unsupervised and supervised machine learning methods including similarities and differences, the nature and format of the data required in different cases, and the overall goals (such as prediction vs. discovery).",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Program the unsupervised method of k- means clustering using the Python programming language, including the creation of appropriate visual elements, and discussion and illustration of results.",
+    "abet": "6"
+   },
+   {
+    "text": "Program the supervised method of decision tree modeling using Python programming, appropriate visual elements, discussion and illustration of results, and illustration of prediction accuracies including the use of confusion matrices.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Create a final report that applies and utilizes the data science life cycle, data science communication methods, decision science, and data analysis to offer actionable conclusions.",
+    "abet": "2, 3, 5"
+   }
+  ]
+ },
+ "cs340": {
+  "code": "CS 340",
+  "title": "Introduction to Databases",
+  "catalog": "Design and implementation of relational databases, including data modeling with ER or UML diagrams, relational schema, SQL queries, relational algebra, user interfaces, and administration.",
+  "credits": "4",
+  "prerequisites": "CS290",
+  "source_date": "2025-12-17",
+  "outcomes": [
+   {
+    "text": "Compare and contrast relational databases and flat files using examples.",
+    "abet": ""
+   },
+   {
+    "text": "Document a moderately complex data set using modeling notations, (e.g. narrative, ER, UML or schema diagram), and create a relational database from those models.",
+    "abet": ""
+   },
+   {
+    "text": "Identify examples of data anomalies and apply the normalization process to a schema, (e.g. adherence to 1NF, 2NF and 3NF), as well as describing the tradeoffs between higher normal forms (e.g. 3NF) and query performance.",
+    "abet": "1"
+   },
+   {
+    "text": "Create multiple indices in a relational database and explain when and why such indices are appropriate.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Formulate SQL statements for data manipulation.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Formulate simple queries in relational algebra by using projection, selection, product, and join operations.",
+    "abet": "1, 2"
+   },
+   {
+    "text": "Design and implement a Web-based UI for one or more entities using a scripting language (e.g., PHP) and an open-source database development system (e.g., MySQL).",
+    "abet": "1, 2, 6"
+   }
+  ]
+ },
+ "cs344": {
+  "code": "CS 344",
+  "title": "Operating Systems I",
+  "catalog": "Introduction to operating systems using UNIX as the case study. System calls and utilities, fundamentals of processes and interprocess communication.",
+  "credits": "4",
+  "prerequisites": "CS261, experience programming in the C language, (CS 271 or ECE 271)",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Justify the need for a multi-programmed OS and explain the general structure of such systems.",
+    "abet": "3"
+   },
+   {
+    "text": "Select system calls for appropriate uses.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Compare and contrast the process and thread abstractions and select an appropriate abstraction.",
+    "abet": "6"
+   },
+   {
+    "text": "Assess and solve possible issues related to concurrent execution.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Explain the file abstraction and system level I/O.",
+    "abet": "3"
+   },
+   {
+    "text": "Compare and choose mechanisms for inter-process communication.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Write software by applying appropriate system programming principles and techniques.",
+    "abet": "1, 2, 6"
+   }
+  ]
+ },
+ "cs352": {
+  "code": "CS 352",
+  "title": "Introduction to Usability Engineering",
+  "catalog": "Basic principles of usability engineering methods for the design and evaluation of software systems. Includes the study of human-machine interactions, user interface characteristics and design strategies, software evaluation methods, and related guidelines and standards.",
+  "credits": "4",
+  "prerequisites": "CS 151 or CS 161 or CS 165 or CS 295",
+  "source_date": "2025-11-17",
+  "outcomes": [
+   {
+    "text": "Describe the human centered design process and usability engineering process and their roles in system design and development.",
+    "abet": "1, 3, 5"
+   },
+   {
+    "text": "Discuss usability design guidelines, their foundations, assumptions, advantages, and weaknesses.",
+    "abet": "1, 3, 5"
+   },
+   {
+    "text": "Describe basics of human subjects research.",
+    "abet": "3, 4"
+   },
+   {
+    "text": "Complete a basic human subjects research certification form.",
+    "abet": "4"
+   },
+   {
+    "text": "Design a user interface based on analysis of human needs and prepare a prototype system.",
+    "abet": "1, 6"
+   },
+   {
+    "text": "Assess user interfaces using different usability engineering techniques.",
+    "abet": "1, 5"
+   },
+   {
+    "text": "Make an oral presentation that justifies design decisions.",
+    "abet": "3"
+   }
+  ]
+ },
+ "cs361": {
+  "code": "CS 361",
+  "title": "Software Engineering I",
+  "catalog": "Introduction to the \"front end\" of the software engineering lifecycle; requirements analysis and specification; design techniques; project management.",
+  "credits": "4",
+  "prerequisites": "CS261",
+  "source_date": "2026-01-06",
+  "outcomes": [
+   {
+    "text": "Synthesize requirements for a realistic software system and write requirements specification documentation",
+    "abet": "2, 3, 5"
+   },
+   {
+    "text": "Select the most appropriate software process model to use in a particular situation",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Model system requirements using one or more semi-formal notations such as UML, dataflow diagrams, entity-relationship diagrams, or state diagrams",
+    "abet": "1"
+   },
+   {
+    "text": "Design software systems at an architectural level and at lower levels and express these designs in design specification documentation.",
+    "abet": "2, 3, 6"
+   },
+   {
+    "text": "Validate designs and adjust the specification or design as necessary",
+    "abet": "2"
+   },
+   {
+    "text": "Engage with team members to collaboratively solve problems, effectively utilizing oral and/or written communication skills.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Describe several methods of developing a schedule for a programming project.",
+    "abet": "5"
+   }
+  ]
+ },
+ "cs362": {
+  "code": "CS 362",
+  "title": "Software Engineering II",
+  "catalog": "Introduction to the back end of the software engineering lifecycle implementation; verification and validation; debugging; maintenance.",
+  "credits": "4",
+  "prerequisites": "CS261, CS 361 is recommended but not required, \tExperience with object-oriented programming and data structures",
+  "source_date": "2025-11-17",
+  "outcomes": [
+   {
+    "text": "Apply Version Control Software such as Git.",
+    "abet": "1, 2"
+   },
+   {
+    "text": "Describe costs and benefits for using automated testing during software development.",
+    "abet": "3"
+   },
+   {
+    "text": "Describe the different types of code coverage and how they apply to software quality.",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Apply testing techniques, including black-box and white-box testing, regression testing, and automated testing suites.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Participate effectively in a software inspection/code review.",
+    "abet": "2, 3"
+   },
+   {
+    "text": "Participate effectively in a team environment.",
+    "abet": "3, 5"
+   }
+  ]
+ },
+ "cs370": {
+  "code": "CS 370",
+  "title": "Introduction to Security",
+  "catalog": "Introductory course on computer security with the objective to introduce concepts and principles of computer systems security. Notions of security, basic cryptographic primitives and their application, basics of authentication and access control, basics of key-management, basics of malware and software security.",
+  "credits": "4",
+  "prerequisites": "CS344(Corequisite),",
+  "source_date": "2025-11-17",
+  "outcomes": [
+   {
+    "text": "Explain the need for cyber security, key notions of security, and well established security principles and security mechanisms/controls.",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Apply security controls including cryptographic primitives to secure systems while adhering to applicable security principles.",
+    "abet": "1, 2"
+   },
+   {
+    "text": "Critically evaluate system designs and security controls in place to identify security weaknesses by utilizing adversarial mindset.",
+    "abet": "1, 2"
+   },
+   {
+    "text": "Assess security requirements of systems and select security controls that are appropriate.",
+    "abet": "2, 5"
+   },
+   {
+    "text": "Describe common security properties and requirements, common security issues in systems and their implications.",
+    "abet": "5"
+   }
+  ]
+ },
+ "cs372": {
+  "code": "CS 372",
+  "title": "Introduction to Computer Networks",
+  "catalog": "Computer network principles, fundamental networking concepts, packet- switching and circuit-switching, TCP/IP protocol layers, reliable data transfer, congestion control, flow control, packet forwarding and routing, MAC addressing, multiple access techniques. (Cross-listed as ECE 372)",
+  "credits": "4",
+  "prerequisites": "CS261, (CS271 or ECE271), Unenforced: C programming and Unix familiarity.",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Describe the essential principles of a transport layer protocol (reliable data transfer, flow control, congestion control)  (1, 3, a, e, i)",
+    "abet": ""
+   },
+   {
+    "text": "Use networking tools to observe and analyze behaviors of networking protocols (2, b, e, i, j, k)",
+    "abet": ""
+   },
+   {
+    "text": "Describe network security issues and some of the methods that address them (1, 3, a, e, j)",
+    "abet": ""
+   },
+   {
+    "text": "Explain the concept of packet-switching, and identify and analyze the different types of packet delay in packet-switched networks (3, a, e, i)",
+    "abet": ""
+   },
+   {
+    "text": "Use IP addressing and apply routing algorithms to find shortest paths for network-layer packet delivery (1, a, e, i, j)",
+    "abet": ""
+   },
+   {
+    "text": "Describe and compare data link layer services and multiple access techniques  (1, 3, a, b, c, e, i, j)",
+    "abet": ""
+   }
+  ]
+ },
+ "cs373": {
+  "code": "CS 373",
+  "title": "Defense Against the Dark",
+  "catalog": "Introduction to the current state of the art in anti-malware, computer forensics, and networking, messaging, and web security. Broad introduction to the field of computer security.",
+  "credits": "4",
+  "prerequisites": "CS344, CS340, CS372",
+  "source_date": "2026-01-06",
+  "outcomes": [
+   {
+    "text": "Design and implement enterprise cybersecurity architectures, including proactive and reactive countermeasures.",
+    "abet": "2, 5"
+   },
+   {
+    "text": "Detect adversarial behavior to assess security events and determine appropriate investigation and escalation path.",
+    "abet": ""
+   },
+   {
+    "text": "Implement security tools to identify malicious activities and either block, or alert on the same.",
+    "abet": "6"
+   },
+   {
+    "text": "Identify appropriate recommendations to mitigate future network compromises.",
+    "abet": "5"
+   },
+   {
+    "text": "Analyze common attacks and threat vectors and mitigate risk to the network.",
+    "abet": "5"
+   },
+   {
+    "text": "Evaluate an existing infrastructure against cybersecurity best practices.",
+    "abet": "2, 5"
+   }
+  ]
+ },
+ "cs374": {
+  "code": "CS 374",
+  "title": "Operating Systems I",
+  "catalog": "Introduction to operating systems using UNIX as the case study. Emphasizes system calls and utilities, fundamentals of processes, and interprocess communication.",
+  "credits": "4",
+  "prerequisites": "CS261, CS 271 OR ECE 271",
+  "source_date": "2025-12-15",
+  "outcomes": [
+   {
+    "text": "Justify the need for a multi-programmed OS and explain the general structure of such systems.",
+    "abet": "3"
+   },
+   {
+    "text": "Select system calls for appropriate uses.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Compare and contrast the process and thread abstractions and select an appropriate abstraction.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Assess and solve possible issues related to concurrent execution.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Explain the file abstraction and system level I/O.",
+    "abet": "3"
+   },
+   {
+    "text": "Compare and choose mechanisms for inter-process communication.",
+    "abet": "6"
+   },
+   {
+    "text": "Write software by applying appropriate system programming principles and techniques.",
+    "abet": "2, 6"
+   }
+  ]
+ },
+ "cs381": {
+  "code": "CS 381",
+  "title": "Programming Language Fundamentals",
+  "catalog": "An introduction to the concepts found in a variety of programming languages. Programming languages as tools for problem solving. A brief introduction to languages from a number of different paradigms.",
+  "credits": "4",
+  "prerequisites": "CS261, (MTH 231 or CS 225)",
+  "source_date": "2025-11-18",
+  "outcomes": [
+   {
+    "text": "Produce an abstract syntax for a language given its concrete syntax.",
+    "abet": "1"
+   },
+   {
+    "text": "Create functional programs using algebraic data types and recursive functions.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Produce and explain the type and result of an expression in the context of functional programming.",
+    "abet": "1, 6"
+   },
+   {
+    "text": "Create a denotational semantics for a language given its abstract syntax and an informal specification of its behavior.",
+    "abet": "1"
+   },
+   {
+    "text": "Produce and explain the behavior of a program under static vs. dynamic typing, and discuss the benefits and drawbacks of each approach.",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Produce and explain a program's output under different parameter passing schemes, such as call-by-value vs. call-by-name vs. call-by-need.",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Produce and explain a program's output under static vs. dynamic scoping of names.",
+    "abet": "1, 3"
+   },
+   {
+    "text": "Create logic programs and express queries using predicates.",
+    "abet": "2, 6"
+   }
+  ]
+ },
+ "cs391": {
+  "code": "CS 391",
+  "title": "Social & Ethical Issues in Computing",
+  "catalog": "In-depth exploration of the social, psychological, political, and ethical issues surrounding the computer industry and the evolving information society. (Baccalaureate Core Course)",
+  "credits": "3",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-11-18",
+  "outcomes": [
+   {
+    "text": "Analyze the role of science and technology in shaping diverse fields of computer science over time.",
+    "abet": "4, 5"
+   },
+   {
+    "text": "Apply legal and ethical principles to explain the roles and responsibilities of a computer professional.",
+    "abet": "4, 5"
+   }
+  ]
+ },
+ "cs420": {
+  "code": "CS 420",
+  "title": "Graph Theory with Applications to Computer Science",
+  "catalog": "Directed and undirected graphs; paths, circuits, trees, coloring, planar graphs, partitioning; computer representation of graphs and graph algorithms; applications in software complexity metrics, program testing, and compiling.",
+  "credits": "3",
+  "prerequisites": "CS325",
+  "source_date": "2025-11-19",
+  "outcomes": [
+   {
+    "text": "Explain basic concepts in graph theory, including directed/undirected graphs, connectivity of graphs, trees, directed acyclic graphs, matchings, Eulerian and Hamiltonian graphs.",
+    "abet": "3"
+   },
+   {
+    "text": "Develop algorithms for basic problems in graph theory, including shortest paths, minimum spanning tree, strongly connected components, maximum matching, traveling salesman problem.",
+    "abet": "6"
+   },
+   {
+    "text": "Model real world problems with graphs, for example: computing the fastest paths in a road network, or exploring the state space that a computer program or a game like chess.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Design algorithms for problems that are similar to the problems presented in class.",
+    "abet": "2, 6"
+   }
+  ]
+ },
+ "cs424": {
+  "code": "CS 424",
+  "title": "Cybersecurity Practicum I",
+  "catalog": "Applies cybersecurity theories and principles in practice through clinical rotations at a security operations center serving a consortium of regional clients. Interactively examines and analyzes network, client, and sensor data to aid in the detection and remediation of cyber attacks. Applies incident management and response frameworks to create improved outcomes for security operations center clients. Explores technical, programmatic, and architectural solutions to common security operations problems. Recognizes professional responsibilities and makes informed judgments in cybersecurity practice based on legal and ethical principles.",
+  "credits": "5",
+  "prerequisites": "CS370, CS 372 OR ECE 372",
+  "source_date": "2025-09-08",
+  "outcomes": [
+   {
+    "text": "Design a Security Operation Center that aligns with organizational needs based on typical roles and organizational structures of Security Operation Centers.",
+    "abet": "2, 3, 4, 5"
+   },
+   {
+    "text": "Depict the process of security incident response as described in standard frameworks and develop appropriate processes to conduct incident response based upon those frameworks.",
+    "abet": "4, 5"
+   },
+   {
+    "text": "Evaluate adversary tactics to assess security events and determine appropriate investigation and escalation paths.",
+    "abet": "4, 5"
+   },
+   {
+    "text": "Apply ethical practices in incident response, and articulate concerns to protect the privacy of individuals.",
+    "abet": "3, 4, 5"
+   },
+   {
+    "text": "Create procedures, including scenario-specific playbooks, to guide Security Operation Center Activities.",
+    "abet": "3, 4, 5"
+   },
+   {
+    "text": "Assemble, categorize, and evaluate data in search of anomalous behavior and malicious activities on IT networks.",
+    "abet": "1"
+   },
+   {
+    "text": "Work as part of a team and with external parties to investigate and contain active security events and incidents.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Create incident/data breach reports and professionally present findings that include recommendations to mitigate future compromises.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Appraise the effectiveness of Security Operation Centers by establishing measures of success and the collection of key performance indicators.",
+    "abet": "5"
+   },
+   {
+    "text": "(Graduate Students) Interactively examine and evaluate current trends of research in Security Operations.",
+    "abet": "5"
+   }
+  ]
+ },
+ "cs425": {
+  "code": "CS 425",
+  "title": "CS425 -",
+  "catalog": "",
+  "credits": "0",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-11-05",
+  "outcomes": []
+ },
+ "cs426": {
+  "code": "CS 426",
+  "title": "CYBERSECURITY PRACTICUM III",
+  "catalog": "Applies cybersecurity theories and principles in practice through clinical rotations at a security operations center serving a consortium of regional clients. Interactively assesses client security maturity and risk and advises clients on prevention, defense, and response strategies. Applies network and end-client analysis to develop improved outcomes for security operations center clients through the application of threat-hunting principles and techniques. Recognizes professional responsibilities and makes informed judgments in cybersecurity practice based on legal and ethical principles.",
+  "credits": "4",
+  "prerequisites": "CS425, ENGR102",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Identify vulnerabilities in systems by conducting vulnerability scans.",
+    "abet": ""
+   },
+   {
+    "text": "Create a vulnerability management plan for an organization.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Conduct network and other scans to identify systems vulnerable to attack.",
+    "abet": ""
+   },
+   {
+    "text": "Advocate for ethical practices in assessment and threat hunting and identify concerns to and protect the privacy of the individuals whose information you collect.",
+    "abet": "4, 5"
+   },
+   {
+    "text": "Utilize open source and other online intelligence gathering tools and techniques to identify vulnerabilities and threats within an organization’s network.",
+    "abet": "4"
+   },
+   {
+    "text": "Define threat hunting and articulate the value of threat hunting to an organization.",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate threat hunting frameworks and adopt the most suitable one(s) for an organization.",
+    "abet": ""
+   },
+   {
+    "text": "Assess the quality of collected data during threat hunting to help eliminate false positives.",
+    "abet": ""
+   },
+   {
+    "text": "Create and conduct a “hunt mission” capable of finding previously unknown advanced persistent threats in an organization’s network.",
+    "abet": ""
+   },
+   {
+    "text": "Leverage endpoint and network data for threat hunting.",
+    "abet": ""
+   },
+   {
+    "text": "Measure the maturity and effectiveness of threat hunting programs.",
+    "abet": "5"
+   },
+   {
+    "text": "Evaluate current trends in research in Security Operations.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs427": {
+  "code": "CS 427",
+  "title": "Cryptography",
+  "catalog": "Introduction to the theory and practice of modern cryptography. Fundamental primitives including pseudorandom generators, block ciphers, hash functions. Symmetric-key cryptography for privacy and authenticity. Public-key cryptography based on number-theoretic problems.",
+  "credits": "4",
+  "prerequisites": "CS 261 or MTH 355",
+  "source_date": "2025-11-20",
+  "outcomes": [
+   {
+    "text": "Explain provable security concepts.",
+    "abet": "3"
+   },
+   {
+    "text": "Assess the security of cryptographic constructions by giving a security proof or attack.",
+    "abet": ""
+   },
+   {
+    "text": "Choose appropriate cryptographic primitives for different applications, and justify their choice.",
+    "abet": ""
+   },
+   {
+    "text": "Identify inappropriate uses of cryptography and suggest appropriate alternatives",
+    "abet": ""
+   }
+  ]
+ },
+ "cs428": {
+  "code": "CS 428",
+  "title": "CYBERSECURITY CAPSTONE PROJECT",
+  "catalog": "Utilize foundational knowledge of cybersecurity to complete a cybersecurity operations project. Develops skills for project development, including project planning, requirements analysis, design, coding, testing, configuration management, quality assurance, documentation, and delivery.",
+  "credits": "3",
+  "prerequisites": "WR 327 OR 227",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Demonstrate good communication skills in the form of weekly reports and project talks, posters, and elevator talks",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Participate effectively in a team environment",
+    "abet": "5"
+   },
+   {
+    "text": "Evaluate the professional, legal, and/or social implication of cybersecurity product development",
+    "abet": "4, 5"
+   },
+   {
+    "text": "Design, plan, organize, synthesize, and complete a cybersecurity operations project",
+    "abet": "5"
+   },
+   {
+    "text": "Evaluate and explain the importance of cybersecurity projects to people from other disciplines and to the public",
+    "abet": "3, 5"
+   }
+  ]
+ },
+ "cs432": {
+  "code": "CS 432",
+  "title": "INTRODUCTION TO APPLIED MACHINE LEARNING",
+  "catalog": "Explores and applies machine learning models and methods including unsupervised learning and supervised learning. Focuses on gathering, cleaning, and preparing data for various analyses. Distinguishes between unsupervised methods including clustering, and dimensionality reduction and supervised modeling methods including Decision Trees, Random Forest, Naive Bayes, Support Vector Machines, and Regression). Covers Training and Testing, Confusion Matrices, x-fold cross validation, visualization options, decision science, ethical considerations, and data communication. Uses Python, Sklearn, and related Python packages/libraries.",
+  "credits": "4",
+  "prerequisites": "CS332",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Utilize Python programming to prepare, clean, and format data for various supervised and unsupervised models and methods, including training and testing data and the retention of appropriate data types and formats.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Distinguish and discuss unsupervised and supervised machine learning methods including similarities and differences, the nature and format of the data required in different cases, and the overall goals (such as prediction vs. discovery).",
+    "abet": "3"
+   },
+   {
+    "text": "Implement unsupervised methods using Python programming and using appropriate libraries, including clustering and dimensionality reduction methods, creation of appropriate visual elements, and discussion and illustration of results.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Implement supervised methods using Python programming and using appropriate libraries, including decision tree modeling, random forest, naïve Bayesian models, support vector machines, linear regression, and logistic regression with appropriate visual elements, discussion and illustration of results, and illustration of prediction accuracies through the use of confusion matrices.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Create reports that apply and utilize the data science life cycle, data science communication methods, decision science, and appropriate data analyses and visualizations to offer actionable conclusions.",
+    "abet": "3, 5"
+   }
+  ]
+ },
+ "cs434": {
+  "code": "CS 434",
+  "title": "Machine Learning & Data Mining",
+  "catalog": "Introduction to machine learning and data mining algorithms (supervised learning, unsupervised learning, and reinforcement learning) tools that are widely employed in industrial and research settings.",
+  "credits": "4",
+  "prerequisites": "CS325",
+  "source_date": "2025-11-20",
+  "outcomes": [
+   {
+    "text": "Apply supervised learning algorithms to prediction problems and evaluate the results.",
+    "abet": "2"
+   },
+   {
+    "text": "Analyze data using unsupervised learning programs and evaluate the performance.",
+    "abet": ""
+   },
+   {
+    "text": "Implement and test reinforcement learning for control and optimization problems.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Formulate given learning problems appropriately as instances of supervised, unsupervised, or reinforcement learning problem.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs440": {
+  "code": "CS 440",
+  "title": "Database Management Systems",
+  "catalog": "Relational database design, normalization, file structures, disk storage, query processing and optimization, team development of database applications.",
+  "credits": "4",
+  "prerequisites": "CS261, CS 275 or CS 340",
+  "source_date": "2025-11-20",
+  "outcomes": [
+   {
+    "text": "Collect, analyze, and decompose database management system requirements.",
+    "abet": ""
+   },
+   {
+    "text": "Create a data model diagram for a complex, realistic database system",
+    "abet": ""
+   },
+   {
+    "text": "Create views and stored procedures for a complex, realistic database system",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Optimize a relational database design by dependency analysis and normalization",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Explain disk usage, basic and indexed file structures, and hashing for data storage",
+    "abet": "3"
+   },
+   {
+    "text": "Choose appropriate methods for designing indexes and access paths",
+    "abet": "2"
+   },
+   {
+    "text": "Choose appropriate methods for query processing and optimization",
+    "abet": "2"
+   },
+   {
+    "text": "Design, implement, and test database applications of realistic complexity",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Demonstrate collaborative skills to participate effectively in team development of a realistic database application.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs444": {
+  "code": "CS 444",
+  "title": "Operating Systems II",
+  "catalog": "Principles of computer operating systems: concurrent processes, memory management, job scheduling, multiprocessing, file systems, performance evaluation, and networking.",
+  "credits": "4",
+  "prerequisites": "(CS 271 or ECE 375), CS 344",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Explain why synchronization is necessary for a concurrent processes scenario, and design synchronization solutions (1, 3, a, j)",
+    "abet": ""
+   },
+   {
+    "text": "Analyze program data access patterns that may affect the performance of a virtual memory system  (1, a)",
+    "abet": ""
+   },
+   {
+    "text": "Design, implement, and test operating system related functions within a large and complex open source code base  (2, 6, a, b, c, i, j, k)",
+    "abet": ""
+   },
+   {
+    "text": "Select appropriately among processes, user threads, or kernel threads to solve a concurrent problem  (1, b)",
+    "abet": ""
+   },
+   {
+    "text": "Apply appropriate algorithms to avoid deadlock for given concurrent processes  (2, 6, a, b, c, i, j)",
+    "abet": ""
+   },
+   {
+    "text": "Explain the strengths and weaknesses of several CPU scheduling algorithms with respect to wait time, turnaround time, throughput, and context-switching implementation challenges  (1, 3, a)",
+    "abet": ""
+   },
+   {
+    "text": "Explain various mechanism for protection of memory, the operating system, and system/user files  (1, 3, a)",
+    "abet": ""
+   },
+   {
+    "text": "Map virtual addresses to physical addresses  (1, a)",
+    "abet": ""
+   },
+   {
+    "text": "Explain various disk block allocation / free-space management strategies      (1, 3, a)",
+    "abet": ""
+   },
+   {
+    "text": "Compute access times for various disk scheduling algorithms  (2, a)",
+    "abet": ""
+   },
+   {
+    "text": "Participate effectively in a team environment  (5, d, f)",
+    "abet": ""
+   },
+   {
+    "text": "For CS544 students (or aggressive undergrads): Synthesize and apply concurrency concepts to implement solutions to classical concurrency problems",
+    "abet": "1"
+   }
+  ]
+ },
+ "cs446": {
+  "code": "CS 446",
+  "title": "Networks in Computational Biology",
+  "catalog": "An introduction to biological networks and computational methods for their analysis, inference, and functional modeling. Various network centralities, topological measures, clustering algorithms, and probabilistic annotation models are introduced in the context of protein interaction, gene regulatory, and metabolic networks. The course also surveys bioinformatics methods for data-driven inference of network structure.",
+  "credits": "3",
+  "prerequisites": "Recommended but not required:  CS325 or equivalent, CS261",
+  "source_date": "2025-11-20",
+  "outcomes": [
+   {
+    "text": "Identify different types of biological networks and their encodings as graphs.",
+    "abet": ""
+   },
+   {
+    "text": "Describe the limitations and performance characteristics for standard algorithms that are used for analyzing biological networks and for data-driven inference of biological network structure.",
+    "abet": "3"
+   },
+   {
+    "text": "Describe, in writing and orally, the goal, methods and results of a computational investigation of a biological network.",
+    "abet": "3"
+   },
+   {
+    "text": "Implement a computational workflow for inferring the structure of a biological network or analyzing a defined biological network.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs450": {
+  "code": "CS 450",
+  "title": "Introduction to Computer Graphics",
+  "catalog": "Principles of computer operating systems: concurrent processes, memory management, job scheduling, multiprocessing, file systems, performance evaluation, and networking.",
+  "credits": "4",
+  "prerequisites": "CS261",
+  "source_date": "2025-11-21",
+  "outcomes": [
+   {
+    "text": "Explain the different coordinate systems used in computer graphics",
+    "abet": "3"
+   },
+   {
+    "text": "Describe the names and functions of the elements of the graphics pipeline, as well as the input and output of each stage",
+    "abet": ""
+   },
+   {
+    "text": "Create a dynamic 3D scene using OpenGL",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Dynamically alter the viewing of a 3D scene using OpenGL.",
+    "abet": "6"
+   },
+   {
+    "text": "Explain the elements of a computer graphics framebuffer.",
+    "abet": "3"
+   },
+   {
+    "text": "Use OpenGL functions to create and apply single and compound transformations.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Use OpenGL to perform light-source shading.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Use OpenGL to perform texture mapping.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Explain the ways Vertex Buffer Objects can improve your display performance.",
+    "abet": "3"
+   },
+   {
+    "text": "Create and use an OpenGL vertex and fragment shader.",
+    "abet": "2"
+   },
+   {
+    "text": "Explain how the GLM computer graphics math library is used to create and apply transformations.",
+    "abet": "3"
+   },
+   {
+    "text": "For 550 students: Compare and contrast the different coordinate systems used in computer graphics.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs453": {
+  "code": "CS 453",
+  "title": "Scientific Visualization",
+  "catalog": "Applies 3D computer graphics methods to visually understand scientific and engineering data. Methods include hyperbolic projections; mapping scalar values to color spaces; data visualization using range sliders; scalar visualization (point clouds, cutting planes, contour plots, isosurfaces); vector visualization (arrow clouds, particle advection, streamlines); terrain visualization; Delauney triangulation; and volume visualization.",
+  "credits": "4",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-11-21",
+  "outcomes": [
+   {
+    "text": "Demonstrated a proficiency with interactive OpenGL programming, including a user interface.",
+    "abet": "2"
+   },
+   {
+    "text": "Articulate how data is characterized in terms of spatial and data dimension.",
+    "abet": "3"
+   },
+   {
+    "text": "Demonstrate how to geometrize scalar data using a variety of approaches such as range sliders, point clouds, colored cutting planes, contoured cutting planes, and isosurfaces.",
+    "abet": "2"
+   },
+   {
+    "text": "Demonstrate how to geometrize vector data using a variety of approaches such as vector clouds, streamlines, multi-streamlines, ribbon traces, and blob traces.",
+    "abet": "2"
+   },
+   {
+    "text": "Articulate what makes each method appropriate or not appropriate for what one is trying to accomplish.",
+    "abet": "3"
+   },
+   {
+    "text": "Demonstrate how to perform interactive terrain visualization.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate how to perform volume visualization.",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate ethical situations in the use of visualization.",
+    "abet": ""
+   },
+   {
+    "text": "Articulate the theory and practice of resampling scattered data.",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate the effectiveness of existing visualizations.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs457": {
+  "code": "CS 457",
+  "title": "Computer Graphics Shader",
+  "catalog": "Theoretical and practical treatment of computer graphics shaders, including both RenderMan and GPU shaders. Programming in both RenderMan and OpenGL shading languages.",
+  "credits": "4",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-11-24",
+  "outcomes": [
+   {
+    "text": "Explain the difference between Model Coordinates, World Coordinates, Eye Coordinates, Clip Coordinates, Normalized Device Coordinates, and Screen Coordinates.",
+    "abet": "3"
+   },
+   {
+    "text": "Explain the ModelView and Projection matrices, and what operations belong in each, and why.",
+    "abet": "3"
+   },
+   {
+    "text": "Describe where surface, displacement, vertex, fragment, geometry, tessellation, and compute shaders fit into the graphics pipeline.",
+    "abet": "3"
+   },
+   {
+    "text": "Explain the difference between uniform, varying, and attribute variables.",
+    "abet": "3"
+   },
+   {
+    "text": "Demonstrate the application of octave noise to shader effects.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate how shaders can be used to simulate various optics effects.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate the difference between bump-mapping and displacement-mapping.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate how to use cube mapping to achieve a good approximation to reflection and refraction. Explain what is different about reflection and refraction done this way and real reflection and refraction.",
+    "abet": "2"
+   },
+   {
+    "text": "Apply shaders to visualization problems.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Demonstrate how to use textures in shaders.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate the use of a smooth step to avoid the aliasing effects of sharp transitions.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs458": {
+  "code": "CS 458",
+  "title": "Introduction to Information Visualization",
+  "catalog": "Tools and techniques for designing, developing, and deploying interactive visualizations of abstract data sources. Discusses techniques based on principles from design, cognitive science, and perceptual psychology. Topics include 1D, 2D, 3D, multivariate representations, time-series, graphs and trees, text and documents, and interaction techniques",
+  "credits": "4",
+  "prerequisites": "CS361",
+  "source_date": "2025-11-24",
+  "outcomes": [
+   {
+    "text": "Describe design principles that are effective for graphs and trees.",
+    "abet": "3"
+   },
+   {
+    "text": "Describe design principles that are effective for multivariate data.",
+    "abet": "3"
+   },
+   {
+    "text": "Compare techniques to avoid overlapping.",
+    "abet": ""
+   },
+   {
+    "text": "Compare techniques to extract hierarchy.",
+    "abet": ""
+   },
+   {
+    "text": "For CS 558 students: Analyze design principles for hierarchical or multiview visualization.",
+    "abet": ""
+   },
+   {
+    "text": "For CS 558 students: Document analysis in a report.",
+    "abet": "3, 5"
+   }
+  ]
+ },
+ "cs461": {
+  "code": "CS 461",
+  "title": "Senior Software Engineering Project I",
+  "catalog": "Utilize software engineering methodology in a team environment to develop a real-world application. Teams will be responsible for all phases of software development, including project planning, requirements analysis, design, coding, testing, configuration management, quality assurance, documentation, and delivery. Three-term sequence required. This course fulfills the WIC requirement for computer science majors. (Writing Intensive Courses).",
+  "credits": "3",
+  "prerequisites": "CS361",
+  "source_date": "2025-11-24",
+  "outcomes": [
+   {
+    "text": "Apply all aspects of the software engineering process, including project planning, requirements documents, software design, coding, testing, walk-throughs, documentation, and delivery.",
+    "abet": "1, 2, 5, 6"
+   },
+   {
+    "text": "Demonstrate good communication skills in the form of weekly reports and project talks, posters, and elevator talks.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Participate effectively in a team environment.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Analyze and organize their own career preparation.",
+    "abet": "5"
+   },
+   {
+    "text": "Evaluate the professional, legal, and/or social implications of software product development.",
+    "abet": "4, 5"
+   },
+   {
+    "text": "Design, plan, organize, synthesize and complete a significant software project in three academic quarters.",
+    "abet": "1, 2, 4, 5, 6"
+   },
+   {
+    "text": "Evaluate the contributions and importance of software projects to the broad user community.",
+    "abet": "4, 5"
+   },
+   {
+    "text": "Explain the importance of software projects to people from other disciplines and the general public.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "WIC: Develop and articulate content knowledge and critical thinking in the discipline through frequent practice of informal and formal writing.",
+    "abet": "3"
+   },
+   {
+    "text": "WIC: Demonstrate knowledge/understanding of audience expectations, genres, and conventions appropriate to communicating in the discipline.",
+    "abet": "3"
+   },
+   {
+    "text": "WIC: Demonstrate the ability to compose a document of at least 2000 words through multiple aspects of writing, including brainstorming, drafting, using sources appropriately, and revising comprehensively after receiving feedback on a draft.",
+    "abet": "3, 5"
+   }
+  ]
+ },
+ "cs462": {
+  "code": "CS 462",
+  "title": "Senior Software Engineering Project II",
+  "catalog": "Utilize software engineering methodology in a team environment to develop a real-world application. Teams will be responsible for all phases of software development, including project planning, requirements analysis, design, coding, testing, configuration management, quality assurance, documentation, and delivery. Three-term sequence required. (Writing Intensive Courses)",
+  "credits": "3",
+  "prerequisites": "CS461, CS362",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Design, plan, organize, synthesize and complete a significant software project in three academic quarters (1, 2, 6, a, b, c, e, k)",
+    "abet": ""
+   },
+   {
+    "text": "Apply all aspects of the software engineering process, including project planning, requirements documents, software design, coding, testing, walk-throughs, documentation, and delivery (1, 2, 5, 6, a, b, c, i, j, k)",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate good communication skills in the form of weekly reports and project talks, posters, and elevator talks (3, 5, f)",
+    "abet": ""
+   },
+   {
+    "text": "Participate effectively in a team environment (5, d)",
+    "abet": ""
+   },
+   {
+    "text": "Analyze and organize their own career preparation (5, e, g, h)",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate the professional, legal, and/or social implications of software product development (4, 5, e, h)",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate the contributions and importance of software projects to the broad user community (4, 5, g)",
+    "abet": ""
+   },
+   {
+    "text": "Explain the importance of software projects to people from other disciplines and the general public (3, 5, f)",
+    "abet": ""
+   },
+   {
+    "text": "WIC: Demonstrate knowledge/understanding of audience expectations, genres, and conventions appropriate to communicating in the discipline.",
+    "abet": "3"
+   },
+   {
+    "text": "WIC: Develop and articulate content knowledge and critical thinking in the discipline through frequent practice of informal and formal writing.",
+    "abet": "3"
+   },
+   {
+    "text": "WIC: Demonstrate the ability to compose a document of at least 2000 words through multiple aspects of writing, including brainstorming, drafting, using sources appropriately, and revising comprehensively after receiving feedback on a draft.",
+    "abet": "3, 5"
+   }
+  ]
+ },
+ "cs463": {
+  "code": "CS 463",
+  "title": "Senior Software Engineering Project III",
+  "catalog": "Utilize software engineering methodology in a team environment to develop a real-world application. Teams will be responsible for all phases of software development, including project planning, requirements analysis, design, coding, testing, configuration management, quality assurance, documentation, and delivery. Three-term sequence required.",
+  "credits": "2",
+  "prerequisites": "CS462",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Design, plan, organize, synthesize and complete a significant software project in three academic quarters  (1, 2, 6, a, b, c, k)",
+    "abet": ""
+   },
+   {
+    "text": "Apply all aspects of the software engineering process, including project planning, requirements documents, software design, coding, testing, walk-throughs, documentation, and delivery  (1, 2, 5, 6, a, b, i, k)",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate good communication skills in the form of weekly reports and project talks, posters, and elevator talks (3, 5, f)",
+    "abet": ""
+   },
+   {
+    "text": "Participate effectively in a team environment  (5, d)",
+    "abet": ""
+   },
+   {
+    "text": "Analyze and organize their own career preparation (5, e, g, h)",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate the professional, legal, and/or social implications of software product development (4, 5, e, h)",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate the contributions and importance of software projects to the broad user community (4, 5, g)",
+    "abet": ""
+   },
+   {
+    "text": "Explain the importance of software projects to people from other disciplines and the general public (3, 5, f)",
+    "abet": ""
+   }
+  ]
+ },
+ "cs464": {
+  "code": "CS 464",
+  "title": "OPEN SOURCE SOFTWARE",
+  "catalog": "Provides a theoretical foundation of the history, key concepts, technologies, and practices associated with modern Free and Open Source Software (FOSS) projects. Provides opportunity to explore and make contributions to FOSS projects with some mentoring and guidance.",
+  "credits": "4",
+  "prerequisites": "CS 361 OR CS 362",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Compare the differences between Proprietary Software and Open Source Software",
+    "abet": ""
+   },
+   {
+    "text": "Describe the historical evolution of the Open Source movement, society’s adoption of Open Source software, and the wider technical and societal impact this has had",
+    "abet": "3"
+   },
+   {
+    "text": "Explain what tools an Open Source Project needs to support distributed development work, and how projects are organized",
+    "abet": "3"
+   },
+   {
+    "text": "Analyze the different Open Source licensing models and their affordances",
+    "abet": ""
+   },
+   {
+    "text": "Choose, join, and make a technical contribution to an existing Open Source project",
+    "abet": "2, 5"
+   }
+  ]
+ },
+ "cs466": {
+  "code": "CS 466",
+  "title": "SOFTWARE START-UP I",
+  "catalog": "Emphasizes real-world, hands-on learning in a high-tech web/mobile-based company environment. Covers research in the development of product ideas, hypotheses, and business models to create customer experiments. Conducts prototyping and statistical analysis to develop, optimize, and evaluate solutions. Includes rapid iteration/refactoring based on customer input, web analytics, and user engagement metrics.",
+  "credits": "4",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Analyze a computing need in the market and identify requirements and solutions through research and customer feedback.",
+    "abet": ""
+   },
+   {
+    "text": "Design, prototype and evaluate a computing-based solution to meet a given set of requirements.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Communicate effectively in a variety of professional contexts through teamwork, pitching an idea, and pitching a project.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Demonstrate collaborative skills to engage with others and function effectively as a member or leader of a team.",
+    "abet": "3, 5"
+   },
+   {
+    "text": "Identify strategies, funding and marketing techniques to monetize and sustain a software business.",
+    "abet": "5"
+   }
+  ]
+ },
+ "cs467": {
+  "code": "CS 467",
+  "title": "ONLINE CAPSTONE PROJECT",
+  "catalog": "Real-world team-based experience with the software engineering design and delivery cycle, including requirements analysis and specification, design techniques, and requirements and final project written documentation.",
+  "credits": "4",
+  "prerequisites": "CS361, CS362, CS374",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Outline the technical requirements of a project relevant to software engineering design.",
+    "abet": ""
+   },
+   {
+    "text": "Design a project plan that includes specifications, design techniques, and requirement analysis.",
+    "abet": "1, 2, 5"
+   },
+   {
+    "text": "Create a technical summary of the project progress in media and written documentations.",
+    "abet": "5"
+   },
+   {
+    "text": "Appraise a software engineering design project by authoring a full report.",
+    "abet": "2, 5"
+   },
+   {
+    "text": "Demonstrate the final product of the software engineering design.",
+    "abet": "2, 6"
+   }
+  ]
+ },
+ "cs468": {
+  "code": "CS 468",
+  "title": "INCLUSIVE DESIGN (HCI)",
+  "catalog": "Inclusive design is designing software that works for a wide variety of differently abled customers. Teaches the skills needed to design inclusively without having to have a separate design for each differently abled customer.",
+  "credits": "4",
+  "prerequisites": "CS352",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Describe inclusive design.",
+    "abet": "2, 3"
+   },
+   {
+    "text": "Identify problems with a design's inclusiveness.",
+    "abet": "2"
+   },
+   {
+    "text": "Distinguish the various stages of the persona lifecycle.",
+    "abet": ""
+   },
+   {
+    "text": "Apply each phase of the persona lifecycle to the creation of your own persona.",
+    "abet": ""
+   },
+   {
+    "text": "Use personas to design an inclusive user interface.",
+    "abet": ""
+   },
+   {
+    "text": "Compare and contrast different inclusiveness evaluation methods.",
+    "abet": ""
+   },
+   {
+    "text": "Analyze a designEvaluate the inclusiveness of a design using an inclusiveness evaluation method.'s inclusiveness.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs469": {
+  "code": "CS 469",
+  "title": "STRUCTURED PROJECT",
+  "catalog": "Facilitates the completion of a working software product chosen and designed by the student. Introduces students to planning, reporting progress, and presenting results of software development work carried out as a structured project.",
+  "credits": "2",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Apply design, programming, and testing skills to real-world projects.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Evaluate and select tools and other resources when implementing projects.",
+    "abet": ""
+   },
+   {
+    "text": "Communicate project accomplishments to technical and non-technical audiences.",
+    "abet": "3, 5"
+   }
+  ]
+ },
+ "cs472": {
+  "code": "CS 472",
+  "title": "Computer Architecture",
+  "catalog": "Computer architecture using processors, memories, and I/O devices as building blocks. Issues involved in the design of instruction set architecture, processor, pipelining and memory organization. Designphilosophies and trade-offs involved in Reduced Instruction Set Computer (RISC) architectures. (Cross-listed as ECE 472, CS 572, ECE 572)",
+  "credits": "4",
+  "prerequisites": "ECE375",
+  "source_date": "2025-11-24",
+  "outcomes": [
+   {
+    "text": "Use various metrics to calculate the performance of a computer system.",
+    "abet": "2"
+   },
+   {
+    "text": "Identify the addressing mode of instructions.",
+    "abet": "1"
+   },
+   {
+    "text": "Determine which hardware blocks and control lines are used for specific instructions.",
+    "abet": ""
+   },
+   {
+    "text": "Analyze clock periods, performance, and instruction throughput of single-cycle, multi-cycle, and pipelined implementations of a simple instruction set.",
+    "abet": "1"
+   },
+   {
+    "text": "Detect pipeline hazards and identify possible solutions to those hazards.",
+    "abet": "1"
+   },
+   {
+    "text": "Show how cache design parameters affect cache hit rate.",
+    "abet": "1"
+   },
+   {
+    "text": "Map a virtual address into a physical address.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate how parallel programming and multi-core architectures can benefit/degrade system performance, depending on software applications.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "For ECE/CS 572: Explore processor performance-cost trade-offs.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs473": {
+  "code": "CS 473",
+  "title": "INTRODUCTION TO DIGITAL FORENSICS",
+  "catalog": "Introduces concepts related to digital forensics, its role and importance, and tools and techniques for collecting and curating digital evidence. Discusses the role of evidence in the justice system and related legal aspects pertaining to digital forensics. Introduces tools and techniques for digital forensics.",
+  "credits": "4",
+  "prerequisites": "BA 479 or BIS 471 or ((CS 344 or CS 374) and CS 370)",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Compare relevant legal structure and laws, including evidentiary rules and criminal investigation techniques",
+    "abet": ""
+   },
+   {
+    "text": "Outline the collection and analysis of forensics evidence on an enterprise network",
+    "abet": ""
+   },
+   {
+    "text": "Use legally-sound evidence gathering and curating techniques for computer and network forensics",
+    "abet": ""
+   },
+   {
+    "text": "Apply tools and techniques to acquire, curate and authenticate forensics evidence from computers and networks",
+    "abet": "5"
+   },
+   {
+    "text": "Analyze forensics evidence and demonstrate a complete investigation of a real-world platform/system containing evidence of a cybercrime/incident",
+    "abet": "5"
+   },
+   {
+    "text": "Synthesize knowledge based on current research in the digital forensics field, and present on your findings.",
+    "abet": "3"
+   }
+  ]
+ },
+ "cs474": {
+  "code": "CS 474",
+  "title": "OPERATING SYSTEMS II",
+  "catalog": "Examines principles of computer operating systems: concurrent processes, memory management, job scheduling, multiprocessing, file systems, performance evaluation, and networking.",
+  "credits": "4",
+  "prerequisites": "CS 344 OR CS 374, CS 271 OR ECE 375 OR ECE 370",
+  "source_date": "2025-12-15",
+  "outcomes": [
+   {
+    "text": "Evaluate the performance of various process scheduling strategies by calculating and interpreting statistical indicators such as CPU utilization, waiting time, turnaround time, and throughput.",
+    "abet": "2"
+   },
+   {
+    "text": "Analyze the factors that influence the performance of a virtual memory system, particularly in mapping virtual to physical addresses.",
+    "abet": ""
+   },
+   {
+    "text": "Design and implement solutions to concurrency problems using threads, synchronization mechanisms, and strategies for deadlock prevention or avoidance.",
+    "abet": "1, 2, 6"
+   },
+   {
+    "text": "Evaluate the performance of various disk block allocation and free-space management strategies by calculating and interpreting memory access times.",
+    "abet": ""
+   },
+   {
+    "text": "Apply and justify security mechanisms to protect memory, operating systems, and system/user files.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Apply virtual memory concepts to implement mechanisms that tie address spaces to various hardware resources",
+    "abet": "6"
+   }
+  ]
+ },
+ "cs475": {
+  "code": "CS 475",
+  "title": "INTRODUCTION TO PARALLEL PROGRAMMING",
+  "catalog": "Theoretical and practical survey of parallel programming, including a discussion of parallel architectures, parallel programming paradigms, and parallel algorithms. Programming one or more parallel computers in a higher-level parallel language.",
+  "credits": "4",
+  "prerequisites": "CS261",
+  "source_date": "2025-12-16",
+  "outcomes": [
+   {
+    "text": "Explain the clockspeed limitations of computing using physics and Moore's Law.",
+    "abet": "3"
+   },
+   {
+    "text": "Explain the limitations of parallel computing using Amdahl's Law",
+    "abet": "3"
+   },
+   {
+    "text": "Demonstrate \"parallel thinking\" in program design.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate the ability to program parallel algorithms in multicore, SIMD, and GPU.",
+    "abet": "2"
+   },
+   {
+    "text": "Characterize what types of problems are best able to be parallelized.",
+    "abet": ""
+   },
+   {
+    "text": "Characterize how cache issues affect parallel performance.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate the proper use of synchronization to avoid race conditions and deadlock.",
+    "abet": ""
+   },
+   {
+    "text": "Characterize the benefits of using a CPU versus using a GPU for parallel programming.",
+    "abet": ""
+   },
+   {
+    "text": "Characterize the benefits of using a GPU versus using a CPU for parallel programming.",
+    "abet": ""
+   },
+   {
+    "text": "Review a parallel-programming-related research paper and write an analysis paper of it.",
+    "abet": "3"
+   }
+  ]
+ },
+ "cs480": {
+  "code": "CS 480",
+  "title": "Translators",
+  "catalog": "An introduction to compilers; attribute grammars, syntax-directed translation, lex, yacc, LR(1) parsers, symbol tables, semantic analysis, and peep-hole\noptimization.",
+  "credits": "4",
+  "prerequisites": "CS344, (CS 321 or CS 321H)",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Generate working target language for simple programming constructs (2, 6, a, b, i, j)",
+    "abet": ""
+   },
+   {
+    "text": "Describe characteristics common to a wide variety of translators (1, 3, a)",
+    "abet": ""
+   },
+   {
+    "text": "Explain the phases of a compiler (1, 3, b)",
+    "abet": ""
+   },
+   {
+    "text": "Explain the difference between the compile time and run time representation of a program, and the structures appropriate to each (1, 3, a, b, j)",
+    "abet": ""
+   },
+   {
+    "text": "Use regular expressions and context free languages to define a language syntax (1, a, b, c, i, j)",
+    "abet": ""
+   },
+   {
+    "text": "Perform manipulations on a grammar for a simple context-free language (for example, removal of recursion, factoring, making a grammar LL(1)) (1, a, b, c, i, j)",
+    "abet": ""
+   },
+   {
+    "text": "Implement a lexical analyzer to recognize tokens defined by regular expressions (2, 6, a, b, i, j)",
+    "abet": ""
+   },
+   {
+    "text": "Implement a parser, using either top-down or bottom-up techniques (2, 6, a, b, i, j)",
+    "abet": ""
+   }
+  ]
+ },
+ "cs491": {
+  "code": "CS 491",
+  "title": "Computer Science Skills for Simulation and Game Programming",
+  "catalog": "Game and simulation development is very much a data and math-intensive activity. A certain number of actions must be produced, and producing them by hand is hard. This is a middleware CS course that fills in many of the missing pieces for those wanting to enter the simulation and game development worlds in a software tool-building capacity.",
+  "credits": "4",
+  "prerequisites": "CS261, MTH252, CS 225 or MTH 231",
+  "source_date": "2025-11-25",
+  "outcomes": [
+   {
+    "text": "Manipulate geometry using vectors and transformation.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate the motion of Forward Kinematic systems.",
+    "abet": ""
+   },
+   {
+    "text": "Explain the solution for the motion of Inverse Kinematic systems.",
+    "abet": "3"
+   },
+   {
+    "text": "Demonstrate constant-acceleration physics with bouncing.",
+    "abet": ""
+   },
+   {
+    "text": "Explain how Functional Animation can be used for collision avoidance.",
+    "abet": "3"
+   },
+   {
+    "text": "Demonstrate a keyframed animation.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate a 3D particle system.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate physical systems modeled as a mesh of springs.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs492": {
+  "code": "CS 492",
+  "title": "Mobile Software Development",
+  "catalog": "Introduction to concepts and techniques for developing mobile applications. Students will become familiar with modern mobile structure, implementation, development tools, and workflow.",
+  "credits": "4",
+  "prerequisites": "CS344",
+  "source_date": "2025-11-25",
+  "outcomes": [
+   {
+    "text": "Design and create applications on one or more modern mobile platforms",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Use mobile development tools, such as device emulators, for developing and testing applications.",
+    "abet": ""
+   },
+   {
+    "text": "Apply appropriate design principles to create an effective mobile application interface.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Employ elements of responsive design to create mobile applications that work on different screen sizes.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Use other apps on a mobile device to perform operations such as mapping and content sharing.",
+    "abet": ""
+   },
+   {
+    "text": "Employ different kinds of on-device data storage, such as preferences, on-device databases, and file-based storage.",
+    "abet": ""
+   },
+   {
+    "text": "Evaluate mobile application performance and apply appropriate optimization techniques to allow the application to scale.",
+    "abet": "2"
+   },
+   {
+    "text": "Use analytics tools to understand in-app user behavior.",
+    "abet": ""
+   }
+  ]
+ },
+ "cs493": {
+  "code": "CS 493",
+  "title": "Cloud Application Development",
+  "catalog": "Covers developing RESTful cloud services, an approach based on representational state transfer technology, an architectural style and approach to communications used in modern cloud services development.",
+  "credits": "4",
+  "prerequisites": "CS290, CS340, CS372",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Design and implement an effective RESTful API, using appropriate HTTP verbs (GET, POST, DELETE, etc.) to access specific API resources.",
+    "abet": "2, 6"
+   },
+   {
+    "text": "Evaluate various approaches to representing data in API requests and responses and to alerting users of errors.",
+    "abet": ""
+   },
+   {
+    "text": "Use modern tools and techniques for storing API data.",
+    "abet": ""
+   },
+   {
+    "text": "Use modern techniques to replicate and synchronize data to ensure data safety and consistency.",
+    "abet": ""
+   },
+   {
+    "text": "Employ secure mechanisms for authenticating users and authorizing the use of specific portions of an API.",
+    "abet": ""
+   },
+   {
+    "text": "Use modern tools and techniques to queue and process API requests.",
+    "abet": ""
+   },
+   {
+    "text": "Select an available open-source search index to meet an API’s information retrieval needs.",
+    "abet": ""
+   },
+   {
+    "text": "Create a publicly available cloud API.",
+    "abet": "6"
+   },
+   {
+    "text": "Evaluate an API’s performance and reliability using appropriate metrics.",
+    "abet": "2"
+   }
+  ]
+ },
+ "cs494": {
+  "code": "CS 494",
+  "title": "WEB DEVELOPMENT",
+  "catalog": "Techniques and tools for designing developing, publishing, and maintaining dynamic websites on the World Wide Web.  Hypertext / HTML, scripting, media integration, emerging web technologies.  Web security and issues raised by Internet publishing",
+  "credits": "4",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2019-10-01",
+  "outcomes": []
+ },
+ "cs496": {
+  "code": "CS 496",
+  "title": "Mobile and Cloud Software Development",
+  "catalog": "Introduction to the concepts and techniques for developing mobile and cloud applications.",
+  "credits": "4",
+  "prerequisites": "(CS 311 or CS 344)",
+  "source_date": "2020-11-16",
+  "outcomes": [
+   {
+    "text": "Create basic cloud and mobile applications that include: 1) Efficient storage of replicated data, 2) Reliable synchronization of offline data, 3) Presentation of mobile-optimized user interfaces, 4) Effective use of relevant application programming interfaces (2, 6, a, b, c, i, k)",
+    "abet": ""
+   },
+   {
+    "text": "Install and configure tools for cloud and mobile development  (2, a, b, c, i)",
+    "abet": ""
+   }
+  ]
+ },
+ "engr100": {
+  "code": "ENGR 100",
+  "title": "The Oregon State Engineering Student",
+  "catalog": "Enables students to be successful both at Oregon State and in their engineering careers. Illustrates and uses effective teaming practices that account for social justice and equity.  Analyzes professional codes of conduct and ethical practices in engineering professions through the lens of multidisciplinary and societally relevant engineering challenges. Develops critical thinking skills to collaboratively identify engineering problems and to articulate possible solutions. Engages students in major exploration through the lens of engineering challenges.",
+  "credits": "3",
+  "prerequisites": "Example or Honors Example course",
+  "source_date": "2022-06-02",
+  "outcomes": [
+   {
+    "text": "Identify and describe university and professional codes of conduct and ethical practices in the field (e.g. engineering profession).",
+    "abet": "4"
+   },
+   {
+    "text": "Identify and leverage tools and resources, success skills and high-impact experiences at OSU. Describe the components and begin generation of a professional resume and portfolio.",
+    "abet": "7"
+   },
+   {
+    "text": "Use engineering critical thinking, different perspectives of peers and informed decision-making to identify and evaluate the validity of resources.",
+    "abet": "2"
+   },
+   {
+    "text": "Engage in team activities to establish goals, meet objectives, assess performance, and demonstrate inclusive and socially just team practices",
+    "abet": "5"
+   },
+   {
+    "text": "Collaboratively, analyze a specific problem from the discipline and design a solution.",
+    "abet": "1"
+   },
+   {
+    "text": "Identify best practices for communicating technical concepts through written, oral, and/or poster presentation.",
+    "abet": "3"
+   },
+   {
+    "text": "Compare and analyze professional activities in the field and related engineering disciplines to inform major selection.",
+    "abet": ""
+   }
+  ]
+ },
+ "engr102": {
+  "code": "ENGR 102",
+  "title": "Design Engineering and Problem Solving",
+  "catalog": "In this course, you will learn how to work on a team of engineering designers to solve complex, real-world engineering problems. You will explore the science of design and Design Thinking, including vetted ways of approaching and defining design problems, assessing stakeholder needs, ideation, and concept generation, and prototyping and experimental design. You will also learn methods to assess your problem-solving skills and to question your assumptions, reinforcing your core mathematics and science knowledge and employing computational thinking and programming as necessary. As engineering design in industry is typically conducted in teams, you will learn advanced professional and communication skills and contribute to your team’s progress. The course will culminate in a “hands-on”/computational project.",
+  "credits": "3",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2022-06-06",
+  "outcomes": [
+   {
+    "text": "Demonstrate effective team practices while designing solutions to engineering problems.",
+    "abet": "5"
+   },
+   {
+    "text": "Identify project deliverables and create a work plan for an engineering design project as a team including concept generation, evaluation, and brainstorming. Be able to articulate limitations related to social or structural inequities such as: racial, cultural, gender, socioeconomic and accessibility.",
+    "abet": ""
+   },
+   {
+    "text": "Define convergent and divergent thinking and demonstrate their role in a relevant team design project.",
+    "abet": ""
+   },
+   {
+    "text": "Use engineering judgement to identify errors and uncertainties in a solution and diagnose their causes.",
+    "abet": ""
+   },
+   {
+    "text": "Communicate technical concepts effectively through written, oral, digital or visual presentation. Develop an awareness and identify communication strategies for a wide range of audiences.",
+    "abet": "3"
+   },
+   {
+    "text": "Identify and use relevant computational tools to solve an engineering problem.",
+    "abet": ""
+   },
+   {
+    "text": "Articulate goals for academic, personal, and professional achievement, including major selection, by generating a resume or digital portfolio.",
+    "abet": ""
+   }
+  ]
+ },
+ "engr103": {
+  "code": "ENGR 103",
+  "title": "Engineering Computation And Algorithmic  Thinking",
+  "catalog": "Explores fundamental computational concepts and practices with algorithmic thinking. Focuses \non problem solving skills, algorithm design, debugging, and writing programs using universal \ndesign principles. Articulates limitations in these solutions related to social or structural \ninequities such as: racial, cultural, gender, socioeconomic and accessibility. Explores \ncomputation through an application to specific topics.",
+  "credits": "3",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2022-06-06",
+  "outcomes": [
+   {
+    "text": "Demonstrate the ability to create a computer program to solve a problem using universal  design.",
+    "abet": ""
+   },
+   {
+    "text": "Demonstrate the use of software to perform engineering problem solving.",
+    "abet": ""
+   },
+   {
+    "text": "Use critical thinking to identify computational solutions and articulate limitations related  to social or structural inequities such as: racial, cultural, gender, socioeconomic and  accessibility.",
+    "abet": ""
+   },
+   {
+    "text": "Describe the separate roles of modeling and analysis in engineering practice.",
+    "abet": ""
+   },
+   {
+    "text": "Acquire and apply new knowledge from external sources in engineering computation.",
+    "abet": "7"
+   },
+   {
+    "text": "Refine goals for academic, personal, and professional achievement by generating a  resume, digital portfolio, and/or code repository.",
+    "abet": ""
+   }
+  ]
+ },
+ "engr310": {
+  "code": "ENGR 310",
+  "title": "ENGR310 -",
+  "catalog": "",
+  "credits": "0",
+  "prerequisites": "No Prerequisites",
+  "source_date": "2026-03-17",
+  "outcomes": []
+ }
+}

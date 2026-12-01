@@ -1,0 +1,104 @@
+%% generic.tex -- a course-neutral OSU-Cascades CS syllabus for any instructor.
+%% Every [INSTRUCTOR: ...] mark (\fillin) is a choice for the instructor. OSU boilerplate is shared and verbatim:
+%% the compulsory university statement and student support (university.tex) and the CTL AI statement wording
+%% (ai-policy.tex, all five levels; keep one). Course policies are generic-policies.tex, not Patrick's policies.tex.
+%% The HTML version (html/generic.html) is the Canvas template's Syllabus page.
+\documentclass{osusyllabus}
+
+%% ---------------------------------------------------------------- course facts
+\coursenumber{CS NNN}
+\coursetitle{\fillin{course title}}
+\tagline{\fillin{a short phrase that captures the course}}
+\term{\fillin{term and year}}
+\sectionnumber{NNN}
+\credits{4}                            % most CS courses; change if not
+\meetings{\fillin{days, times}}
+\location{\fillin{room}}
+\prerequisites{\fillin{courses, or None}}
+\coursesite{Canvas}{https://canvas.oregonstate.edu}
+\revision{\revisiontoday}
+
+%% instructor (overrides instructor.tex)
+\instructor{\fillin{name}}
+\office{\fillin{office}}
+\officehours{\fillin{student hours}}
+\email{first.last@osucascades.edu}
+\discussion{\fillin{e.g. Discord}}
+
+%% ai = all prints the five CTL levels; set one (none | minor | assignment | encouraged | custom) instead.
+\syllabusset{
+  ai = all,
+  ai may = {\fillin{what AI may be used for, e.g. explain an error message}},
+  ai may not = {\fillin{what AI may not be used for, e.g. write code you submit}},
+  ai instructor materials = false,
+  ai instructor feedback = false,
+  policies = generic-policies,
+}
+
+\begin{document}
+\makesyllabusheader
+
+\section{Course Description}
+\catalogdescription{\fillin{the catalog description, verbatim from catalog.oregonstate.edu}}
+
+\fillin{optional: a paragraph on why the course matters and how it is taught}
+
+%% Official outcomes: replace this whole outcomes box with \courseoutcomes{cs340} (any course in outcomes/;
+%% outcomes/courses.json also has each course's catalog description, credits and prerequisites).
+\begin{outcomes}
+  \item \fillin{the course's official learning outcomes, from the EECS course outcomes list (with
+        \texttt{\string\courseoutcomes\{csNNN\}}, they come from outcomes/csNNN.tex)}
+  \item \fillin{measurable verbs (describe, design, implement, analyze), not ``understand''}
+\end{outcomes}
+
+\majorsection{Course Materials}
+\begin{materials}
+  \required \fillin{author, year, title, edition, publisher; or ``None: every reading is on Canvas''}
+  \optional \fillin{supplemental resources}
+  \technology \fillin{e.g. bring a laptop to every class; software students install (free)}
+\end{materials}
+
+\section{Grading}
+\gradingsummary[\footnotesize\fillin{the weights above are examples: set your own components and weights (they
+must total 100\,\%)}]
+
+\section{Course Schedule}
+\begin{schedule}{Q[c] X[l] Q[l]}
+  Week & Topics & Due \\
+  1 & \fillin{topic} & \fillin{work due} \\
+  2 & \fillin{topic} & \\
+  3 & \fillin{topic} & \\
+  4 & \fillin{topic} & \\
+  5 & \fillin{topic} & \\
+  \examrow 6 & \fillin{e.g. Midterm exam} & \\
+  7 & \fillin{topic} & \\
+  8 & \fillin{topic} & Professional Development \\
+  9 & \fillin{topic} & \\
+  10 & \fillin{topic} & \\
+  \examrow 11 & Finals week: \fillin{final exam or project} & \\
+\end{schedule}
+
+\majorsection{Course Structure}
+\fillin{how class meetings, readings and Canvas work fit together each week}
+
+\begin{component}{Homework}{40}
+\fillin{what homework is, how it is submitted (Canvas upload, Gradescope, ...), and how it is graded}
+\end{component}
+
+\begin{component}{In-Class Activities}{10}
+\fillin{what happens in class, and how it is graded (e.g. for taking part)}
+\end{component}
+
+\begin{component}{Quizzes}{10}
+\fillin{Canvas quizzes: attempts, time limits, which score counts}
+\end{component}
+
+\begin{component}{Exams}{30}
+\fillin{when, what they cover, and what notes are allowed}
+\end{component}
+
+\profdev{10}
+
+\coursepolicies
+\universitystatements
+\end{document}

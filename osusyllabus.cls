@@ -58,6 +58,8 @@
 \definecolor{roguewave}   {HTML}{0D5257}
 \definecolor{starcanvas}  {HTML}{003B5C}
 \definecolor{crater}      {HTML}{8E9089}
+\definecolor{sylfill}     {HTML}{8A4B00}   % [INSTRUCTOR: ...] fill-ins (7:1 on white)
+\colorlet{SYLFILL}{sylfill}                     % same, for fill-ins inside \MakeUppercase
 \colorlet{beaversoft}{beaver!85!white}         % softened Beaver Orange (#DD5C2E)
 \colorlet{sylaccent}{\syl@accentname}          % headings, rules, badges
 \colorlet{sylaccentdark}{sylaccent}           % one orange everywhere (kept as a name for tweaks)
@@ -115,9 +117,11 @@
 \newif\ifsyl@aifeedback
 \def\syl@ailevel{none}
 \def\syl@aimay{}\def\syl@aimaynot{}
-\long\def\syl@aidetails{}
+\def\syl@policiesfile{policies}
+\def\syl@aidetails{}% not \long, so \ifx...\@empty can test it
 \pgfkeys{/syl/.is family,/syl,
-  ai/.store in=\syl@ailevel,                 % none | minor | assignment | encouraged | custom
+  ai/.store in=\syl@ailevel,                 % none | minor | assignment | encouraged | custom | all
+  policies/.store in=\syl@policiesfile,      % file printed by \coursepolicies (default policies.tex)
   ai may/.store in=\syl@aimay,               % minor: what AI may be used for
   ai may not/.store in=\syl@aimaynot,        % minor: what AI may not be used for
   ai instructor materials/.is if=syl@aimaterials,
@@ -125,6 +129,14 @@
 }
 \newcommand\syllabusset[1]{\pgfkeys{/syl,#1}}
 \newcommand\aidetails[1]{\long\def\syl@aidetails{#1}}
+%% \syl@ailevelis{level}{text}{else}: text when the course's AI level is `level`, or when it is `all` (the
+%% generic syllabus prints every level for the instructor to choose from).
+\newcommand\syl@ailevelis[3]{\ifdefstring{\syl@ailevel}{#1}{#2}{\ifdefstring{\syl@ailevel}{all}{#2}{#3}}}
+%% \fillin{what}: a visible [INSTRUCTOR: what] mark for a generic syllabus (generic.tex).
+\NewDocumentCommand\fillin{m}{{\sffamily\bfseries\color{sylfill}[INSTRUCTOR: #1]}}
+\AtBeginDocument{\pdfstringdefDisableCommands{\def\fillin#1{[#1]}}}
+%% \courseoutcomes{cs162}: the official outcomes in outcomes/cs162.tex (\item lines), in the outcomes box.
+\newcommand\courseoutcomes[2][]{\begin{outcomes}[#1]\input{outcomes/#2.tex}\end{outcomes}}
 \input{instructor.tex}% shared instructor facts; a course file may override any of them
 
 %% ------------------------------------------------------------------ headings
@@ -562,7 +574,7 @@
 %% ------------------------------------------------------------------ shared parts
 %% \coursepolicies       Course Policies section (policies.tex)
 %% \universitystatements Student Support & University Policies section (university.tex)
-\newcommand\coursepolicies{\clearpage\makeatletter\input{policies.tex}\makeatother}
+\newcommand\coursepolicies{\clearpage\makeatletter\input{\syl@policiesfile.tex}\makeatother}
 \newcommand\universitystatements{\clearpage\makeatletter\input{university.tex}\makeatother\syl@revline}
 %% \majorsection{Title}  a \section that starts on a new page (used for the later, longer sections)
 \newcommand\majorsection[1]{\clearpage\section{#1}}

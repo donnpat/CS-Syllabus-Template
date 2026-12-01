@@ -17,7 +17,7 @@ if [ "${year:-0}" -lt 2024 ]; then
 fi
 mkdir -p build pdf html
 names=("$@")
-[ ${#names[@]} -eq 0 ] && names=($(ls cs*.tex template.tex ai-levels.tex 2>/dev/null | sed "s/\.tex$//"))
+[ ${#names[@]} -eq 0 ] && names=($(ls cs*.tex generic.tex template.tex ai-levels.tex 2>/dev/null | sed "s/\.tex$//"))
 status=0
 for n in "${names[@]}"; do
   n=${n%.tex}
@@ -34,7 +34,7 @@ for n in "${names[@]}"; do
     o=$(grep -c "^Overfull" "build/$n.log" || true)
     printf '%-10s ok   %s pages, %s warnings, %s overfull\n' "$n" \
       "$(grep -o 'Output written.*(\([0-9]*\) page' build/$n.log | grep -o '[0-9]* page' | cut -d' ' -f1)" "$w" "$o"
-    if [[ $n =~ ^cs[0-9]+$ ]]; then python3 tohtml.py "$n" || status=1; fi
+    if [[ $n =~ ^cs[0-9]+$ || $n == generic ]]; then python3 tohtml.py "$n" || status=1; fi
   else
     printf '%-10s FAILED (see build/%s.log)\n' "$n" "$n"; grep -A3 '^!' "build/$n.log" | head -8; status=1
   fi

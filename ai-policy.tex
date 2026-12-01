@@ -33,9 +33,11 @@ AI tools and the allowable usage of AI tools in this course so that, together, w
 are using these tools in productive and ethical ways.
 
 In this course, you are expected to adhere to the following AI policy:
+\ifdefstring{\syl@ailevel}{all}{\par\fillin{keep the one level that fits your course and delete the other four. The
+  wording is the CTL AI Syllabus Statement Template; fill in the bracketed examples for Minor Uses.}\par}{}
 
 %% ================================================================ none
-\ifdefstring{\syl@ailevel}{none}{%
+\syl@ailevelis{none}{%
 \syl@aipolicy{none}{Do Not Use}{The use of any AI tools (including but not limited to ChatGPT,
   Copilot, or Claude) to generate or edit any portion of the substance of your work is not permitted
   unless explicitly noted in the assignment instructions. While this course recognizes that AI is
@@ -53,7 +55,7 @@ in your submission, for example: ``I generated this function with ChatGPT and th
 \par}{}%
 
 %% ================================================================ minor
-\ifdefstring{\syl@ailevel}{minor}{%
+\syl@ailevelis{minor}{%
 \syl@aipolicy{minor}{Minor Uses Permitted for AI Tools}{For this course, you must be the sole author
   of all work. You may use AI in some minor ways. For example, unless otherwise specified in the
   assignment, you may use AI to \syl@aimay. You may \emph{not} use AI to \syl@aimaynot. Always review
@@ -69,7 +71,7 @@ to explain your submissions without AI.
 \par}{}%
 
 %% ================================================================ assignment
-\ifdefstring{\syl@ailevel}{assignment}{%
+\syl@ailevelis{assignment}{%
 \syl@aipolicy{assignment}{AI Tools Integrated by Assignment}{In this course, students are permitted
   to integrate AI into some of the substantive work of the course. Review individual assignments to
   determine permissible uses. Unless otherwise noted, you should be able to demonstrate how you
@@ -85,7 +87,7 @@ claims, and be ready to explain any part of your work.
 \par}{}%
 
 %% ================================================================ encouraged
-\ifdefstring{\syl@ailevel}{encouraged}{%
+\syl@ailevelis{encouraged}{%
 \syl@aipolicy{encouraged}{AI Use Encouraged and Fully Permitted}{In this course, you are encouraged
   to experiment with AI and AI tools. You should not enter creative works, sensitive data, or
   personally identifiable information into AI tools.
@@ -100,7 +102,7 @@ claims, and be ready to explain any part of your work.
 \par}{}%
 
 %% ================================================================ custom
-\ifdefstring{\syl@ailevel}{custom}{%
+\syl@ailevelis{custom}{%
 \syl@aipolicy{custom}{Specific Expectations and Notes for AI Use}{There are Specific Expectations
   and Notes for AI Use:%
   \ifx\syl@aidetails\@empty\ \textcolor{red}{[Add them with \string\aidetails\{...\} in the course

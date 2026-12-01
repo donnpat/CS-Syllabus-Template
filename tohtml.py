@@ -263,14 +263,24 @@ class Syllabus:
         text = text.replace(r'\activelearning', macro_body(self.cls, 'activelearning'))
         prof = macro_body(self.cls, 'profdev')
         text = re.sub(r'\\profdev\s*\{([^}]*)\}', lambda m: prof.replace('#1', m.group(1)), text)
+        text = re.sub(r'\\courseoutcomes\s*(\[[^\]]*\])?\s*\{([^}]*)\}',
+                      lambda m: r'\begin{outcomes}' + (m.group(1) or '') + self.outcomes_file(m.group(2))
+                      + r'\end{outcomes}', text)
         text = text.replace(r'\coursepolicies', r'\clearpage' + self.policies())
         text = text.replace(r'\universitystatements',
                             r'\clearpage' + strip_comments(open(os.path.join(HERE, 'university.tex')).read())
                             + r'\REVLINE')
         return text
 
+    def outcomes_file(self, name):
+        path = os.path.join(HERE, 'outcomes', name + '.tex')
+        if not os.path.exists(path):
+            self.warn('outcomes/%s.tex is missing' % name)
+            return r'\item \fillin{outcomes/%s.tex is missing}' % name
+        return strip_comments(open(path).read())
+
     def policies(self):
-        src = strip_comments(open(os.path.join(HERE, 'policies.tex')).read())
+        src = strip_comments(open(os.path.join(HERE, self.f.get('set:policies', 'policies') + '.tex')).read())
         return src.replace(r'\input{ai-policy.tex}', self.ai_policy())
 
     def ai_policy(self):
@@ -282,13 +292,13 @@ class Syllabus:
         src = strip_comments(src[src.index(r'\subsection{Artificial'):])
         # keep only this course's level
         out, i = '', 0
-        for m in re.finditer(r'\\ifdefstring\{\\syl@ailevel\}\{(\w+)\}\{', src):
+        for m in re.finditer(r'\\(?:ifdefstring\{\\syl@ailevel\}|syl@ailevelis)\{(\w+)\}\{', src):
             if m.start() < i:
                 continue
             out += src[i:m.start()]
             yes, j = read_group(src, m.end() - 1)
             _, j = read_arg(src, j)
-            if m.group(1) == self.level:
+            if m.group(1) == self.level or (self.level == 'all' and 'ailevelis' in m.group(0)):
                 out += yes
             i = j
         out += src[i:]
@@ -456,8 +466,12 @@ class Syllabus:
             note, i = read_opt(s, i)
             return block(self.grading(note)), i
         if name == 'REVLINE':
-            return block('<p style="%s;text-align:right;color:#999;margin-top:20px">rev. %s</p>'
+            return block('<p style="%s;text-align:right;margin-top:20px">rev. %s</p>'
                          % (S['small'], html.escape(self.revision()))), i
+        if name == 'fillin':
+            g, i = read_arg(s, i)
+            return ('<span style="background-color:#FFF3B0;border:1px dashed #B08800;padding:0 4px;'
+                    'border-radius:3px;color:#3D3200;">[INSTRUCTOR: %s]</span>' % self.conv(g)), i
         if name == 'syl@aipolicy':
             level, i = read_arg(s, i)
             title, i = read_arg(s, i)
@@ -788,7 +802,7 @@ def resolve_ifs(s, conds):
 def main(argv):
     os.makedirs(os.path.join(HERE, 'html'), exist_ok=True)
     status = 0
-    for p in argv or sorted(x for x in os.listdir(HERE) if re.fullmatch(r'cs\d+\.tex', x)):
+    for p in argv or sorted(x for x in os.listdir(HERE) if re.fullmatch(r'cs\d+\.tex|generic\.tex', x)):
         p = p if p.endswith('.tex') else p + '.tex'
         syl = Syllabus(os.path.join(HERE, p))
         try:
