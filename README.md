@@ -42,7 +42,7 @@ them, ABET tags included; `tohtml.py` reads the same file.
 The script uses TeX Live 2026, installed on the research share at
 `/nfs/guille/eecs_research/soundbendor/donnellp/texlive/current` (the HPC's own TeX Live is 2018/2022;
 `../../texlive/install-texlive.sbatch` reinstalls it through Slurm). It refuses anything older than
-2024. On Overleaf, upload the folder and compile any `csNNN.tex` with pdfLaTeX. Each build needs two
+2024. On Overleaf, upload the folder and compile any `csNNN.tex` with pdfLaTeX (verified 2026-12-03: Patrick compiled a faculty-templates bundle built from the class at 4cddd43, with no errors or warnings). Each build needs two
 passes, because the grading table is filled in from the component descriptions.
 
 **HTML.** `tohtml.py` (run by `build.sh`) writes `html/csNNN.html` from the same course file and
