@@ -12,7 +12,7 @@ and prose.
 | `instructor.tex` | Name, office, office hours, email, campus | Your details change |
 | `policies.tex` | Communication (incl. regrade requests), expectations, deadlines & late work, Canvas quizzes, incompletes, integrity | A policy changes, for every course |
 | `ai-policy.tex` | The AI usage policy, five levels (CTL template wording + CS defaults) | Changing AI wording; preview all levels in `pdf/ai-levels.pdf` |
-| `university.tex` | The OSU compulsory statement and the student support statements | OSU updates its wording (check each term) |
+| `university.tex` | The OSU compulsory statement (links the Student Support Declarations page), Learning Lab, and the optional SLE survey statement | OSU updates its wording (check each term) |
 | `calendar.tex` | OSU term dates (first day of classes, holidays) | Once per new term, from the registrar's calendar |
 | `tohtml.py` | Builds the HTML version of each syllabus from the same sources | Changing the HTML look |
 | `check.py` | Build-time checks for stale or missing course facts | Adding a check |
@@ -62,7 +62,7 @@ What students need most comes first. University boilerplate comes last.
 
 1. **Header card:** course, term, meeting time, room, prerequisites, website, instructor, office hours, email, Discord. The course's key phrase (`\tagline`) sits under the title.
 2. **Course Description:** catalog text (`\catalogdescription`), an optional rationale, and optional big questions (`bigquestions`).
-3. **Learning Outcomes:** a gray box with numbered LO1, LO2, … (`outcomes`). `\abet{1, 6}` (or `\abet[3]{1, 2}` to add a Bloom level) puts the outcome's ABET CAC student outcomes in a right-hand ABET column (and Bloom column), aligned with the outcome's first line, and adds a one-line key under the box. The current tags are a **draft** mapping (2026-11-20), to be checked against the School of EECS's official course map.
+3. **Learning Outcomes:** a gray box with numbered LO1, LO2, … (`outcomes`). `\abet{1, 6}` (or `\abet[3]{1, 2}` to add a Bloom level) puts the outcome's ABET CAC student outcomes in a right-hand ABET column (and Bloom column), aligned with the outcome's first line, and adds a one-line key under the box. Since 2026-12-02 every course uses `\courseoutcomes{csNNN}`: the official EECS ABET core-syllabus outcomes and tags, verbatim (`outcomes/`). Hand-written `\abet` tags are only for courses not in `outcomes/`.
 4. **Course Materials:** books badged Required, Recommended, or Optional, then laptops/accounts/software badged Technology, in that order (`materials`, `\required`, `\recommended`, `\optional`, `\technology`).
 5. **Grading:** `\gradingsummary` builds the weights table automatically, with a total and a warning if it isn't 100 %, next to the grading scale.
 6. **Course Schedule:** `schedule` (a tabularray colspec). `\examrow` highlights exam weeks. When the course's `\term` is in `calendar.tex`, the Week column shows each week's Monday (week 0 shows the first day of fall classes), weeks with a university holiday get a dagger, and a line under the table lists the holidays. Week 11 is finals week.
@@ -91,10 +91,10 @@ log) for CS 331, 340, and 434, upper-division courses where some AI use fits the
 Other options: `\documentclass[accent=hightide]{osusyllabus}` sets any OSU color as the accent.
 Any field in `instructor.tex` can be overridden in a course file, e.g. `\officehours{...}`.
 
-## OSU compliance (checked 2026-11-20)
+## OSU compliance (checked 2026-12-02)
 
 Sources:
-- [Syllabus Minimum Requirements Policy](https://curriculummanagement.oregonstate.edu/pop/syllabus-minimum-requirements-policy). On 11/12/2026 the Faculty Senate replaced the five required statements with one statement linking the [Student Support Declarations](https://beav.es/fgM) page.
+- [Syllabus Minimum Requirements Policy](https://curriculummanagement.oregonstate.edu/pop/syllabus-minimum-requirements-policy). OSU's email of December 1, 2026 (received 2026-12-02; copy in `claude/intake/2026-12-02_osu-syllabus-requirements/`) replaced the five required statements (Academic Calendar, Students with Disabilities, Student Conduct, Bill of Rights, Reach Out for Success) with one statement linking the centrally maintained [Student Support Declarations](https://beav.es/fgM) page, effective Winter 2027. Don't copy that page's sections into syllabi.
 - [AI usage requirement](https://academicaffairs.oregonstate.edu/senior-vice-provost/new-ai-usage-syllabus-requirement-policy), effective Fall 2026.
 - [CTL AI syllabus statement template](https://ctl.oregonstate.edu/resources/ai-teaching-and-learning/guidance-ai-use-teaching-and-learning).
 
