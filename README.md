@@ -29,7 +29,7 @@ is the template's Canvas Syllabus page. `./build.sh generic`.
 
 **Official course outcomes:** `outcomes/<course>.tex` (65 CS and ENGR courses) and `outcomes/courses.json` (also
 catalog description, credits, prerequisites) come from the EECS ABET core syllabi (`outcomes/make_outcomes.py`,
-from Patrick's export of 2026-11-30). In any syllabus, `\courseoutcomes{cs340}` fills the outcomes box with
+from Patrick's export of 2026-11-30, kept untracked in `outcomes/source/CS-Courses-ABET.zip`). In any syllabus, `\courseoutcomes{cs340}` fills the outcomes box with
 them, ABET tags included; `tohtml.py` reads the same file.
 
 ## Build

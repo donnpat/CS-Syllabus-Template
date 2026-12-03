@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build outcomes/<course>.tex and outcomes/courses.json from the EECS ABET "Core Syllabus" exports.
 
-    python3 outcomes/make_outcomes.py /path/to/CS-Courses-ABET.zip
+    python3 outcomes/make_outcomes.py outcomes/source/CS-Courses-ABET.zip   (Patrick's export, kept out of git)
 
 The exports are Word files (.doc names, .docx contents, behind some stray PHP warnings) from the ABET Course Data
 Collection Tool (eecs.engineering.oregonstate.edu/education/abet, ONID login). Each gives the course title, catalog
