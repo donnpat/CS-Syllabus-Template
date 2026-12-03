@@ -98,7 +98,7 @@ Any field in `instructor.tex` can be overridden in a course file, e.g. `\officeh
 ## OSU compliance (checked 2026-12-02)
 
 Sources:
-- [Syllabus Minimum Requirements Policy](https://curriculummanagement.oregonstate.edu/pop/syllabus-minimum-requirements-policy). OSU's email of December 1, 2026 (received 2026-12-02; copy in `claude/intake/2026-12-02_osu-syllabus-requirements/`) replaced the five required statements (Academic Calendar, Students with Disabilities, Student Conduct, Bill of Rights, Reach Out for Success) with one statement linking the centrally maintained [Student Support Declarations](https://beav.es/fgM) page, effective Winter 2027. Don't copy that page's sections into syllabi.
+- [Syllabus Minimum Requirements Policy](https://curriculummanagement.oregonstate.edu/pop/syllabus-minimum-requirements-policy). OSU's email of December 1, 2026 (received 2026-12-02; copy in `notes/osu-email-2026-12-01.md`) replaced the five required statements (Academic Calendar, Students with Disabilities, Student Conduct, Bill of Rights, Reach Out for Success) with one statement linking the centrally maintained [Student Support Declarations](https://beav.es/fgM) page, effective Winter 2027. Don't copy that page's sections into syllabi.
 - [AI usage requirement](https://academicaffairs.oregonstate.edu/senior-vice-provost/new-ai-usage-syllabus-requirement-policy), effective Fall 2026.
 - [CTL AI syllabus statement template](https://ctl.oregonstate.edu/resources/ai-teaching-and-learning/guidance-ai-use-teaching-and-learning).
 
