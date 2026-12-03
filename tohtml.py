@@ -800,18 +800,24 @@ def resolve_ifs(s, conds):
 
 
 def main(argv):
-    os.makedirs(os.path.join(HERE, 'html'), exist_ok=True)
+    """tohtml.py [--out DIR] [course ...]; a course is a name here (cs434) or a path to any .tex file."""
+    out_dir = os.path.join(HERE, 'html')
+    if '--out' in argv:
+        i = argv.index('--out')
+        out_dir = os.path.abspath(argv[i + 1])
+        argv = argv[:i] + argv[i + 2:]
+    os.makedirs(out_dir, exist_ok=True)
     status = 0
     for p in argv or sorted(x for x in os.listdir(HERE) if re.fullmatch(r'cs\d+\.tex|generic\.tex', x)):
         p = p if p.endswith('.tex') else p + '.tex'
-        syl = Syllabus(os.path.join(HERE, p))
+        syl = Syllabus(os.path.abspath(p) if os.path.exists(p) else os.path.join(HERE, p))
         try:
             page = syl.render()
         except Exception as e:  # report and keep going
             print('%-10s HTML FAILED: %s' % (syl.name, e))
             status = 1
             continue
-        out = os.path.join(HERE, 'html', syl.name + '.html')
+        out = os.path.join(out_dir, syl.name + '.html')
         with open(out, 'w') as fh:
             fh.write(page)
         print('%-10s html ok%s' % (syl.name, ''.join('\n           ! ' + w for w in syl.warnings)))

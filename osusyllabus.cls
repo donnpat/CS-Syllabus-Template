@@ -35,6 +35,8 @@
 \RequirePackage[letterpaper,margin=0.85in,top=0.8in,bottom=0.9in,headheight=14pt]{geometry}
 \RequirePackage[T1]{fontenc}
 \RequirePackage[utf8]{inputenc}
+\DeclareUnicodeCharacter{03A9}{\ensuremath{\Omega}}% Greek letters in official outcomes (outcomes/cs325.tex)
+\DeclareUnicodeCharacter{03B8}{\ensuremath{\theta}}
 \RequirePackage{libertinus}
 \RequirePackage[dvipsnames,svgnames,table]{xcolor}
 \RequirePackage{tikz}

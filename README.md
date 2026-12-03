@@ -52,6 +52,10 @@ navigate it, and only inline styles, so it survives Canvas: open the file, copy 
 the accessible version of the syllabus. The PDF is not tagged: LaTeX's tagging support (tested with
 TeX Live 2026) does not yet handle `titlesec` and nested `tcolorbox` content, which this class uses.
 
+**Building elsewhere** (e.g. a generated course file outside this repo): `python3 tohtml.py --out DIR /abs/path/course.tex`
+writes the HTML to DIR, and `python3 check.py --dir SRC [--pdf PDFDIR] [--pages N]` checks the .tex files in SRC
+(`--pages 0` skips the page count). Shared files are still read from this folder.
+
 **Checks.** After building, `check.py` warns about: the generic Canvas link still in `\coursesite`, a
 term missing from `calendar.tex` or already over, empty required fields, an old revision date, and a
 PDF that isn't 6 pages.
