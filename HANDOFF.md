@@ -56,3 +56,14 @@ covers the current state, Patrick's decisions (with dates), what other projects 
 3. Each course file needs its new term, meetings, schedule and Canvas link when that course is next prepared.
 4. `\profdev` (Professional Development component text in the class) is shared with the generic syllabus;
    faculty-templates will ask Patrick whether it suits other faculty.
+
+## Waiting on Patrick
+
+Nothing as of 2026-12-04. The Canvas template's Syllabus Quiz groups and its v1.0–v1.2 releases were settled in
+that chat on 2026-12-02 to 2026-12-04.
+
+## After the 2026-12 restart
+
+The syllabus chat (`claude-85`) is not restored. `course-manager` owns this repo (`../../handoff/COURSE-MANAGER-HANDOFF.md`),
+and Patrick's standing permission covers commit and push, but tagging a release asks him. No crons, reminders or
+Slurm jobs belong to this repo.
