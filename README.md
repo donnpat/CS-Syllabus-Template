@@ -1,5 +1,7 @@
 # CS Syllabus Template
 
+**Picking up this repo?** Start with [HANDOFF.md](HANDOFF.md): current state, Patrick's decisions with dates, who depends on this repo, open items.
+
 **Policies and conventions shared by all courses** (for anyone building course materials): [COURSE_POLICIES.md](COURSE_POLICIES.md). Student-facing policy text lives in `policies.tex`; keep the two in step.
 
 One LaTeX class for every CS course syllabus taught by Patrick Donnelly at OSU-Cascades. Every
