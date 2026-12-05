@@ -60,8 +60,8 @@ Integrity: OSU Code of Student Conduct; "collaborate, but no hands"; code review
 their work may get no credit); no public repositories of course work; Gradescope code similarity.
 
 **AI use** follows OSU's CTL levels, set per course with `\syllabusset{ai = ...}` (decided 2026-11-21): **minor**
-(AI as a tutor, never writing submitted work) for CS 271 and 381; **assignment** (each assignment says what
-is allowed) for CS 331, 340 and 434. Instructor-AI disclosure switches are off by default.
+(AI as a tutor, never writing submitted work) for CS 271, 381 and 434 (CS 434 changed 2026-12-04); **assignment**
+(each assignment says what is allowed) for CS 331 and 340. Instructor-AI disclosure switches are off by default.
 
 ## 3. Drill (weekly Canvas quizzes)
 
