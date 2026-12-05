@@ -88,9 +88,9 @@ Course Materials (4) and sections 7–9 each start on a new page; 4–6 (materia
 \aidetails{Optional course-specific AI expectations.}
 ```
 
-Current AI levels: **minor** (AI as a tutor, never writing submitted work) for CS 271 and 381,
-where students build core skills; **assignment** (each assignment states what is allowed, with an AI
-log) for CS 331, 340, and 434, upper-division courses where some AI use fits the work.
+Current AI levels: **minor** (AI as a tutor, never writing submitted work) for CS 271, 381, and 434
+(CS 434 since 2026-12-04); **assignment** (each assignment states what is allowed, with an AI log) for
+CS 331 and 340, upper-division courses where some AI use fits the work.
 
 Other options: `\documentclass[accent=hightide]{osusyllabus}` sets any OSU color as the accent.
 Any field in `instructor.tex` can be overridden in a course file, e.g. `\officehours{...}`.
