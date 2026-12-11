@@ -157,8 +157,10 @@ it). The rules Patrick set:
 - Read this file, then the course's `PLAN.md` (or `HANDOFF.md`), before changing anything.
 - **No heavy compute on the submit node**: builds, LaTeX, WeasyPrint and anything long go through Slurm
   (`srun`/`sbatch -p soundbendor -A soundbendor`, with job script files, since `sbatch --wrap` is broken).
-- Commit and push only when Patrick asks (some course chats have standing approval for their own repo; say so in
-  the course plan). Course repos are private under `donnpat`; use the GitHub noreply identity.
+- Commit and push (Patrick, 2026-12-04): a course chat may commit and push its own course repo and exam repo without
+  asking, and `course-manager` the template repos. Tagging a template release, and anything faculty or students see
+  (live Canvas, Gradescope), still asks Patrick. Course repos are private under `donnpat`; use the GitHub noreply
+  identity.
 - Stay in your lane: a course chat edits its own course folder and its own exam repo; shared repos (this one, the
   Canvas kit, the slide style) take small, general changes, recorded here or in their README.
 - Student-facing wording: plain, short sentences; say exactly what is due, when, and how it is graded.
