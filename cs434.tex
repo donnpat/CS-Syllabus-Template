@@ -11,7 +11,7 @@
 \location{Tykeson Hall 109 (Bend)}
 \prerequisites{CS 325/325H; ST 314 or ECE 353}
 \coursesite{Canvas}{https://canvas.oregonstate.edu/courses/2073550}
-\revision{2025-12-30}
+\revision{2026-12-20}
 
 %% ---------------------------------------------------------------- course switches
 \syllabusset{
@@ -54,48 +54,49 @@ How can a computer learn from data, and how do we know whether it has learned?
 \gradingsummary[\footnotesize\color{sylmuted}There are no exams in this course.]
 
 \section{Course Schedule}
-\begin{schedule}{Q[c] X[l] Q[c] Q[c] Q[c]}
-  Week & Topic & Chapters & Lab & Homework \\
-  1  & Introduction            & 1          &       & HW 1 \\
-  2  & Data Science            & 2          & Lab 1 &      \\
-  3  & Data Models             & 3          &       & HW 2 \\
-  4  & Supervised Learning     & 4, 5       & Lab 2 &      \\
-  5  & Supervised Learning     & B, 6       &       & HW 3 \\
-  6  & Ensemble Learning       & 7          & Lab 3 &      \\
-  7  & Unsupervised Learning   & 8, 9       &       & HW 4 \\
-  8  & Neural Networks         & 10         & Lab 4 &      \\
-  9  & Deep Learning           & 11, 12, 14 &       & HW 5 \\
-  10 & Reinforcement Learning  & 15, 18     & Lab 5 &      \\
+\begin{schedule}{Q[c] X[l] Q[c] Q[c]}
+  Week & Topic & Chapters & Lab \\
+  1  & Data Science: Data and Datasets       & 2          &       \\
+  2  & Data Science: Features and Pipelines  & 2          & Lab 1 due Jan 17 \\
+  3  & Experimental Design: Validation and Metrics & 2, 3 & \\
+  4  & Supervised Learning: Linear Models, SVMs & 4, App.\,C & Lab 2 due Jan 31 \\
+  5  & Supervised Learning: Nearest Neighbors, Decision Trees & 5 & \\
+  6  & Ensembles and Dimensionality Reduction & 6, 7       & Lab 3 due Feb 14 \\
+  7  & Clustering and Neural Networks        & 8, 9       & \\
+  8  & Deep Learning: PyTorch and CNNs       & 10--12     & Lab 4 due Feb 28 \\
+  9  & Sequences and Transformers            & 13--15     & \\
+  10 & Fine-Tuning and Reinforcement Learning & 15, 16, 19 & Lab 5 due Mar 19 \\
 \end{schedule}
 
+Lab 5 has four earlier milestones, due Sundays Jan 24, Feb 7, Feb 21 and Mar 7.
+
 \majorsection{Course Structure}
-Each class meeting pairs a prerecorded lecture with an in-person working session:
+Class meets Monday and Wednesday in person. Each meeting is a short lecture followed by an activity:
 \begin{itemize}
-  \item \textbf{Before class:} read the textbook chapter(s).
-  \item \textbf{8:00--9:00\,am:} class does not meet; watch the lecture video.
-  \item \textbf{9:00--9:50\,am:} class meets in person; complete the activity together.
-  \item \textbf{After class:} work on homework and programming labs.
+  \item \textbf{Before class:} read the textbook chapter(s) and look over the lecture notebook.
+  \item \textbf{In class (12:00--1:50\,pm):} a short lecture, then you work on the activity with your neighbors.
+  \item \textbf{After class:} finish the weekly drill and work on the programming lab.
 \end{itemize}
 
-Each lecture video (about an hour) follows a Colab notebook of the same name. Load the notebook and
-follow along in your own copy while you listen. You may watch the videos earlier than the 8:00 hour.
+Each lecture follows a Colab notebook of the same name. Load it and follow along in your own copy.
+Before the first class, complete Activity~0 on your own: it gets your tools installed.
 
 \activelearning
 
 \begin{component}{Programming Labs}[5]{40}
-Five programming assignments given as Colab notebooks (Python). Labs are assessed on clear code
-formatting, informative comments, and the results produced; rubrics are posted with each lab.
+Five programming assignments, each a Python file you can develop in Colab or VS Code. Gradescope
+grades them automatically, with visible checks you can run yourself and hidden tests after the due date.
+Lab 5 is a transformer project with four earlier milestones.
 \end{component}
 
-\begin{component}{Homework}[5]{28}
-Every other week you complete a homework of 10 practice questions as a Canvas quiz. Homeworks are
-drills that review and solidify the course content.
+\begin{component}{Drills}[10]{28}
+A Canvas quiz each week, due Sunday. Each attempt draws new questions, so retake it as often as you like
+before the deadline. Your highest score counts.
 \end{component}
 
-\begin{component}{Activities}[10]{25}
-Each class meeting has a coding exercise in a Colab notebook, worked on in class with questions and
-collaboration. Activities are designed to fit in the hour and are due at 11:59\,pm the day of class.
-For each one, submit your completed notebook and the matching Canvas quiz about its results. Start early and bring questions to class.
+\begin{component}{In-Class Activities}[20]{25}
+Each class meeting has a coding activity in a Colab notebook, worked on in class with questions and
+collaboration. Activities are graded for taking part, and they cannot be made up.
 \end{component}
 
 \profdev{7}
