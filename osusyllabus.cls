@@ -378,7 +378,7 @@
   To support your success after graduating from the computer science program, the curriculum
   includes professional development opportunities each term. These opportunities directly
   contribute to gaining work experience before graduation and further distinguish you as a
-  graduate of the program. See Canvas for the requirements and rubric.
+  graduate of the program. The quiz and each accomplishment count equally. See Canvas.
   \end{component}}
 
 %% The grading scale used by every course; redefine \gradingscale to change it.

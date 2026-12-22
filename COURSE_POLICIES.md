@@ -64,6 +64,11 @@ their work may get no credit); no public repositories of course work; Gradescope
 (AI as a tutor, never writing submitted work) for CS 271, 381 and 434 (CS 434 changed 2026-12-04); **assignment**
 (each assignment says what is allowed) for CS 331 and 340. Instructor-AI disclosure switches are off by default.
 
+**Professional Development** (every course, decided 2026-12-21): the Professional Development Quiz is graded and counts
+inside the component's weight (7 % in the CS courses). The quiz and each accomplishment are worth the same points
+(equal parts). The quiz key "Late Submissions" is **True** (late accomplishments follow the late policy).
+Code: `courses/CS434/canvas/deploy_shared.py`.
+
 ## 3. Drill (weekly Canvas quizzes)
 
 Decided 2026-11-23 (global): **unlimited attempts before the due date, highest score kept.** Decided 2026-11-25:

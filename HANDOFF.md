@@ -33,6 +33,7 @@ covers the current state, Patrick's decisions (with dates), what other projects 
 | 2026-12-21 | All courses: late penalty follows Canvas's rule (10 % of possible points per day or part of a day, stops at 50 % of possible); drill answers shown after each attempt; no rounding statement in any syllabus (rounding is Patrick's discretion) |
 | 2026-12-21 | All courses: at least 5 versions of every drill quiz question (pool) |
 | 2026-12-21 | Drills are late like any assignment: a late retry applies the penalty to the whole drill score |
+| 2026-12-21 | All courses: the Professional Development Quiz is graded and part of the component (7 %); quiz and each accomplishment equal points (Patrick; first relayed by cs434-course, split confirmed to course-manager) |
 
 ## Who depends on this repo
 
