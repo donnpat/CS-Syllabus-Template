@@ -150,8 +150,29 @@ it). The rules Patrick set:
   Professional Development module is department-shared: restyle only Patrick's own copies.
 - The API token is in `~/.config/canvas/token` (chmod 600). Never print, paste or commit it.
 - Due dates in a package's `<due_at>` are read as **UTC** (a local 23:59 shows as 3:59 pm): convert from Pacific.
-- Media: verify every xkcd (its `info.0.json` and transcript) and TED-Ed link before using it; write real alt text;
+- Media: verify every xkcd (its `info.0.json` and transcript) and video link before using it; write real alt text;
   skip anything crude.
+
+### Weekly video (every course, decided 2026-12-21; replaces "TedEd Video")
+
+Each course gives the section its own name and may vary the layout (CS 340 "Watch & Wonder", the kit default;
+CS 434 "Beyond the Notebook"). The purpose, goals and guidance are shared:
+
+- **Purpose:** optional, ungraded enrichment that connects the week's topic to a wider question. The course can be
+  completed without watching, and no graded work depends on it.
+- **One embedded video per week**, chosen for fit to the next student task, terminology, time cost and no concepts
+  students haven't met. Leave it out when practice matters more (for example an exam week).
+- **Any reputable source**, not only TED-Ed. Second and third choices go under *Go Deeper* as text links (creator,
+  length, one question), without a second embed.
+- **One question** tied to the week, visible outside the player and answerable without watching, plus a short reason
+  to watch and a label saying it's optional.
+- Aim for 3-8 minutes. For a longer video, set a start (and stop) at a concept boundary and say so in the text.
+- Title and channel in the frame title, plus a direct text link (for blocked embeds).
+- Before release, check that it loads, allows embedding, has accurate captions and its real length, and preview it.
+  Give a short text equivalent of any essential diagram or code. Patrick approves the picks.
+- **No "coming soon" placeholders** in a course students see: no video, no section.
+- Code: kit `week["video_title"]`, `video={id,title,why,channel,start,end}`; `CS340/canvas/content/videos.py`,
+  `CS434/canvas/content/videos.py`.
 
 ## 9. Data and examples
 
