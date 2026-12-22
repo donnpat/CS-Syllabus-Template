@@ -8,7 +8,7 @@ before changing either.
 policy there, never in a course file, then rebuild all syllabi (`./build.sh`). The summaries below must match it;
 if you change `policies.tex`, update this file in the same commit.
 
-Last updated 2026-11-25. Decisions are dated where we know when they were made.
+Last updated 2026-12-21. Decisions are dated where we know when they were made.
 
 ---
 
@@ -41,8 +41,9 @@ From `policies.tex`:
 
 - Everything is due at **11:59 pm Pacific** on the date in the Canvas calendar. Weekly work (homework, drill,
   project steps) is due **Sunday**.
-- **Late work loses 10 % per day, and the penalty stops at 50 %**: late work always earns at least half credit.
-  Canvas or Gradescope applies it automatically. Late work is **accepted until the last day of finals week**.
+- **Late work loses 10 % of the possible points per day or part of a day** (Canvas's rule, decided 2026-12-21). The
+  penalty stops lowering a score at 50 % of the possible points; a score already below that isn't lowered (80/100 two
+  days late records 60). Canvas or Gradescope applies it automatically. Late work is **accepted until the last day of finals week**.
 - **Everything submitted on Canvas or Gradescope can be late** under that policy, including drills and other
   Canvas quizzes (decided 2026-11-25: Patrick is moving toward more flexible policies).
 - **Only two things can't be made up:** in-class activities (graded only for taking part while class meets) and
@@ -80,8 +81,8 @@ drill can be submitted late, like all Canvas work.
   graded for taking part, not made up later.
 - Every attempt draws new versions: build each quiz from **question groups that pick 1 of N variants**
   (CS 340: 10 slots × 4 variants, 20 minutes).
-- Settings: `allowed_attempts = -1`, `scoring_policy = keep_highest`; correct/incorrect feedback after each attempt,
-  **answers shown only after the due date**. In QTI exports, `cc_maxattempts = unlimited`.
+- Settings: `allowed_attempts = -1`, `scoring_policy = keep_highest`; **correct answers shown after each attempt, before the due
+  date too** (decided 2026-12-21: drills are practice; `show_correct_answers = true`, no `show_correct_answers_at`). In QTI exports, `cc_maxattempts = unlimited`.
 - Items are applied (a scenario, a table, a query), not definitions to recall or vendor trivia.
 - Compute every key you can (run the SQL, the algorithm), and check the bank before exporting.
 

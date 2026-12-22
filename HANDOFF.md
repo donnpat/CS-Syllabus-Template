@@ -30,6 +30,7 @@ covers the current state, Patrick's decisions (with dates), what other projects 
 | 2026-12-02 | CS 340 intro: cut the sentence about LLM-written SQL and NoSQL so the syllabus stays at 6 pages |
 | 2026-12-03 | Added build options for outside projects: `tohtml.py --out`, `check.py --dir/--pdf/--pages` |
 | 2026-12-04 | AI levels: **minor** for CS 271, 381 and 434 (CS 434 changed by the cs434 chat); **assignment** for CS 331 and 340 |
+| 2026-12-21 | All courses: late penalty follows Canvas's rule (10 % of possible points per day or part of a day, stops at 50 % of possible); drill answers shown after each attempt; no rounding statement in any syllabus (rounding is Patrick's discretion) |
 
 ## Who depends on this repo
 
