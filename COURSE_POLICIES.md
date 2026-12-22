@@ -80,7 +80,7 @@ drill can be submitted late, like all Canvas work.
 - **In-class work is an activity, never a drill**: folder `activity/`, "In-Class Activities" in the syllabus,
   graded for taking part, not made up later.
 - Every attempt draws new versions: build each quiz from **question groups that pick 1 of N variants**
-  (CS 340: 10 slots × 4 variants, 20 minutes).
+  (CS 340: 10 slots × 5 variants, 20 minutes).
 - Settings: `allowed_attempts = -1`, `scoring_policy = keep_highest`; **correct answers shown after each attempt, before the due
   date too** (decided 2026-12-21: drills are practice; `show_correct_answers = true`, no `show_correct_answers_at`). In QTI exports, `cc_maxattempts = unlimited`.
 - Items are applied (a scenario, a table, a query), not definitions to recall or vendor trivia.
