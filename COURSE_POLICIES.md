@@ -82,6 +82,8 @@ drill can be submitted late, like all Canvas work.
 - Every attempt draws new versions: build each quiz from **question groups that pick 1 of N variants**
   (CS 340: 10 slots × 5 variants, 20 minutes).
   **At least 5 versions per question slot, in every course** (decided 2026-12-21).
+- **A late retry makes the whole drill late** (Canvas penalizes the kept score; decided 2026-12-21: drills follow the
+  late policy like any assignment). Warn students; no close date or score-restoring script.
 - Settings: `allowed_attempts = -1`, `scoring_policy = keep_highest`; **correct answers shown after each attempt, before the due
   date too** (decided 2026-12-21: drills are practice; `show_correct_answers = true`, no `show_correct_answers_at`). In QTI exports, `cc_maxattempts = unlimited`.
 - Items are applied (a scenario, a table, a query), not definitions to recall or vendor trivia.
