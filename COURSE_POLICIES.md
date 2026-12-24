@@ -37,8 +37,10 @@ repo's `.gitignore` (CS 331: `donnpat/CS-331-Exams`; CS 340: `donnpat/CS-340-Exa
 
 ## 2. Deadlines, late work and grades
 
-From `policies.tex`:
+From `policies.tex` (the rounding rule is printed under the grading scale, in `osusyllabus.cls`):
 
+- **Final percentages are rounded to the nearest whole number** before the grading scale is applied (decided
+  2026-12-23).
 - Everything is due at **11:59 pm Pacific** on the date in the Canvas calendar. Weekly work (homework, drill,
   project steps) is due **Sunday**.
 - **Late work loses 10 % of the possible points per day or part of a day** (Canvas's rule, decided 2026-12-21). The

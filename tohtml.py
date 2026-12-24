@@ -651,7 +651,7 @@ class Syllabus:
                              for sc, g in cells)
         scale = ('<table style="%s;width:auto"><caption style="%s;text-align:left;font-weight:bold;color:%s;'
                  'text-transform:none;font-size:16px">Grading Scale</caption><thead><tr>%s%s</tr></thead>'
-                 '<tbody>%s</tbody></table><p style="%s">Scores are percentages of the weighted course total.</p>'
+                 '<tbody>%s</tbody></table><p style="%s">Scores are percentages of the weighted course total, rounded to the nearest whole number.</p>'
                  % (S['table'], S['th'], ACCENT_DARK, th % (S['th'], '', 'Score'), th % (S['th'], '', 'Grade'),
                     scale_rows, S['small']))
         notehtml = ('<p style="%s">%s</p>' % (S['small'], self.inline(note))) if note else ''

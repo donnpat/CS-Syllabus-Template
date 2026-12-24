@@ -379,7 +379,7 @@
   includes professional development opportunities each term. These opportunities directly
   contribute to gaining work experience before graduation and further distinguish you as a
   graduate of the program. The quiz and each accomplishment count equally. One event cannot count for two
-  accomplishments. For the r\'esum\'e accomplishment only, you may use AI r\'esum\'e tools such as VMock or Rezi,
+  accomplishments. For the résumé accomplishment only, you may use AI résumé tools such as VMock or Rezi,
   including wording they suggest that is true about you, even where this course otherwise limits AI use. See Canvas.
   \end{component}}
 
@@ -422,7 +422,7 @@
       \syl@th{Score} & \syl@th{Grade} & \syl@th{Score} & \syl@th{Grade}\\\hline
       \gradingscale
     \end{tabular*}\par\vspace{3pt}
-    {\footnotesize\color{sylmuted}Scores are percentages of the weighted course total.}
+    {\footnotesize\color{sylmuted}Scores are percentages of the weighted course total, rounded to the nearest whole number.}
   \end{tcolorbox}}
 
 %% ------------------------------------------------------------------ term dates

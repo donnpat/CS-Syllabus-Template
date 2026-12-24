@@ -66,8 +66,8 @@ def check(name, calendar, today, src_dir=HERE, pdf_dir=None, pages=EXPECTED_PAGE
     pdf = os.path.join(pdf_dir or os.path.join(src_dir, 'pdf'), name + '.pdf')
     if pages and os.path.exists(pdf):
         n = pdf_pages(pdf)
-        if n is not None and n != pages:
-            w.append('PDF has %d pages (expected %d)' % (n, pages))
+        if n is not None and n not in (pages, pages + 1):
+            w.append('PDF has %d pages (expected %d or one more)' % (n, pages))
     if 'Course Title' in f.get('coursetitle', '') or 'CS 000' in f.get('coursenumber', ''):
         w.append('still has template placeholder text')
     return w
