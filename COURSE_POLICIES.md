@@ -8,7 +8,7 @@ before changing either.
 policy there, never in a course file, then rebuild all syllabi (`./build.sh`). The summaries below must match it;
 if you change `policies.tex`, update this file in the same commit.
 
-Last updated 2026-12-21. Decisions are dated where we know when they were made.
+Last updated 2026-12-23. Decisions are dated where we know when they were made.
 
 ---
 
@@ -43,7 +43,8 @@ From `policies.tex`:
   project steps) is due **Sunday**.
 - **Late work loses 10 % of the possible points per day or part of a day** (Canvas's rule, decided 2026-12-21). The
   penalty stops lowering a score at 50 % of the possible points; a score already below that isn't lowered (80/100 two
-  days late records 60). Canvas or Gradescope applies it automatically. Late work is **accepted until the last day of finals week**.
+  days late records 60). Canvas or Gradescope applies it automatically. Late work is **accepted for 5 days after the due date, then closed** (decided 2026-12-23; day 5 is where the
+  penalty reaches its 50 % stop). Set Canvas "until" dates and Gradescope late due dates to due + 5 days.
 - **Everything submitted on Canvas or Gradescope can be late** under that policy, including drills and other
   Canvas quizzes (decided 2026-11-25: Patrick is moving toward more flexible policies).
 - **Only two things can't be made up:** in-class activities (graded only for taking part while class meets) and
@@ -66,7 +67,9 @@ their work may get no credit); no public repositories of course work; Gradescope
 
 **Professional Development** (every course, decided 2026-12-21): the Professional Development Quiz is graded and counts
 inside the component's weight (7 % in the CS courses). The quiz and each accomplishment are worth the same points
-(equal parts). The quiz key "Late Submissions" is **True** (late accomplishments follow the late policy).
+(equal parts).
+One event cannot count for both Inquiry & Collaboration and Leadership & Mentorship. For the résumé accomplishment
+only, AI résumé tools (VMock, Rezi) are allowed whatever the course's AI level (both decided 2026-12-23). The quiz key "Late Submissions" is **True** (late accomplishments follow the late policy).
 Code: `courses/CS434/canvas/deploy_shared.py`.
 
 ## 3. Drill (weekly Canvas quizzes)
@@ -160,15 +163,16 @@ CS 434 "Beyond the Notebook"). The purpose, goals and guidance are shared:
 
 - **Purpose:** optional, ungraded enrichment that connects the week's topic to a wider question. The course can be
   completed without watching, and no graded work depends on it.
-- **One embedded video per week**, chosen for fit to the next student task, terminology, time cost and no concepts
+- **One featured video per week, as a watch link, not an embedded player** (decided 2026-12-23), chosen for fit to the next student task, terminology, time cost and no concepts
   students haven't met. Leave it out when practice matters more (for example an exam week).
 - **Any reputable source**, not only TED-Ed. Second and third choices go under *Go Deeper* as text links (creator,
-  length, one question), without a second embed.
-- **One question** tied to the week, visible outside the player and answerable without watching, plus a short reason
+  length, one question).
+- **One question** tied to the week, visible beside the link and answerable without watching, plus a short reason
   to watch and a label saying it's optional.
-- Aim for 3-8 minutes. For a longer video, set a start (and stop) at a concept boundary and say so in the text.
-- Title and channel in the frame title, plus a direct text link (for blocked embeds).
-- Before release, check that it loads, allows embedding, has accurate captions and its real length, and preview it.
+- Aim for 3-8 minutes. For a longer video, set a start (and stop) at a concept boundary and say so in the text (the link opens at
+  the start; the stop is stated).
+- The link text names the video, with its channel under it.
+- Before release, check that it loads, has accurate captions and its real length, and preview it.
   Give a short text equivalent of any essential diagram or code. Patrick approves the picks.
 - **No "coming soon" placeholders** in a course students see: no video, no section.
 - Code: kit `week["video_title"]`, `video={id,title,why,channel,start,end}`; `CS340/canvas/content/videos.py`,
