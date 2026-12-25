@@ -382,7 +382,8 @@
 \newcommand\profdev[1]{%
   \begin{component}{Professional Development}[1 quiz + 4 accomplishments]{#1}
   Professional development builds work experience before you graduate. The quiz and each accomplishment
-  count equally, and one event cannot count for two. Your instructor records Presence (through Week 8).
+  count equally, and one event cannot count for two. Late accomplishments are accepted under the late work
+  policy. Your instructor records Presence (through Week 8).
   For the résumé accomplishment only, you may use AI résumé tools such as VMock or Rezi, including wording
   they suggest that is true about you, with no disclosure or citation needed, even where this course
   otherwise limits AI use. See Canvas.
