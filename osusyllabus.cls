@@ -373,6 +373,12 @@
   \end{itemize}}
 
 %% Standard component every course shares.
+%% Per-course hooks in the shared policies: \renewcommand them in csNNN.tex, never edit policies.tex per course.
+\newcommand\lateexceptions{Only
+  in-class activities (graded for taking part) and exams can't be made up late.}
+\newcommand\drillquiznote{Some courses also give assessment quizzes with limited attempts.}
+\newcommand\collaborationnotes{}% course rules by type of work, printed after "no hands"
+
 \newcommand\profdev[1]{%
   \begin{component}{Professional Development}[--]{#1}
   To support your success after graduating from the computer science program, the curriculum
@@ -380,7 +386,8 @@
   contribute to gaining work experience before graduation and further distinguish you as a
   graduate of the program. The quiz and each accomplishment count equally. One event cannot count for two
   accomplishments. For the résumé accomplishment only, you may use AI résumé tools such as VMock or Rezi,
-  including wording they suggest that is true about you, even where this course otherwise limits AI use. See Canvas.
+  including wording they suggest that is true about you, with no disclosure or citation needed, even where
+  this course otherwise limits AI use. See Canvas.
   \end{component}}
 
 %% The grading scale used by every course; redefine \gradingscale to change it.
@@ -422,7 +429,7 @@
       \syl@th{Score} & \syl@th{Grade} & \syl@th{Score} & \syl@th{Grade}\\\hline
       \gradingscale
     \end{tabular*}\par\vspace{3pt}
-    {\footnotesize\color{sylmuted}Scores are percentages of the weighted course total, rounded to the nearest whole number.}
+    {\footnotesize\color{sylmuted}Scores are percentages of the weighted course total, rounded to the nearest whole number (89.50 becomes 90).}
   \end{tcolorbox}}
 
 %% ------------------------------------------------------------------ term dates

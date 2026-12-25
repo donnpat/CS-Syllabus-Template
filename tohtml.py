@@ -245,6 +245,7 @@ class Syllabus:
         course = strip_comments(open(path).read())
         pre, body = course.split(r'\begin{document}', 1)
         self.body = body.split(r'\end{document}', 1)[0]
+        self.src = pre
         self.f = fields(strip_comments(open(os.path.join(HERE, 'instructor.tex')).read()))
         self.f.setdefault('prerequisites', 'None')
         self.f.update(fields(pre))
@@ -281,6 +282,10 @@ class Syllabus:
 
     def policies(self):
         src = strip_comments(open(os.path.join(HERE, self.f.get('set:policies', 'policies') + '.tex')).read())
+        for name in ('lateexceptions', 'drillquiznote', 'collaborationnotes'):
+            m = re.search(r'\\renewcommand\*?\s*\{?\\' + name + r'\}?\s*\{', self.src)
+            body = read_group(self.src, m.end() - 1)[0] if m else macro_body(self.cls, name)
+            src = src.replace('\\' + name, body.rstrip('%'))
         return src.replace(r'\input{ai-policy.tex}', self.ai_policy())
 
     def ai_policy(self):
@@ -651,7 +656,7 @@ class Syllabus:
                              for sc, g in cells)
         scale = ('<table style="%s;width:auto"><caption style="%s;text-align:left;font-weight:bold;color:%s;'
                  'text-transform:none;font-size:16px">Grading Scale</caption><thead><tr>%s%s</tr></thead>'
-                 '<tbody>%s</tbody></table><p style="%s">Scores are percentages of the weighted course total, rounded to the nearest whole number.</p>'
+                 '<tbody>%s</tbody></table><p style="%s">Scores are percentages of the weighted course total, rounded to the nearest whole number (89.50 becomes 90).</p>'
                  % (S['table'], S['th'], ACCENT_DARK, th % (S['th'], '', 'Score'), th % (S['th'], '', 'Grade'),
                     scale_rows, S['small']))
         notehtml = ('<p style="%s">%s</p>' % (S['small'], self.inline(note))) if note else ''

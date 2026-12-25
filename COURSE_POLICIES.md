@@ -40,7 +40,8 @@ repo's `.gitignore` (CS 331: `donnpat/CS-331-Exams`; CS 340: `donnpat/CS-340-Exa
 From `policies.tex` (the rounding rule is printed under the grading scale, in `osusyllabus.cls`):
 
 - **Final percentages are rounded to the nearest whole number** before the grading scale is applied (decided
-  2026-12-23).
+  2026-12-23; halves round up, so 89.50 becomes 90, decided 2026-12-24).
+- Course exceptions go in `csNNN.tex` with `\renewcommand`: `\lateexceptions`, `\drillquiznote`, `\collaborationnotes`.
 - Everything is due at **11:59 pm Pacific** on the date in the Canvas calendar. Weekly work (homework, drill,
   project steps) is due **Sunday**.
 - **Late work loses 10 % of the possible points per day or part of a day** (Canvas's rule, decided 2026-12-21). The
@@ -49,7 +50,8 @@ From `policies.tex` (the rounding rule is printed under the grading scale, in `o
   penalty reaches its 50 % stop). Set Canvas "until" dates and Gradescope late due dates to due + 5 days.
 - **Everything submitted on Canvas or Gradescope can be late** under that policy, including drills and other
   Canvas quizzes (decided 2026-11-25: Patrick is moving toward more flexible policies).
-- **Only two things can't be made up:** in-class activities (graded only for taking part while class meets) and
+- **Only two things can't be made up:** in-class activities (graded for taking part; each course states the deadline: CS 340's are due 11:59 pm on
+  the class day, finishing in class is the aim, decided 2026-12-24) and
   exams (taken at their scheduled time; emergencies get a makeup plan).
 - Emergencies, illness and accommodations: students contact the instructor and a plan is worked out.
 - **Regrade requests within one week** of the grade being posted, by Discord DM, saying which part and why.
@@ -71,7 +73,7 @@ their work may get no credit); no public repositories of course work; Gradescope
 inside the component's weight (7 % in the CS courses). The quiz and each accomplishment are worth the same points
 (equal parts).
 One event cannot count for both Inquiry & Collaboration and Leadership & Mentorship. For the résumé accomplishment
-only, AI résumé tools (VMock, Rezi) are allowed whatever the course's AI level (both decided 2026-12-23). The quiz key "Late Submissions" is **True** (late accomplishments follow the late policy).
+only, AI résumé tools (VMock, Rezi) are allowed whatever the course's AI level (both decided 2026-12-23), with no disclosure or citation needed (2026-12-24). The quiz key "Late Submissions" is **True** (late accomplishments follow the late policy).
 Code: `courses/CS434/canvas/deploy_shared.py`.
 
 ## 3. Drill (weekly Canvas quizzes)
