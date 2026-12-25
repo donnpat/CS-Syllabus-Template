@@ -380,14 +380,12 @@
 \newcommand\collaborationnotes{}% course rules by type of work, printed after "no hands"
 
 \newcommand\profdev[1]{%
-  \begin{component}{Professional Development}[--]{#1}
-  To support your success after graduating from the computer science program, the curriculum
-  includes professional development opportunities each term. These opportunities directly
-  contribute to gaining work experience before graduation and further distinguish you as a
-  graduate of the program. The quiz and each accomplishment count equally. One event cannot count for two
-  accomplishments. For the résumé accomplishment only, you may use AI résumé tools such as VMock or Rezi,
-  including wording they suggest that is true about you, with no disclosure or citation needed, even where
-  this course otherwise limits AI use. See Canvas.
+  \begin{component}{Professional Development}[1 quiz + 4 accomplishments]{#1}
+  Professional development builds work experience before you graduate. The quiz and each accomplishment
+  count equally, and one event cannot count for two. Your instructor records Presence (through Week 8).
+  For the résumé accomplishment only, you may use AI résumé tools such as VMock or Rezi, including wording
+  they suggest that is true about you, with no disclosure or citation needed, even where this course
+  otherwise limits AI use. See Canvas.
   \end{component}}
 
 %% The grading scale used by every course; redefine \gradingscale to change it.
