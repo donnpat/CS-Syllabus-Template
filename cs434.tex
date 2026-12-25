@@ -11,7 +11,7 @@
 \location{Tykeson Hall 109 (Bend)}
 \prerequisites{CS 325/325H; ST 314 or ECE 353}
 \coursesite{Canvas}{https://canvas.oregonstate.edu/courses/2073550}
-\revision{2026-12-23}
+\revision{2026-12-24}
 
 %% ---------------------------------------------------------------- course switches
 \syllabusset{
@@ -19,6 +19,13 @@
   ai instructor materials = false, % disclose that you use AI to prepare materials
   ai instructor feedback = false,  % disclose AI-assisted first-pass feedback/scoring
 }
+
+%% ---------------------------------------------------------------- course wording in the shared policies
+\renewcommand\lateexceptions{In this course, in-class activities and the final submission of the Final Project can't be late.}
+\renewcommand\drillquiznote{}
+\renewcommand\collaborationnotes{\textbf{Activities:} talk with your neighbors, type your own code.
+  \textbf{Labs and the Final Project:} discuss ideas, write your own code. \textbf{Drills:} work alone. Your notes,
+  the notebooks, a calculator and a web search are fine. Classmates and AI are not.}
 
 \begin{document}
 \makesyllabusheader
@@ -91,11 +98,11 @@ them automatically, with visible checks you can run yourself and hidden tests. H
 five-day late window closes.
 \end{component}
 
-\begin{component}{Final Project}[1]{15}
+\begin{component}{Final Project}[4 milestones + final]{15}
 Fine-tune a pretrained transformer on a dataset you choose (text, images or audio) and compare it with a
-scikit-learn baseline. Four milestones, due on Sundays through the term, are graded automatically (5 points
-in all) and follow the late policy. The final submission (10 points) is due on the last day of finals week and
-can't be late.
+scikit-learn baseline. Four milestones, due on Sundays through the term, are graded automatically and follow the late policy. Together
+they are 5 percentage points of your course grade. The final submission is 10 percentage points. It is due on the
+last day of finals week and can't be late.
 \end{component}
 
 \begin{component}{Drills}[10]{18}
@@ -112,9 +119,6 @@ type your own code. None can be late or made up. Your lowest score is dropped, w
 \end{component}
 
 \profdev{7}
-
-\subsection{Exams}
-There are no exams in this course, and no proctoring is required.
 
 \coursepolicies
 \universitystatements
