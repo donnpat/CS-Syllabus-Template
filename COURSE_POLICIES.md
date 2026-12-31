@@ -192,7 +192,7 @@ Every course posts scheduled announcements, built from code with the kit and hel
 | **Week N** (Weeks 1-10) | 6:00 am on the Monday of that week | See below |
 | **CS NNN - Course Evaluations (SLE)** | **8:00 am** on the Wednesday of **Week 9** (corrected 2026-12-31) | A reminder to take the Student Learning Experience survey, linked to https://beav.es/Student-Learning-Survey: it is short, please do it now, every student's feedback is wanted, Patrick reads all of it and uses it to improve the course, instructors cannot see the reports until after final grades are due, thanks in advance. No deadlines list |
 | **Finals Week** | 6:00 am on the Monday of finals week | Exam time and place (or "to be determined" until official), what to bring, the last deadlines |
-| **Course Wrap-Up** | 6:00 am on the Monday after finals week | Thanks for the term, what students can do next with what they learned, thanks for the course evaluation. Warm and short |
+| **Course Wrap-Up** | 6:00 am on the Monday after finals week | Thanks for the term, what students can do next with what they learned, thanks for the course evaluation. Warm and short. No questions line |
 
 Each **Week N** announcement has, in this order:
 
@@ -206,7 +206,8 @@ Each **Week N** announcement has, in this order:
 
 Rules:
 
-- **Replies are off.** The announcement ends by pointing questions to the course's Discord channel.
+- **Replies are off.** The announcement ends by pointing questions to the course's Discord channel. **Exception:** the Course Wrap-Up has no
+  questions line (decided 2026-12-31: grades are already due to the registrar by then, so requests can't be handled).
 - Make them pretty, useful and helpful: the kit look, short paragraphs, real links. One screen on a laptop is the aim.
 - No dates in the text, no instructor's private details, and nothing a student needs that is only in the announcement
   (the Overview page and the Canvas calendar stay the source for tasks and due dates).
