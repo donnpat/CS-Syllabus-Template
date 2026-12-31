@@ -190,6 +190,7 @@ Every course posts scheduled announcements, built from code with the kit and hel
 |---|---|---|
 | **Welcome to CS NNN** | 6:00 am on the Sunday before the term starts | A welcome, a short overview of the course, a link to the syllabus, meeting times and location, and an enthusiastic line that we look forward to seeing them |
 | **Week N** (Weeks 1-10) | 6:00 am on the Monday of that week | See below |
+| **CS NNN - Course Evaluations (SLE)** | 6:00 am on the Wednesday of Week 8 | A reminder to take the Student Learning Experience survey, linked to https://beav.es/Student-Learning-Survey: it is short, please do it now, every student's feedback is wanted, Patrick reads all of it and uses it to improve the course, instructors cannot see the reports until after final grades are due, thanks in advance. No deadlines list |
 | **Finals Week** | 6:00 am on the Monday of finals week | Exam time and place (or "to be determined" until official), what to bring, the last deadlines |
 | **Course Wrap-Up** | 6:00 am on the Monday after finals week | Thanks for the term, what students can do next with what they learned, thanks for the course evaluation. Warm and short |
 
