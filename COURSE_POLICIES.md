@@ -8,7 +8,7 @@ before changing either.
 policy there, never in a course file, then rebuild all syllabi (`./build.sh`). The summaries below must match it;
 if you change `policies.tex`, update this file in the same commit.
 
-Last updated 2026-12-23. Decisions are dated where we know when they were made.
+Last updated 2026-12-31. Decisions are dated where we know when they were made.
 
 ---
 
@@ -181,6 +181,41 @@ CS 434 "Beyond the Notebook"). The purpose, goals and guidance are shared:
 - **No "coming soon" placeholders** in a course students see: no video, no section.
 - Code: kit `week["video_title"]`, `video={id,title,why,channel,start,end}`; `CS340/canvas/content/videos.py`,
   `CS434/canvas/content/videos.py`.
+
+### Announcements (every course, decided 2026-12-31)
+
+Every course posts scheduled announcements, built from code with the kit and held by Canvas until their time.
+
+| Announcement | Posts (Pacific) | Holds |
+|---|---|---|
+| **Welcome to CS NNN** | 6:00 am on the Sunday before the term starts | A welcome, a short overview of the course, a link to the syllabus, meeting times and location, and an enthusiastic line that we look forward to seeing them |
+| **Week N** (Weeks 1-10) | 6:00 am on the Monday of that week | See below |
+| **Finals Week** | 6:00 am on the Monday of finals week | Exam time and place (or "to be determined" until official), what to bring, the last deadlines |
+| **Course Wrap-Up** | 6:00 am on the Monday after finals week | Thanks for the term, what students can do next with what they learned, thanks for the course evaluation. Warm and short |
+
+Each **Week N** announcement has, in this order:
+
+1. **A title** that names the course, the week and the topic ("CS 340 - Week 7: Relational Algebra").
+2. **A welcome sentence** that links to the week's Canvas module.
+3. **A paragraph on what we will learn** this week, in plain words, written for this week (not copied from the Overview page).
+4. **Before Class:** any pre-work, such as optional textbook chapters or pre-class lectures (CS 434). No pre-work: no section.
+5. **Upcoming Deadlines:** every graded item due this week, each linked to its Canvas assignment or quiz, with the
+   **day of the week and time** ("Sunday at 11:59 pm"), never a calendar date, so the text survives a new term. A large
+   item due next week (an exam, a project milestone) may be listed as "next Sunday".
+
+Rules:
+
+- **Replies are off.** The announcement ends by pointing questions to the course's Discord channel.
+- Make them pretty, useful and helpful: the kit look, short paragraphs, real links. One screen on a laptop is the aim.
+- No dates in the text, no instructor's private details, and nothing a student needs that is only in the announcement
+  (the Overview page and the Canvas calendar stay the source for tasks and due dates).
+- Old offerings' announcements (in `canvas/exports/` or `old-*/`) are a source of ideas, not of text to copy.
+- The deadline list is generated from the same data as the week's Task List, so the two cannot disagree.
+- In a package, `delayed_post_at` is UTC: 6:00 am Pacific is 14:00 UTC in standard time and 13:00 UTC in daylight time
+  (weeks after the March change). Course Copy's "Shift dates" moves the times to a new term.
+- Sandbox first. Announcements in a live course notify students, so they go live only with Patrick's OK.
+- Code: kit `pages.weekly_announcement(course, a)` (keys: kicker, title, welcome, summary, prework, info, deadlines,
+  signoff) and `Package.announcement(title, html, delayed_post_at)` (replies off by default).
 
 ## 9. Data and examples
 
