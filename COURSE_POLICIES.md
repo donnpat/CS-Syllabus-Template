@@ -214,6 +214,8 @@ Rules:
 - The deadline list is generated from the same data as the week's Task List, so the two cannot disagree.
 - In a package, `delayed_post_at` is UTC: 6:00 am Pacific is 14:00 UTC in standard time (8:00 am is 16:00) and 13:00 UTC in daylight time
   (weeks after the March change). Course Copy's "Shift dates" moves the times to a new term.
+- Post them through the Canvas API after the weekly packages are in (a package can only link to its own objects, and an
+  announcement links to modules, assignments and quizzes from every week). The script refuses any course but the sandbox.
 - Sandbox first. Announcements in a live course notify students, so they go live only with Patrick's OK.
 - Code: kit `pages.weekly_announcement(course, a)` (keys: kicker, title, welcome, summary, prework, info, deadlines,
   signoff) and `Package.announcement(title, html, delayed_post_at)` (replies off by default).
