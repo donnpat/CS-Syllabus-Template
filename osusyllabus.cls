@@ -584,7 +584,8 @@
 %% \coursepolicies       Course Policies section (policies.tex)
 %% \universitystatements Student Support & University Policies section (university.tex)
 \newcommand\coursepolicies{\clearpage\makeatletter\input{\syl@policiesfile.tex}\makeatother}
-\newcommand\universitystatements{\clearpage\makeatletter\input{university.tex}\makeatother\syl@revline}
+%% (2026-12-31) No forced page break: the section follows on the same page when at least 12 lines fit.
+\newcommand\universitystatements{\par\needspace{12\baselineskip}\makeatletter\input{university.tex}\makeatother\syl@revline}
 %% \majorsection{Title}  a \section that starts on a new page (used for the later, longer sections)
 \newcommand\majorsection[1]{\clearpage\section{#1}}
 
