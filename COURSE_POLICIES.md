@@ -160,13 +160,15 @@ it). The rules Patrick set:
 - Media: verify every xkcd (its `info.0.json` and transcript) and video link before using it; write real alt text;
   skip anything crude.
 
-### Course menu: Syllabus hidden (every course, decided 2027-01-01)
+### Course menu: Syllabus and Media Gallery hidden (every course, decided 2027-01-01)
 
 Hide the **Syllabus** item in the Canvas course menu (Settings, Navigation). Students get the syllabus from
 **Syllabus (PDF)** in the Resources module. Exception: an "Example" offering (only CS 381 is being considered for that).
 
 - Canvas turns a hidden menu page off for students, so a link to the Canvas Syllabus page stops working for them.
   Point every "Syllabus" link and button at the syllabus PDF file instead, and check one in Student View.
+- Hide **Media Gallery** too (Patrick to cs340-course, 2027-01-01). Videos embedded in pages still play.
+- The student menu is then Home, Modules, Announcements, Grades, plus the course's tools (for example Gradescope).
 - The setting survives imports. Re-hide it if a course copy shows it again.
 
 ### Resources module (every course, decided 2026-12-31)
