@@ -167,13 +167,20 @@ header, in this order and with exactly these names:
 
 | Header | Items, in order |
 |---|---|
-| **Course Overview** | Start Here · Syllabus (PDF) · Syllabus Quiz · Student Hours by Appointment · Code of Conduct |
-| **Resources** | Discord · Hacker Refactor · Student Support (links to https://beav.es/fgM) · Academic Tutoring · Beej's Guide to Git |
+| **Course Overview** | Start Here · Syllabus (PDF) · Syllabus Quiz · Student Hours by Appointment · Code of Conduct · How to Succeed in This Course |
+| **External Resources** | Discord · Hacker Refactor · Student Support (links to https://beav.es/fgM) · Academic Tutoring · Beej's Guide to Git |
 
 - **The Syllabus Quiz lives here, not in a weekly module.** Its due date and grading are unchanged.
 - Names are the same in every course: no added words ("Hacker Refactor", not "Hacker Refactor (CS club)";
   "Discord", not "Discord: CS Community"; "Student Support", not "Student Support Declarations").
 - A course adds nothing else to this module without asking Patrick.
+- **How to Succeed in This Course** (decided 2026-12-31) is a frank, honest talk about getting the most out of the
+  course. Its themes are personal accountability and limited, responsible, directed use of AI. The text is shared and
+  lives in the kit (`pages.how_to_succeed`), so every course says the same thing in the same voice. A course supplies
+  only: (a) its list of graded parts and how each lets a student practice, get feedback and improve (drills with
+  unlimited attempts, resubmission before the deadline, milestones, practice exams, a note sheet: only what is true
+  for that course), (b) the cost of one class session, (c) its own "Prepare for Class" paragraph if it has pre-class
+  lectures, and (d) one sentence linking to its AI policy. Change the shared wording in the kit, never in a course.
 
 ### Weekly video (every course, decided 2026-12-21; replaces "TedEd Video")
 
