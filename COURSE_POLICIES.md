@@ -167,7 +167,7 @@ header, in this order and with exactly these names:
 
 | Header | Items, in order |
 |---|---|
-| **Course Overview** | Start Here · Syllabus (PDF) · Syllabus Quiz · Student Hours by Appointment · Code of Conduct · How to Succeed in This Course |
+| **Course Overview** | Start Here · Syllabus (PDF) · Syllabus Quiz · How to Succeed in This Course · Student Hours by Appointment · Code of Conduct |
 | **External Resources** | Discord · Hacker Refactor · Student Support (links to https://beav.es/fgM) · Academic Tutoring · Beej's Guide to Git |
 
 - **The Syllabus Quiz lives here, not in a weekly module.** Its due date and grading are unchanged.
