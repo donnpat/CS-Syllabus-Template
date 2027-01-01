@@ -160,6 +160,21 @@ it). The rules Patrick set:
 - Media: verify every xkcd (its `info.0.json` and transcript) and video link before using it; write real alt text;
   skip anything crude.
 
+### Resources module (every course, decided 2026-12-31)
+
+The first module is named **Resources**. It has two text headers, with every item indented one level under its
+header, in this order and with exactly these names:
+
+| Header | Items, in order |
+|---|---|
+| **Course Overview** | Start Here · Syllabus (PDF) · Syllabus Quiz · Student Hours by Appointment · Code of Conduct |
+| **Resources** | Discord · Hacker Refactor · Student Support (links to https://beav.es/fgM) · Academic Tutoring · Beej's Guide to Git |
+
+- **The Syllabus Quiz lives here, not in a weekly module.** Its due date and grading are unchanged.
+- Names are the same in every course: no added words ("Hacker Refactor", not "Hacker Refactor (CS club)";
+  "Discord", not "Discord: CS Community"; "Student Support", not "Student Support Declarations").
+- A course adds nothing else to this module without asking Patrick.
+
 ### Weekly video (every course, decided 2026-12-21; replaces "TedEd Video")
 
 Each course gives the section its own name and may vary the layout (CS 340 "Watch & Wonder", the kit default;
