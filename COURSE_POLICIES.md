@@ -252,7 +252,8 @@ survey. It exists so the survey shows on the Canvas calendar and to-do list.
   0 points and ungraded: an instructor cannot reward taking part, or even see who did.
 - **Opens** Wednesday of Week 9 (8:00 am, with the SLE announcement). **Due and closes** 11:59 pm Sunday of Week 10,
   the night before finals week. No late window.
-- **Where:** in the Week 9 module, and in the Task Lists of Weeks 9 and 10 marked optional. The SLE announcement links to it.
+- **Where:** in the Week 9 module, and in the Task Lists of Weeks 9 and 10 marked optional. The SLE announcement and the
+  Week 9 and Week 10 announcements each list it under Upcoming Deadlines ("closes Sunday of Week 10 at 11:59 pm").
 - **Text:** shared, from the kit (`pages.sle_assignment`): the link https://beav.es/Student-Learning-Survey, that it
   is short, that every student's feedback is wanted and used, that instructors cannot see reports until after final
   grades are due, and that nothing is submitted on Canvas and it does not affect the grade.
