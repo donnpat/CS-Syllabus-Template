@@ -3,16 +3,22 @@
 \coursenumber{CS 381}
 \coursetitle{Programming Language Fundamentals}
 \tagline{Syntax, Semantics \& Paradigms}
-\term{Winter 2025}
+\term{Spring 2027}
 \sectionnumber{501}
 \credits{4}
-\meetings{Friday, 10:00--11:50\,am}
-\location{Graduate \& Research Center 212}
+\meetings{Fridays (time to be announced)}
+\location{To be announced (Bend)}
 \prerequisites{CS 261/261H; CS 225 or MTH 231/231H}
 \coursesite{Canvas}{https://canvas.oregonstate.edu}  % paste this offering's Canvas course URL
-\revision{2024-01-05}
+\revision{2027-01-01}
 
 \syllabusset{ai = minor, ai instructor materials = false, ai instructor feedback = false}
+
+%% course wording in the shared policies
+\renewcommand\lateexceptions{Only Friday Activities can't be made up late.}
+\renewcommand\drillquiznote{\textbf{Unit Checks} work the same way, with three attempts.}
+\renewcommand\collaborationnotes{\textbf{Labs:} discuss ideas, write your own code. \textbf{Drills and Unit Checks:} work
+  alone. Your notes, the Explorations, the Pocket Guides and official documentation are fine. Classmates and AI are not.}
 
 \begin{document}
 \makesyllabusheader
@@ -28,63 +34,64 @@ applications and underlying execution models. You will gain experience with Raku
 Prolog; other languages are discussed in context.
 
 \begin{bigquestions}
-Why are there so many programming languages, and what do they all have in common?
+Why are there so many programming languages, and what do they all have in common? How do you learn the next one
+on your own?
 \end{bigquestions}
 
 \courseoutcomes{cs381}% official EECS ABET core-syllabus outcomes (outcomes/cs381.tex)
 
 \majorsection{Course Materials}
-The primary learning content of this course is the explorations in Canvas; there is no required
-textbook.
+This is a hybrid course: the lessons are the Explorations in Canvas, and we meet on Fridays for a hands-on activity.
+There is no required textbook.
 \begin{materials}
+  \required \emph{Pocket Guides} (free, in Canvas): short references for each lab's language, with links to its
+    official documentation.
+  \technology A laptop for the labs, and for some of the Friday activities. All of the software is free.
   \recommended Sebesta, R.\,W. (2019). \emph{Concepts of Programming Languages} (12th ed.). Pearson.
-    Useful for exploring topics in depth. The 12th edition is e-text only and expensive;
-    a used 10th (2012), 11th (2015), or Global (2016) edition works as well.
-  \technology You need a laptop to take part in the in-class activities.
+    For going deeper. Older editions work just as well.
 \end{materials}
 
 \section{Grading}
 \gradingsummary[\footnotesize\color{sylmuted}There are no exams in this course.]
 
 \section{Course Schedule}
-\begin{schedule}{Q[c] X[l] Q[c] Q[c] Q[c] Q[c]}
-  Module & Topic & Chapters & Lab & Drill & Quiz \\
-  1  & Language                  & 1, 2        &       & Drill 1  & Q1  \\
-  2  & History                   & 2           & Lab 1 & Drill 2  & Q2  \\
-  3  & Grammar                   & 3           &       & Drill 3  & Q3  \\
-  4  & Syntax \& Semantics       & 3, 5        & Lab 2 & Drill 4  & Q4  \\
-  5  & Types \& OOP              & 6, 11, 12   &       & Drill 5  & Q5  \\
-  6  & Expressions \& Statements & 7, 8        & Lab 3 & Drill 6  & Q6  \\
-  7  & Functions                 & 9, 10       &       & Drill 7  & Q7  \\
-  8  & Functional Programming    & 15          & Lab 4 & Drill 8  & Q8  \\
-  9  & Logic Programming         & 16          &       & Drill 9  & Q9  \\
-  10 & Special Topics            & 13, 14      & Lab 5 & Drill 10 & Q10 \\
+\begin{schedule}{Q[c] X[l] Q[l] Q[l]}
+  Week & Topic & Lab & Also due \\
+  1  & What Is a Language? Formal Language and Regex & Lab 1 opens    & Drill 1 \\
+  2  & Why So Many Languages? Learning from Documentation & Lab 1 due Apr 11 & Drill 2, Unit Check 1 \\
+  3  & Grammars                              & Lab 2 opens      & Drill 3 \\
+  4  & Semantics, Variables and Scope        & Lab 2 due Apr 25 & Drill 4, Unit Check 2 \\
+  5  & Types and Objects                     & Lab 3 opens      & Drill 5 \\
+  6  & Expressions and Statements            & Lab 3 due May 9  & Drill 6, Unit Check 3 \\
+  7  & Functional Programming                & Lab 4 opens      & Drill 7 \\
+  8  & Functions and Parameter Passing       & Lab 4 due May 23 & Drill 8, Unit Check 4 \\
+  9  & Logic Programming                     & Lab 5 opens      & Drill 9 \\
+  10 & Special Topics                        & Lab 5 due Jun 6  & Drill 10, Unit Check 5 \\
 \end{schedule}
 
 \majorsection{Course Structure}
 \activelearning
 
-\begin{component}{Programming Labs}[5]{40}
-Five programming assignments, each with a suite of tests: a lab on regular expressions (Raku) and one
-for each paradigm: imperative (Raku), object-oriented (Ruby), functional (Racket), and logical
-(Prolog). Labs are assessed on clear code formatting, informative comments, and the number of tests
-passed; rubrics are provided. You are expected to use online tutorials, documentation, and examples
-to learn these languages.
+\begin{component}{Programming Labs}[5]{50}
+One lab every two weeks, each in a new language: regular expressions in Raku, text processing in Raku, objects in Ruby,
+functions in Racket, and logic in Prolog. Each lab is built from small steps, and you get a program that checks each
+step on your own computer. Gradescope grades labs automatically, and its feedback shows what was tested, what was
+expected and what your code did. Most tests are the ones you already have. About one fifth use new data.
 \end{component}
 
-\begin{component}{Module Quizzes}[10]{24}
-A 10-question Canvas quiz concludes each module (true/false, multiple choice, multiple answer,
-numeric, ordering, and matching). You have up to three attempts.
+\begin{component}{Drills}[10]{20}
+A short Canvas drill each week practices that week's ideas. Retake it as often as you like, with new questions each
+time. Your highest score counts.
 \end{component}
 
-\begin{component}{Drills}[10]{22}
-Each module has a 10-question drill on Canvas that practices the content and prepares you for the
-module quiz. Retake it as often as you like; your highest score counts.
+\begin{component}{Unit Checks}[5]{15}
+A 10-question Canvas quiz every second week covers the last two weeks. You have three attempts, and your highest
+score counts.
 \end{component}
 
-\begin{component}{In-Class Activities}[10]{7}
-In class we practice together in hands-on activities, graded for taking part. Bring a laptop, and
-finish the week's modules before Friday's class.
+\begin{component}{Friday Activities}[10]{8}
+Each Friday has a team event, such as acting out a grammar or running a critter tournament. Activities are graded for
+taking part. Work through the week's Explorations before class.
 \end{component}
 
 \profdev{7}
