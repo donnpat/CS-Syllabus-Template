@@ -163,7 +163,9 @@ it). The rules Patrick set:
 ### Course menu: Syllabus and Media Gallery hidden (every course, decided 2027-01-01)
 
 Hide the **Syllabus** item in the Canvas course menu (Settings, Navigation). Students get the syllabus from
-**Syllabus (PDF)** in the Resources module. Exception: an "Example" offering (only CS 381 is being considered for that).
+**Syllabus (PDF)** in the Resources module. **Exception: an Ecampus
+offering** (online, asynchronous), which requires the Canvas Syllabus page: keep the menu item and fill in the page.
+Only CS 381 may become one in the near future.
 
 - Canvas turns a hidden menu page off for students, so a link to the Canvas Syllabus page stops working for them.
   Point every "Syllabus" link and button at the syllabus PDF file instead, and check one in Student View.
